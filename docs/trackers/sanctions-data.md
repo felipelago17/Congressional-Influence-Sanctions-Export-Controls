@@ -1,15 +1,15 @@
 # Sanctions and export-control lists (OpenSanctions)
 
-*Auto-generated 2026-11-27 17:38 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
+*Auto-generated 2026-11-28 16:22 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
 
 ## List statistics
 
 | List | Entities | Last change | New in last 7 days |
 |---|---|---|---|
-| [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73243 | 2026-11-23 | 34 |
+| [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73243 | 2026-11-23 | 30 |
 | [OFAC Consolidated (non-SDN) List](https://www.opensanctions.org/datasets/us_ofac_cons/) | 2064 | 2026-11-04 | 0 |
 | [BIS Denied Persons List](https://www.opensanctions.org/datasets/us_bis_denied/) | 876 | 2026-11-17 | 0 |
-| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30738 | 2026-11-24 | 41 |
+| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30738 | 2026-11-24 | 37 |
 
 ## New in OFAC Specially Designated Nationals (SDN) (last 7 days)
 
@@ -45,10 +45,6 @@
 | 2026-11-23 | [BOGAZICI GUMRUKLEME ITHALAT IHRACAT TURIZM PETROL URUNLERI SANAYI VE TICARET LIMITED SIRKETI](https://www.opensanctions.org/entities/ofac-59127/) | Organization | tr | IRAN-EO13902 - Executive Order 13902 (Iran) |
 | 2026-11-23 | [Ali Kalhor](https://www.opensanctions.org/entities/ofac-59120/) | Person | ir | IRAN-EO13902 - Executive Order 13902 (Iran) |
 | 2026-11-23 | [Alam Al Sahra Building Materials Trading Co. L.L.C](https://www.opensanctions.org/entities/ofac-59183/) | Organization | ae | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-20 | [Mojtaba Arabnejad](https://www.opensanctions.org/entities/ofac-59250/) | Person | ir | SDGT - Executive Order 13224 (Terrorism) |
-| 2026-11-20 | [Mohammadhossein SERVATI](https://www.opensanctions.org/entities/ofac-59253/) | Person | dm;ir | SDGT - Executive Order 13224 (Terrorism) |
-| 2026-11-20 | [Mohammad Javad BAVAND](https://www.opensanctions.org/entities/ofac-59251/) | Person | ir | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-20 | [Majid TAJ](https://www.opensanctions.org/entities/ofac-59252/) | Person | ir | IRAN-EO13902 - Executive Order 13902 (Iran) |
 
 ## New in Consolidated Screening List (Commerce/State/Treasury) (last 7 days)
 
@@ -91,10 +87,6 @@
 | 2026-11-23 | [ALAM AL SAHRA BUILDING MATERIALS TRADING CO. L.L.C](https://www.opensanctions.org/entities/ofac-59183/) | Organization |  |  |
 | 2026-11-23 | [AKHLAGHI, Mahmoud](https://www.opensanctions.org/entities/ofac-59231/) | Person |  |  |
 | 2026-11-23 | [ABBASI, Mohammad Hossein](https://www.opensanctions.org/entities/ofac-59233/) | Person |  |  |
-| 2026-11-20 | [TAJ, Majid](https://www.opensanctions.org/entities/ofac-59252/) | Person |  |  |
-| 2026-11-20 | [SERVATI, Mohammadhossein](https://www.opensanctions.org/entities/ofac-59253/) | Person |  |  |
-| 2026-11-20 | [BAVAND, Mohammad Javad](https://www.opensanctions.org/entities/ofac-59251/) | Person |  |  |
-| 2026-11-20 | [ARABNEJAD, Mojtaba](https://www.opensanctions.org/entities/ofac-59250/) | Person |  |  |
 
 ---
 Designation volume is an **action** metric. It is never read as evidence of congressional influence unless a [graded linkage](../methodology/linkage-grades.md) is documented.

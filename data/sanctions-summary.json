@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T17:38:19+00:00",
+  "generated_at": "2026-11-28T16:22:21+00:00",
   "new_days": 7,
   "datasets": [
     {
@@ -7,7 +7,7 @@
       "entity_count": 73243,
       "target_count": 20609,
       "last_change": "2026-11-23T18:11:34",
-      "last_export": "2026-11-27T16:38:43",
+      "last_export": "2026-11-28T14:10:05",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [
         {
@@ -249,41 +249,9 @@
           "first_seen": "2026-11-23",
           "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
           "id": "ofac-59183"
-        },
-        {
-          "name": "Mojtaba Arabnejad",
-          "schema": "Person",
-          "countries": "ir",
-          "first_seen": "2026-11-20",
-          "programs": "SDGT - Executive Order 13224 (Terrorism)",
-          "id": "ofac-59250"
-        },
-        {
-          "name": "Mohammadhossein SERVATI",
-          "schema": "Person",
-          "countries": "dm;ir",
-          "first_seen": "2026-11-20",
-          "programs": "SDGT - Executive Order 13224 (Terrorism)",
-          "id": "ofac-59253"
-        },
-        {
-          "name": "Mohammad Javad BAVAND",
-          "schema": "Person",
-          "countries": "ir",
-          "first_seen": "2026-11-20",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59251"
-        },
-        {
-          "name": "Majid TAJ",
-          "schema": "Person",
-          "countries": "ir",
-          "first_seen": "2026-11-20",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59252"
         }
       ],
-      "new_target_count": 34,
+      "new_target_count": 30,
       "label": "OFAC Specially Designated Nationals (SDN)"
     },
     {
@@ -291,7 +259,7 @@
       "entity_count": 2064,
       "target_count": 716,
       "last_change": "2026-11-04T18:36:35",
-      "last_export": "2026-11-27T16:35:04",
+      "last_export": "2026-11-28T14:40:05",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -302,7 +270,7 @@
       "entity_count": 876,
       "target_count": 373,
       "last_change": "2026-11-17T16:57:43",
-      "last_export": "2026-11-27T16:57:05",
+      "last_export": "2026-11-28T08:57:04",
       "publisher_url": "https://www.bis.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -313,7 +281,7 @@
       "entity_count": 30738,
       "target_count": 24461,
       "last_change": "2026-11-24T00:53:05",
-      "last_export": "2026-11-27T15:53:06",
+      "last_export": "2026-11-28T15:53:05",
       "publisher_url": "https://www.trade.gov/",
       "new_targets": [
         {
@@ -611,41 +579,9 @@
           "first_seen": "2026-11-23",
           "programs": "",
           "id": "ofac-59233"
-        },
-        {
-          "name": "TAJ, Majid",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-11-20",
-          "programs": "",
-          "id": "ofac-59252"
-        },
-        {
-          "name": "SERVATI, Mohammadhossein",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-11-20",
-          "programs": "",
-          "id": "ofac-59253"
-        },
-        {
-          "name": "BAVAND, Mohammad Javad",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-11-20",
-          "programs": "",
-          "id": "ofac-59251"
-        },
-        {
-          "name": "ARABNEJAD, Mojtaba",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-11-20",
-          "programs": "",
-          "id": "ofac-59250"
         }
       ],
-      "new_target_count": 41,
+      "new_target_count": 37,
       "label": "Consolidated Screening List (Commerce/State/Treasury)"
     }
   ]
