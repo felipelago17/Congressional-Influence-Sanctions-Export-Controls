@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T17:31:57+00:00",
+  "generated_at": "2026-11-28T16:15:58+00:00",
   "source": "https://api.congress.gov/v3",
   "chamber_composition": {
     "House": {
@@ -146,37 +146,26 @@
   ],
   "scan": [
     {
-      "congress": 119,
-      "number": "S.5785",
-      "title": "A bill to require the Securities and Exchange Commission to issue rules relating to the use of artificial intelligence by public companies, and for other purposes.",
-      "latest_action_date": "2026-11-19",
-      "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "congress": 118,
+      "number": "HR.3369",
+      "title": "Artificial Intelligence Accountability Act",
+      "latest_action_date": "2023-10-25",
+      "latest_action": "Placed on the Union Calendar, Calendar No. 195.",
       "matched_keywords": [
         "artificial intelligence"
       ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5785"
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3369"
     },
     {
-      "congress": 119,
-      "number": "S.5785",
-      "title": "A bill to require the Securities and Exchange Commission to issue rules relating to the use of artificial intelligence by public companies, and for other purposes.",
-      "latest_action_date": "2026-11-19",
-      "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "congress": 118,
+      "number": "HR.3369",
+      "title": "Artificial Intelligence Accountability Act",
+      "latest_action_date": "2023-10-25",
+      "latest_action": "Placed on the Union Calendar, Calendar No. 195.",
       "matched_keywords": [
         "artificial intelligence"
       ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5785"
-    },
-    {
-      "congress": 119,
-      "number": "S.501",
-      "title": "Strategy for Public Health Preparedness and Response to Artificial Intelligence Threats",
-      "latest_action_date": "2025-02-10",
-      "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "matched_keywords": [
-        "artificial intelligence"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/501"
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3369"
     },
     {
       "congress": 119,
@@ -188,6 +177,17 @@
         "artificial intelligence"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/501"
+    },
+    {
+      "congress": 119,
+      "number": "HR.10076",
+      "title": "Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+      "latest_action_date": "2026-08-10",
+      "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, Oversight and Government Reform, Financial Services, Ways and Means, Rules, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "matched_keywords": [
+        "sanction"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10076"
     }
   ]
 }
