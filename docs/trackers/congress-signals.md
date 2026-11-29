@@ -1,6 +1,6 @@
 # Congressional signals (Congress.gov API)
 
-*Auto-generated 2026-11-28 16:15 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
+*Auto-generated 2026-11-29 16:22 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
 
 ## Chamber composition (currently seated members)
 
@@ -37,7 +37,6 @@ Keywords: `sanction`, `export control`, `export administration`, `entity list`, 
 
 | Bill | Title | Latest action | Matched |
 |---|---|---|---|
-| [HR.3369](https://www.congress.gov/bill/118th-congress/house-bill/3369) | Artificial Intelligence Accountability Act | 2023-10-25 — Placed on the Union Calendar, Calendar No. 195. | artificial intelligence |
 | [HR.3369](https://www.congress.gov/bill/118th-congress/house-bill/3369) | Artificial Intelligence Accountability Act | 2023-10-25 — Placed on the Union Calendar, Calendar No. 195. | artificial intelligence |
 | [S.501](https://www.congress.gov/bill/119th-congress/senate-bill/501) | Strategy for Public Health Preparedness and Response to Artificial Intelligence Threats | 2025-02-10 — Read twice and referred to the Committee on Health, Education, Labor, and Pensions. | artificial intelligence |
 | [HR.10076](https://www.congress.gov/bill/119th-congress/house-bill/10076) | Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 | 2026-08-10 — Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, Oversight and Government Reform, Financial Services, Ways and Means, Rules, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | sanction |

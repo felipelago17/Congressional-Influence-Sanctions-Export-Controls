@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:15:58+00:00",
+  "generated_at": "2026-11-29T16:22:38+00:00",
   "source": "https://api.congress.gov/v3",
   "chamber_composition": {
     "House": {
@@ -145,17 +145,6 @@
     }
   ],
   "scan": [
-    {
-      "congress": 118,
-      "number": "HR.3369",
-      "title": "Artificial Intelligence Accountability Act",
-      "latest_action_date": "2023-10-25",
-      "latest_action": "Placed on the Union Calendar, Calendar No. 195.",
-      "matched_keywords": [
-        "artificial intelligence"
-      ],
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3369"
-    },
     {
       "congress": 118,
       "number": "HR.3369",
