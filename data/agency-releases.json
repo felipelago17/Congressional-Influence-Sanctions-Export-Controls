@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:31:56+00:00",
+  "generated_at": "2026-11-30T20:31:59+00:00",
   "sources_ok": [
     "DOJ RSS (25)",
     "BIS (52)",
@@ -155,9 +155,9 @@
   "scan": [
     {
       "agency": "DOJ",
-      "title": "Grand Jury Indictments Returned Against Three Men with Ties to Halloween Shooting",
-      "url": "https://www.justice.gov/usao-wdmo/pr/grand-jury-indictments-returned-against-three-men-ties-halloween-shooting",
-      "date": "2026-11-25",
+      "title": "Former Concordia Parish Sheriff's Deputy Indicted for Sexually Assaulting and Kidnapping Juvenile Detainee",
+      "url": "https://www.justice.gov/usao-wdla/pr/former-concordia-parish-sheriffs-deputy-indicted-sexually-assaulting-and-kidnapping",
+      "date": "2026-11-30",
       "matched_keywords": [
         "indict"
       ]
