@@ -1,6 +1,6 @@
 # Congressional signals (Congress.gov API)
 
-*Auto-generated 2026-11-29 16:22 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
+*Auto-generated 2026-11-30 20:23 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
 
 ## Chamber composition (currently seated members)
 
@@ -8,7 +8,7 @@ Party totals by chamber from the Congress.gov member endpoint. Vacancies are not
 
 | Chamber | D | I | R | Seated |
 |---|---|---|---|---|
-| House | 214 | 1 | 218 | 433 |
+| House | 214 | 1 | 217 | 432 |
 | Senate | 45 | 2 | 53 | 100 |
 
 ## Watchlist
