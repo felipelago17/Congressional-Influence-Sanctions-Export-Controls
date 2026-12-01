@@ -7,6 +7,7 @@
 - Kate Koren and Kevin Kurland, "New Export Controls on Remote Access: The Implications for Industry and Competition with China", CSIS Critical Questions, 18 Nov 2026 — https://www.csis.org/analysis/new-export-controls-remote-access-implications-industry-and-competition-china — **Tier 3** (think-tank analysis; fetch summary only)
 - Chris Timura et al., "BIS Expands Advanced Computing Controls to Address Data Center Remote Access and Third Country Diversion", Gibson Dunn client alert, 18 Nov 2026 — https://www.gibsondunn.com/wp-content/uploads/2026/11/bis-expands-advanced-computing-controls-to-address-data-center-remote-access-and-third-country-diversion.pdf — **Tier 3** (law-firm alert; fetch summary only)
 - Wiley Rein, "BIS Issues Interim Final Rule on Remote Access to Supercomputing Capabilities", client alert, 19 Nov 2026 — https://www.wiley.law/alert-BIS-Issues-Interim-Final-Rule-on-Remote-Access-to-Supercomputing-Capabilities — **Tier 3** (law-firm alert; full text supplied by the user)
+- DLA Piper, "Closing the cloud loophole: New US chip controls hit China and Southeast Asia", client briefing, 20 Nov 2026 (PDF supplied by the user; Tier 3)
 - BIS press release and display copy of the interim final rule (RIN 0694-AK50), 16 Nov 2026, as summarised in the sibling repository's case note — **Tier 1/2 in the original; not re-read for this note** (the IFR is a pre-publication draft; Federal Register publication was expected 19 Nov per Paul Hastings)
 - Congress.gov entries for H.R. 2683 and S. 3519, as recorded in [Congressional Signals](../trackers/congress-signals.md) — **Tier 1** (not re-queried today)
 
@@ -67,6 +68,16 @@ The [FY2027 NDAA note](fy27-ndaa-ai-chip-export-bills.md) said that if the Remot
 - **Baseline shift:** BIS's 2009 and 2014 advisory opinions treated cloud compute as outside the EAR; the firm says the rule materially narrows, but does not wholly overturn, that position. This is the administrative choice that left remote access to a statute until now.
 - **Further levers:** BIS says it is pursuing further consequences for countries and entities that evade the rule (import and licensing restrictions, downgraded status, Entity List placement), and the rule widens use of "is informed" letters; both are administrative levers for the [administration-levers page](../influence/administration-levers.md).
 - **Comment period:** 60 days after Federal Register publication (per the alert), the first formal route for outside views. **Publication is still not confirmed**; the alert, dated 19 Nov, gives no citation. Linkage grade stays `proximity-only`.
+
+## 2f. Additional points from DLA Piper (Tier 3)
+
+*DLA Piper client briefing, 20 Nov 2026 (4 pages); PDF supplied by the user and read in full; paraphrased. Based on the public-inspection copy of 16 Nov. The footer marks it as an internal publication, so use for personal research only.*
+
+- **Framing:** the briefing describes the rule as ending a "cloud loophole" and recounts the policy swings since January 2025 (AI Diffusion Rule, May 2025 non-implementation and guidance, headquarters-based controls confirmed May 2026). It cites no congressional letter or bill.
+- **Political-economy point:** it says there was bipartisan support for effective controls but disagreement on how to restrict advanced GPUs while promoting global reliance on the US stack. This is the firm's characterisation, not a sourced finding.
+- **Winners and losers:** US-headquartered hyperscaler-anchored projects are expected to proceed largely unaffected; local, Chinese-linked or third-country operators face licensing delay. Preserves existing special arrangements for certain UAE shipments.
+- **Process and volatility:** 60-day comment period after publication; it flags that the rule's scope may become part of US-China trade talks, including a pending trilateral summit. That is a possible administration lever, not a congressional signal.
+- **Consistency:** matches the other alerts on the five-country licence, the 12,000,000 TPP test, the 90-day window and the recommender carve-out.
 
 ## 3. Assessment against the repository's framework
 
