@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-30T20:23:15+00:00",
+  "generated_at": "2026-12-02T04:42:15+00:00",
   "source": "https://api.congress.gov/v3",
   "chamber_composition": {
     "House": {
       "D": 214,
       "I": 1,
-      "R": 217
+      "R": 218
     },
     "Senate": {
       "D": 45,
       "I": 2,
-      "R": 53
+      "R": 54
     },
     "total": {
-      "House": 432,
-      "Senate": 100
+      "House": 433,
+      "Senate": 101
     }
   },
   "scan_days": 7,
@@ -158,14 +158,48 @@
     },
     {
       "congress": 119,
-      "number": "S.501",
-      "title": "Strategy for Public Health Preparedness and Response to Artificial Intelligence Threats",
-      "latest_action_date": "2025-02-10",
-      "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "number": "S.5785",
+      "title": "Advancing Uniform Disclosure of Investments and Transparency of Artificial Intelligence Act",
+      "latest_action_date": "2026-11-19",
+      "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
       "matched_keywords": [
         "artificial intelligence"
       ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/501"
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5785"
+    },
+    {
+      "congress": 119,
+      "number": "S.5830",
+      "title": "A bill to require an expedited determination regarding the inclusion of Megaspeed International on the Entity List, to establish interim export controls, and for other purposes.",
+      "latest_action_date": "2026-11-30",
+      "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "matched_keywords": [
+        "export control",
+        "entity list"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5830"
+    },
+    {
+      "congress": 119,
+      "number": "HR.11168",
+      "title": "To amend the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 to modify the amount of duties on countries that purchase Russian-origin crude oil or natural gas or facilitate sanctions evasion.",
+      "latest_action_date": "2026-11-30",
+      "latest_action": "Referred to the House Committee on Ways and Means.",
+      "matched_keywords": [
+        "sanction"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11168"
+    },
+    {
+      "congress": 119,
+      "number": "S.5171",
+      "title": "Children's Artificial Intelligence Toy Safety Act of 2026",
+      "latest_action_date": "2026-11-30",
+      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 737.",
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5171"
     },
     {
       "congress": 119,
