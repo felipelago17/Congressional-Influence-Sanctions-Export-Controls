@@ -1,92 +1,33 @@
 # Sanctions and export-control lists (OpenSanctions)
 
-*Auto-generated 2026-11-30 20:29 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
+*Auto-generated 2026-12-02 04:56 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
 
 ## List statistics
 
 | List | Entities | Last change | New in last 7 days |
 |---|---|---|---|
-| [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73243 | 2026-11-23 | 30 |
+| [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73243 | 2026-11-23 | 0 |
 | [OFAC Consolidated (non-SDN) List](https://www.opensanctions.org/datasets/us_ofac_cons/) | 2064 | 2026-11-04 | 0 |
 | [BIS Denied Persons List](https://www.opensanctions.org/datasets/us_bis_denied/) | 876 | 2026-11-17 | 0 |
-| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30738 | 2026-11-24 | 37 |
-
-## New in OFAC Specially Designated Nationals (SDN) (last 7 days)
-
-| First seen | Name | Type | Countries | Programs |
-|---|---|---|---|---|
-| 2026-11-23 | [Valiollah Hemmati](https://www.opensanctions.org/entities/ofac-59123/) | Person | ir | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [Sayyed Mohammad Jalali](https://www.opensanctions.org/entities/ofac-59124/) | Person | ir | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [Royah Altahabia Trading L.L.C](https://www.opensanctions.org/entities/ofac-59178/) | Organization | ae | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [Robust Trading LLC](https://www.opensanctions.org/entities/ofac-59186/) | Organization | ae | IRAN-EO13871 - Executive Order 13871 (Iran) |
-| 2026-11-23 | [Rahbar Bazargani Nesim Baharan Qeshm Company](https://www.opensanctions.org/entities/ofac-59113/) | Organization | ir | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [RECAZ STAR GENERAL TRADING LLC](https://www.opensanctions.org/entities/ofac-59112/) | Organization | ae | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [Parviz Fazlju](https://www.opensanctions.org/entities/ofac-59232/) | Person | ir | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [OGA GLOBAL GENERAL TRADING L.L.C](https://www.opensanctions.org/entities/ofac-59117/) | Organization | ae | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [Nordic International Trading LLC](https://www.opensanctions.org/entities/ofac-59180/) | Organization | ae | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [Mohammad Hossein Abbasi](https://www.opensanctions.org/entities/ofac-59233/) | Person | ir | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [Mina Fashki and Partners Exchange Company](https://www.opensanctions.org/entities/ofac-59116/) | Organization | ir | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [Mina Fashki](https://www.opensanctions.org/entities/ofac-59125/) | Person | ir | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [Mellat Exchange Company](https://www.opensanctions.org/entities/ofac-59230/) | Organization | ir | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [Mahmoud Akhlaghi](https://www.opensanctions.org/entities/ofac-59231/) | Person | ir | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [MEETHALE RAW MATERIALS TRADING COMPANY LLC](https://www.opensanctions.org/entities/ofac-59122/) | Organization | ae | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [KHORE AL HILAL GOODS WHOLESALERS TRADING LLC](https://www.opensanctions.org/entities/ofac-59130/) | Organization | ae | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [Iran Center for Exchange of Currency and Gold](https://www.opensanctions.org/entities/ofac-59187/) | Organization | ir | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [Integral Petro Energy Trading LLC](https://www.opensanctions.org/entities/ofac-59185/) | Organization | ae | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [HEMRAJ TRADING L.L.C](https://www.opensanctions.org/entities/ofac-59114/) | Organization | ae | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [H N B TRADING CO LLC](https://www.opensanctions.org/entities/ofac-59110/) | Organization | ae | SDGT - Executive Order 13224 (Terrorism) |
-| 2026-11-23 | [GRANDEZ TRADING LIMITED](https://www.opensanctions.org/entities/ofac-59128/) | Organization | cn;hk | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [GRAND TARGET HEAVY EQUIPMENT AND MACHINERY SPARE PARTS TRADING L.L.C](https://www.opensanctions.org/entities/ofac-59111/) | Organization | ae | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [GESPL INTERNATIONAL GENERAL TRADING LLC](https://www.opensanctions.org/entities/ofac-59121/) | Organization | ae | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [Farzad Fashki](https://www.opensanctions.org/entities/ofac-59126/) | Person | ir | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [EWAN AL MADEENA GENERAL TRADING LLC](https://www.opensanctions.org/entities/ofac-59118/) | Organization | ae | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [DEXTEROUS GLOBAL DMCC](https://www.opensanctions.org/entities/ofac-59119/) | Organization | ae | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [Berkeley Trading LLC](https://www.opensanctions.org/entities/ofac-59184/) | Organization | ae | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [BOGAZICI GUMRUKLEME ITHALAT IHRACAT TURIZM PETROL URUNLERI SANAYI VE TICARET LIMITED SIRKETI](https://www.opensanctions.org/entities/ofac-59127/) | Organization | tr | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [Ali Kalhor](https://www.opensanctions.org/entities/ofac-59120/) | Person | ir | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-11-23 | [Alam Al Sahra Building Materials Trading Co. L.L.C](https://www.opensanctions.org/entities/ofac-59183/) | Organization | ae | IRAN-EO13902 - Executive Order 13902 (Iran) |
+| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30733 | 2026-11-30 | 13 |
 
 ## New in Consolidated Screening List (Commerce/State/Treasury) (last 7 days)
 
 | First seen | Name | Type | Countries | Programs |
 |---|---|---|---|---|
-| 2026-11-24 | [Swiftdata Pte. Ltd.](https://www.opensanctions.org/entities/trade-csl-d22d9bb498b648bd88087f228e85182ae1ffd7233bceed3a5be2818c/) | LegalEntity | sg | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR) |
-| 2026-11-24 | [Speedmatrix Sdn Bhd.](https://www.opensanctions.org/entities/trade-csl-e3bb180c90a07b1fb835ff2d62cfe3b48025f4f0582013688af42544/) | LegalEntity | my | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR) |
-| 2026-11-24 | [Pt Megaspeed International](https://www.opensanctions.org/entities/trade-csl-ca503b02739d0bd6d033c3209e21ad252569a805bcbc7976a113f9c4/) | LegalEntity | my | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR) |
-| 2026-11-24 | [Megaspeed International Pte. Ltd.](https://www.opensanctions.org/entities/trade-csl-815c588a6bc1e467bd71c20da9fd7b4f80c7f3aaa839a5782c2f2343/) | LegalEntity | sg | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR) |
-| 2026-11-24 | [Megaspeed (Thailand) Co., Ltd.](https://www.opensanctions.org/entities/trade-csl-0b0aa2e3730dad172f9b53b0ab2a6f8be1f85313eed79567c43570d2/) | LegalEntity | th | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR) |
-| 2026-11-24 | [MSFusion Sdn. Bhd.](https://www.opensanctions.org/entities/trade-csl-d02b8b1b6c44a506d66c3f311b5baebf5e90f77a2c4eeee49a4cee99/) | LegalEntity | my | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR) |
-| 2026-11-24 | [Apex Enterprise Solutions (Singapore) Private Limited](https://www.opensanctions.org/entities/trade-csl-bbd2e9b253e503a266315636753d45619f615ab4e29ae7c0840469b6/) | LegalEntity | sg | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR) |
-| 2026-11-23 | [ROYAH ALTAHABIA TRADING L.L.C](https://www.opensanctions.org/entities/ofac-59178/) | Organization |  |  |
-| 2026-11-23 | [ROBUST TRADING LLC](https://www.opensanctions.org/entities/ofac-59186/) | Organization |  |  |
-| 2026-11-23 | [RECAZ STAR GENERAL TRADING LLC](https://www.opensanctions.org/entities/ofac-59112/) | Organization |  |  |
-| 2026-11-23 | [RAHBAR BAZARGANI NESIM BAHARAN QESHM COMPANY](https://www.opensanctions.org/entities/ofac-59113/) | Organization |  |  |
-| 2026-11-23 | [OGA GLOBAL GENERAL TRADING L.L.C](https://www.opensanctions.org/entities/ofac-59117/) | Organization |  |  |
-| 2026-11-23 | [NORDIC INTERNATIONAL TRADING LLC](https://www.opensanctions.org/entities/ofac-59180/) | Organization |  |  |
-| 2026-11-23 | [MINA FASHKI AND PARTNERS EXCHANGE COMPANY](https://www.opensanctions.org/entities/ofac-59116/) | Organization |  |  |
-| 2026-11-23 | [MELLAT EXCHANGE COMPANY](https://www.opensanctions.org/entities/ofac-59230/) | Organization |  |  |
-| 2026-11-23 | [MEETHALE RAW MATERIALS TRADING COMPANY LLC](https://www.opensanctions.org/entities/ofac-59122/) | Organization |  |  |
-| 2026-11-23 | [KHORE AL HILAL GOODS WHOLESALERS TRADING LLC](https://www.opensanctions.org/entities/ofac-59130/) | Organization |  |  |
-| 2026-11-23 | [KALHOR, Ali](https://www.opensanctions.org/entities/ofac-59120/) | Person |  |  |
-| 2026-11-23 | [JALALI, Sayyed Mohammad](https://www.opensanctions.org/entities/ofac-59124/) | Person |  |  |
-| 2026-11-23 | [IRAN CENTER FOR EXCHANGE OF CURRENCY AND GOLD](https://www.opensanctions.org/entities/ofac-59187/) | Organization |  |  |
-| 2026-11-23 | [INTEGRAL PETRO ENERGY TRADING LLC](https://www.opensanctions.org/entities/ofac-59185/) | Organization |  |  |
-| 2026-11-23 | [HEMRAJ TRADING L.L.C](https://www.opensanctions.org/entities/ofac-59114/) | Organization |  |  |
-| 2026-11-23 | [HEMMATI, Valiollah](https://www.opensanctions.org/entities/ofac-59123/) | Person |  |  |
-| 2026-11-23 | [H N B TRADING CO LLC](https://www.opensanctions.org/entities/ofac-59110/) | Organization |  |  |
-| 2026-11-23 | [GRANDEZ TRADING LIMITED](https://www.opensanctions.org/entities/ofac-59128/) | Organization |  |  |
-| 2026-11-23 | [GRAND TARGET HEAVY EQUIPMENT AND MACHINERY SPARE PARTS TRADING L.L.C](https://www.opensanctions.org/entities/ofac-59111/) | Organization |  |  |
-| 2026-11-23 | [GESPL INTERNATIONAL GENERAL TRADING LLC](https://www.opensanctions.org/entities/ofac-59121/) | Organization |  |  |
-| 2026-11-23 | [FAZLJU, Parviz](https://www.opensanctions.org/entities/ofac-59232/) | Person |  |  |
-| 2026-11-23 | [FASHKI, Mina](https://www.opensanctions.org/entities/ofac-59125/) | Person |  |  |
-| 2026-11-23 | [FASHKI, Farzad](https://www.opensanctions.org/entities/ofac-59126/) | Person |  |  |
-| 2026-11-23 | [EWAN AL MADEENA GENERAL TRADING LLC](https://www.opensanctions.org/entities/ofac-59118/) | Organization |  |  |
-| 2026-11-23 | [DEXTEROUS GLOBAL DMCC](https://www.opensanctions.org/entities/ofac-59119/) | Organization |  |  |
-| 2026-11-23 | [BOGAZICI GUMRUKLEME ITHALAT IHRACAT TURIZM PETROL URUNLERI SANAYI VE TICARET LIMITED SIRKETI](https://www.opensanctions.org/entities/ofac-59127/) | Organization |  |  |
-| 2026-11-23 | [BERKELEY TRADING LLC](https://www.opensanctions.org/entities/ofac-59184/) | Organization |  |  |
-| 2026-11-23 | [ALAM AL SAHRA BUILDING MATERIALS TRADING CO. L.L.C](https://www.opensanctions.org/entities/ofac-59183/) | Organization |  |  |
-| 2026-11-23 | [AKHLAGHI, Mahmoud](https://www.opensanctions.org/entities/ofac-59231/) | Person |  |  |
-| 2026-11-23 | [ABBASI, Mohammad Hossein](https://www.opensanctions.org/entities/ofac-59233/) | Person |  |  |
+| 2026-11-30 | [UTAIR AVIATION JSC,](https://www.opensanctions.org/entities/NK-d75jvZ3gYr7z5WgfL5vK92/) | LegalEntity | ru | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-09-11 - 2027-09-11 |
+| 2026-11-30 | [URAL AIRLINES JSC](https://www.opensanctions.org/entities/NK-mDbquYrFvHaU72k3n5WwqH/) | LegalEntity | ru | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-09-24 - 2027-09-24 |
+| 2026-11-30 | [ROSSIYA AIRLINES](https://www.opensanctions.org/entities/NK-PdLQgKoNZER4e9jUzUJnU5/) | LegalEntity | ru | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-11-03 - 2027-11-03 |
+| 2026-11-30 | [PJSC AEROFLOT](https://www.opensanctions.org/entities/NK-LVyjEWp4GKdvHCQBysu8tQ/) | LegalEntity | ru | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-09-11 - 2027-09-11 |
+| 2026-11-30 | [MEHDI BAHRAMI](https://www.opensanctions.org/entities/NK-W8NTbWxm8Jw2UymWyY2tG3/) | LegalEntity | tr | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22 |
+| 2026-11-30 | [MAHMOUD AMINI](https://www.opensanctions.org/entities/NK-jefWnyALTJ5PFqFzwMWuNW/) | LegalEntity | ae | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 1022;Denied Persons List (DPL) - Bureau of In |
+| 2026-11-30 | [MAHAN AIR GENERAL TRADING LLC](https://www.opensanctions.org/entities/NK-huffMNDMksXxY2UdA7BQdj/) | LegalEntity | ae | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22 |
+| 2026-11-30 | [ISSAM ANWAR](https://www.opensanctions.org/entities/NK-gTyZgDzAvjg4otp7YB5KQs/) | LegalEntity | gb;lb;sy;tr | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22 |
+| 2026-11-30 | [GIE KERMAN AVIATION](https://www.opensanctions.org/entities/NK-kkDVTbM5gf2bdo4ngNii5Y/) | LegalEntity | fr | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22 |
+| 2026-11-30 | [AZUR AIR](https://www.opensanctions.org/entities/NK-nwtKQCy5zGiQEBUhEB9xDn/) | LegalEntity | ru | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-09-11 - 2027-09-11 |
+| 2026-11-30 | [ALI ABDULLAH ALHAY](https://www.opensanctions.org/entities/NK-iQJvdCcysR4iHTFPhSDMRv/) | LegalEntity | iq;sa | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22 |
+| 2026-11-30 | [AL NASER WINGS AIRLINES](https://www.opensanctions.org/entities/trade-csl-4b9702424c9ffa481691281b74beeadd0c83e7f3d18c4a8dfeb5daaa/) | LegalEntity | ae | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22 |
+| 2026-11-30 | [AIR FREIGHT LTD](https://www.opensanctions.org/entities/NK-XByaPf3XbL9uYqB7tRVJyZ/) | LegalEntity | ae;iq;jo | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22 |
 
 ---
 Designation volume is an **action** metric. It is never read as evidence of congressional influence unless a [graded linkage](../methodology/linkage-grades.md) is documented.

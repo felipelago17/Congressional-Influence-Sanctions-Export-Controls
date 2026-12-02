@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:29:15+00:00",
+  "generated_at": "2026-12-02T04:56:18+00:00",
   "new_days": 7,
   "datasets": [
     {
@@ -7,251 +7,10 @@
       "entity_count": 73243,
       "target_count": 20609,
       "last_change": "2026-11-23T18:11:34",
-      "last_export": "2026-11-30T20:10:34",
+      "last_export": "2026-12-02T04:10:04",
       "publisher_url": "https://ofac.treasury.gov/",
-      "new_targets": [
-        {
-          "name": "Valiollah Hemmati",
-          "schema": "Person",
-          "countries": "ir",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59123"
-        },
-        {
-          "name": "Sayyed Mohammad Jalali",
-          "schema": "Person",
-          "countries": "ir",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59124"
-        },
-        {
-          "name": "Royah Altahabia Trading L.L.C",
-          "schema": "Organization",
-          "countries": "ae",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59178"
-        },
-        {
-          "name": "Robust Trading LLC",
-          "schema": "Organization",
-          "countries": "ae",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13871 - Executive Order 13871 (Iran)",
-          "id": "ofac-59186"
-        },
-        {
-          "name": "Rahbar Bazargani Nesim Baharan Qeshm Company",
-          "schema": "Organization",
-          "countries": "ir",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59113"
-        },
-        {
-          "name": "RECAZ STAR GENERAL TRADING LLC",
-          "schema": "Organization",
-          "countries": "ae",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59112"
-        },
-        {
-          "name": "Parviz Fazlju",
-          "schema": "Person",
-          "countries": "ir",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59232"
-        },
-        {
-          "name": "OGA GLOBAL GENERAL TRADING L.L.C",
-          "schema": "Organization",
-          "countries": "ae",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59117"
-        },
-        {
-          "name": "Nordic International Trading LLC",
-          "schema": "Organization",
-          "countries": "ae",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59180"
-        },
-        {
-          "name": "Mohammad Hossein Abbasi",
-          "schema": "Person",
-          "countries": "ir",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59233"
-        },
-        {
-          "name": "Mina Fashki and Partners Exchange Company",
-          "schema": "Organization",
-          "countries": "ir",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59116"
-        },
-        {
-          "name": "Mina Fashki",
-          "schema": "Person",
-          "countries": "ir",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59125"
-        },
-        {
-          "name": "Mellat Exchange Company",
-          "schema": "Organization",
-          "countries": "ir",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59230"
-        },
-        {
-          "name": "Mahmoud Akhlaghi",
-          "schema": "Person",
-          "countries": "ir",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59231"
-        },
-        {
-          "name": "MEETHALE RAW MATERIALS TRADING COMPANY LLC",
-          "schema": "Organization",
-          "countries": "ae",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59122"
-        },
-        {
-          "name": "KHORE AL HILAL GOODS WHOLESALERS TRADING LLC",
-          "schema": "Organization",
-          "countries": "ae",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59130"
-        },
-        {
-          "name": "Iran Center for Exchange of Currency and Gold",
-          "schema": "Organization",
-          "countries": "ir",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59187"
-        },
-        {
-          "name": "Integral Petro Energy Trading LLC",
-          "schema": "Organization",
-          "countries": "ae",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59185"
-        },
-        {
-          "name": "HEMRAJ TRADING L.L.C",
-          "schema": "Organization",
-          "countries": "ae",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59114"
-        },
-        {
-          "name": "H N B TRADING CO LLC",
-          "schema": "Organization",
-          "countries": "ae",
-          "first_seen": "2026-11-23",
-          "programs": "SDGT - Executive Order 13224 (Terrorism)",
-          "id": "ofac-59110"
-        },
-        {
-          "name": "GRANDEZ TRADING LIMITED",
-          "schema": "Organization",
-          "countries": "cn;hk",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59128"
-        },
-        {
-          "name": "GRAND TARGET HEAVY EQUIPMENT AND MACHINERY SPARE PARTS TRADING L.L.C",
-          "schema": "Organization",
-          "countries": "ae",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59111"
-        },
-        {
-          "name": "GESPL INTERNATIONAL GENERAL TRADING LLC",
-          "schema": "Organization",
-          "countries": "ae",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59121"
-        },
-        {
-          "name": "Farzad Fashki",
-          "schema": "Person",
-          "countries": "ir",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59126"
-        },
-        {
-          "name": "EWAN AL MADEENA GENERAL TRADING LLC",
-          "schema": "Organization",
-          "countries": "ae",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59118"
-        },
-        {
-          "name": "DEXTEROUS GLOBAL DMCC",
-          "schema": "Organization",
-          "countries": "ae",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59119"
-        },
-        {
-          "name": "Berkeley Trading LLC",
-          "schema": "Organization",
-          "countries": "ae",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59184"
-        },
-        {
-          "name": "BOGAZICI GUMRUKLEME ITHALAT IHRACAT TURIZM PETROL URUNLERI SANAYI VE TICARET LIMITED SIRKETI",
-          "schema": "Organization",
-          "countries": "tr",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59127"
-        },
-        {
-          "name": "Ali Kalhor",
-          "schema": "Person",
-          "countries": "ir",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59120"
-        },
-        {
-          "name": "Alam Al Sahra Building Materials Trading Co. L.L.C",
-          "schema": "Organization",
-          "countries": "ae",
-          "first_seen": "2026-11-23",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59183"
-        }
-      ],
-      "new_target_count": 30,
+      "new_targets": [],
+      "new_target_count": 0,
       "label": "OFAC Specially Designated Nationals (SDN)"
     },
     {
@@ -259,7 +18,7 @@
       "entity_count": 2064,
       "target_count": 716,
       "last_change": "2026-11-04T18:36:35",
-      "last_export": "2026-11-30T18:35:05",
+      "last_export": "2026-12-02T04:35:04",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -270,7 +29,7 @@
       "entity_count": 876,
       "target_count": 373,
       "last_change": "2026-11-17T16:57:43",
-      "last_export": "2026-11-30T16:57:15",
+      "last_export": "2026-12-02T00:57:07",
       "publisher_url": "https://www.bis.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -278,310 +37,118 @@
     },
     {
       "slug": "us_trade_csl",
-      "entity_count": 30738,
-      "target_count": 24461,
-      "last_change": "2026-11-24T00:53:05",
-      "last_export": "2026-11-30T18:53:05",
+      "entity_count": 30733,
+      "target_count": 24458,
+      "last_change": "2026-11-30T21:53:04",
+      "last_export": "2026-12-02T03:53:04",
       "publisher_url": "https://www.trade.gov/",
       "new_targets": [
         {
-          "name": "Swiftdata Pte. Ltd.",
+          "name": "UTAIR AVIATION JSC,",
           "schema": "LegalEntity",
-          "countries": "sg",
-          "first_seen": "2026-11-24",
-          "programs": "Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR)",
-          "id": "trade-csl-d22d9bb498b648bd88087f228e85182ae1ffd7233bceed3a5be2818c"
+          "countries": "ru",
+          "first_seen": "2026-11-30",
+          "programs": "Denied Persons List (DPL) - Bureau of Industry and Security - 2026-09-11 - 2027-09-11",
+          "id": "NK-d75jvZ3gYr7z5WgfL5vK92"
         },
         {
-          "name": "Speedmatrix Sdn Bhd.",
+          "name": "URAL AIRLINES JSC",
           "schema": "LegalEntity",
-          "countries": "my",
-          "first_seen": "2026-11-24",
-          "programs": "Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR)",
-          "id": "trade-csl-e3bb180c90a07b1fb835ff2d62cfe3b48025f4f0582013688af42544"
+          "countries": "ru",
+          "first_seen": "2026-11-30",
+          "programs": "Denied Persons List (DPL) - Bureau of Industry and Security - 2026-09-24 - 2027-09-24",
+          "id": "NK-mDbquYrFvHaU72k3n5WwqH"
         },
         {
-          "name": "Pt Megaspeed International",
+          "name": "ROSSIYA AIRLINES",
           "schema": "LegalEntity",
-          "countries": "my",
-          "first_seen": "2026-11-24",
-          "programs": "Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR)",
-          "id": "trade-csl-ca503b02739d0bd6d033c3209e21ad252569a805bcbc7976a113f9c4"
+          "countries": "ru",
+          "first_seen": "2026-11-30",
+          "programs": "Denied Persons List (DPL) - Bureau of Industry and Security - 2026-11-03 - 2027-11-03",
+          "id": "NK-PdLQgKoNZER4e9jUzUJnU5"
         },
         {
-          "name": "Megaspeed International Pte. Ltd.",
+          "name": "PJSC AEROFLOT",
           "schema": "LegalEntity",
-          "countries": "sg",
-          "first_seen": "2026-11-24",
-          "programs": "Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR)",
-          "id": "trade-csl-815c588a6bc1e467bd71c20da9fd7b4f80c7f3aaa839a5782c2f2343"
+          "countries": "ru",
+          "first_seen": "2026-11-30",
+          "programs": "Denied Persons List (DPL) - Bureau of Industry and Security - 2026-09-11 - 2027-09-11",
+          "id": "NK-LVyjEWp4GKdvHCQBysu8tQ"
         },
         {
-          "name": "Megaspeed (Thailand) Co., Ltd.",
+          "name": "MEHDI BAHRAMI",
           "schema": "LegalEntity",
-          "countries": "th",
-          "first_seen": "2026-11-24",
-          "programs": "Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR)",
-          "id": "trade-csl-0b0aa2e3730dad172f9b53b0ab2a6f8be1f85313eed79567c43570d2"
+          "countries": "tr",
+          "first_seen": "2026-11-30",
+          "programs": "Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22",
+          "id": "NK-W8NTbWxm8Jw2UymWyY2tG3"
         },
         {
-          "name": "MSFusion Sdn. Bhd.",
+          "name": "MAHMOUD AMINI",
           "schema": "LegalEntity",
-          "countries": "my",
-          "first_seen": "2026-11-24",
-          "programs": "Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR)",
-          "id": "trade-csl-d02b8b1b6c44a506d66c3f311b5baebf5e90f77a2c4eeee49a4cee99"
+          "countries": "ae",
+          "first_seen": "2026-11-30",
+          "programs": "Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 1022;Denied Persons List (DPL) - Bureau of In",
+          "id": "NK-jefWnyALTJ5PFqFzwMWuNW"
         },
         {
-          "name": "Apex Enterprise Solutions (Singapore) Private Limited",
+          "name": "MAHAN AIR GENERAL TRADING LLC",
           "schema": "LegalEntity",
-          "countries": "sg",
-          "first_seen": "2026-11-24",
-          "programs": "Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR)",
-          "id": "trade-csl-bbd2e9b253e503a266315636753d45619f615ab4e29ae7c0840469b6"
+          "countries": "ae",
+          "first_seen": "2026-11-30",
+          "programs": "Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22",
+          "id": "NK-huffMNDMksXxY2UdA7BQdj"
         },
         {
-          "name": "ROYAH ALTAHABIA TRADING L.L.C",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59178"
+          "name": "ISSAM ANWAR",
+          "schema": "LegalEntity",
+          "countries": "gb;lb;sy;tr",
+          "first_seen": "2026-11-30",
+          "programs": "Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22",
+          "id": "NK-gTyZgDzAvjg4otp7YB5KQs"
         },
         {
-          "name": "ROBUST TRADING LLC",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59186"
+          "name": "GIE KERMAN AVIATION",
+          "schema": "LegalEntity",
+          "countries": "fr",
+          "first_seen": "2026-11-30",
+          "programs": "Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22",
+          "id": "NK-kkDVTbM5gf2bdo4ngNii5Y"
         },
         {
-          "name": "RECAZ STAR GENERAL TRADING LLC",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59112"
+          "name": "AZUR AIR",
+          "schema": "LegalEntity",
+          "countries": "ru",
+          "first_seen": "2026-11-30",
+          "programs": "Denied Persons List (DPL) - Bureau of Industry and Security - 2026-09-11 - 2027-09-11",
+          "id": "NK-nwtKQCy5zGiQEBUhEB9xDn"
         },
         {
-          "name": "RAHBAR BAZARGANI NESIM BAHARAN QESHM COMPANY",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59113"
+          "name": "ALI ABDULLAH ALHAY",
+          "schema": "LegalEntity",
+          "countries": "iq;sa",
+          "first_seen": "2026-11-30",
+          "programs": "Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22",
+          "id": "NK-iQJvdCcysR4iHTFPhSDMRv"
         },
         {
-          "name": "OGA GLOBAL GENERAL TRADING L.L.C",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59117"
+          "name": "AL NASER WINGS AIRLINES",
+          "schema": "LegalEntity",
+          "countries": "ae",
+          "first_seen": "2026-11-30",
+          "programs": "Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22",
+          "id": "trade-csl-4b9702424c9ffa481691281b74beeadd0c83e7f3d18c4a8dfeb5daaa"
         },
         {
-          "name": "NORDIC INTERNATIONAL TRADING LLC",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59180"
-        },
-        {
-          "name": "MINA FASHKI AND PARTNERS EXCHANGE COMPANY",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59116"
-        },
-        {
-          "name": "MELLAT EXCHANGE COMPANY",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59230"
-        },
-        {
-          "name": "MEETHALE RAW MATERIALS TRADING COMPANY LLC",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59122"
-        },
-        {
-          "name": "KHORE AL HILAL GOODS WHOLESALERS TRADING LLC",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59130"
-        },
-        {
-          "name": "KALHOR, Ali",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59120"
-        },
-        {
-          "name": "JALALI, Sayyed Mohammad",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59124"
-        },
-        {
-          "name": "IRAN CENTER FOR EXCHANGE OF CURRENCY AND GOLD",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59187"
-        },
-        {
-          "name": "INTEGRAL PETRO ENERGY TRADING LLC",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59185"
-        },
-        {
-          "name": "HEMRAJ TRADING L.L.C",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59114"
-        },
-        {
-          "name": "HEMMATI, Valiollah",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59123"
-        },
-        {
-          "name": "H N B TRADING CO LLC",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59110"
-        },
-        {
-          "name": "GRANDEZ TRADING LIMITED",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59128"
-        },
-        {
-          "name": "GRAND TARGET HEAVY EQUIPMENT AND MACHINERY SPARE PARTS TRADING L.L.C",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59111"
-        },
-        {
-          "name": "GESPL INTERNATIONAL GENERAL TRADING LLC",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59121"
-        },
-        {
-          "name": "FAZLJU, Parviz",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59232"
-        },
-        {
-          "name": "FASHKI, Mina",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59125"
-        },
-        {
-          "name": "FASHKI, Farzad",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59126"
-        },
-        {
-          "name": "EWAN AL MADEENA GENERAL TRADING LLC",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59118"
-        },
-        {
-          "name": "DEXTEROUS GLOBAL DMCC",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59119"
-        },
-        {
-          "name": "BOGAZICI GUMRUKLEME ITHALAT IHRACAT TURIZM PETROL URUNLERI SANAYI VE TICARET LIMITED SIRKETI",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59127"
-        },
-        {
-          "name": "BERKELEY TRADING LLC",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59184"
-        },
-        {
-          "name": "ALAM AL SAHRA BUILDING MATERIALS TRADING CO. L.L.C",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59183"
-        },
-        {
-          "name": "AKHLAGHI, Mahmoud",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59231"
-        },
-        {
-          "name": "ABBASI, Mohammad Hossein",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-11-23",
-          "programs": "",
-          "id": "ofac-59233"
+          "name": "AIR FREIGHT LTD",
+          "schema": "LegalEntity",
+          "countries": "ae;iq;jo",
+          "first_seen": "2026-11-30",
+          "programs": "Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22",
+          "id": "NK-XByaPf3XbL9uYqB7tRVJyZ"
         }
       ],
-      "new_target_count": 37,
+      "new_target_count": 13,
       "label": "Consolidated Screening List (Commerce/State/Treasury)"
     }
   ]
