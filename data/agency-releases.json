@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T05:01:04+00:00",
+  "generated_at": "2026-12-03T09:28:30+00:00",
   "sources_ok": [
     "DOJ RSS (25)",
     "BIS (52)",
@@ -153,6 +153,15 @@
     }
   ],
   "scan": [
+    {
+      "agency": "DOJ",
+      "title": "Dutch National Extradited After Indictment for Online Exploitation of Children",
+      "url": "https://www.justice.gov/usao-edwi/pr/dutch-national-extradited-after-indictment-online-exploitation-children",
+      "date": "2026-12-02",
+      "matched_keywords": [
+        "indict"
+      ]
+    },
     {
       "agency": "BIS",
       "title": "BIS Reaches Administrative Enforcement Settlement with Lambda Research Corporation",
@@ -432,6 +441,15 @@
     },
     {
       "agency": "OFAC",
+      "title": "Iran-related Designation",
+      "url": "https://ofac.treasury.gov/recent-actions/20261202",
+      "date": "2026-12-02",
+      "matched_keywords": [
+        "iran"
+      ]
+    },
+    {
+      "agency": "OFAC",
       "title": "Iran-related Designations",
       "url": "https://ofac.treasury.gov/recent-actions/20261123",
       "date": "2026-11-23",
@@ -483,16 +501,6 @@
       "date": "2026-11-04",
       "matched_keywords": [
         "ofac",
-        "iran",
-        "general license"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "Issuance of Amended Iran-related General License",
-      "url": "https://ofac.treasury.gov/recent-actions/20261029",
-      "date": "2026-10-29",
-      "matched_keywords": [
         "iran",
         "general license"
       ]
