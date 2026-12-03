@@ -109,3 +109,7 @@ No per-member scorecard is drawn from these; the pattern (bipartisan sponsorship
 ## Update (24 Nov 2026): Huang reinstated
 
 RTE reported on 23 Nov 2026 that Nvidia said it was bringing Jensen Huang back as CEO after determining he does not pose a national-security risk; the President praised the decision, and Sen. Warren, Rep. Bacon (R), Rep. Krishnamoorthi (D) and Rep. Ansari (D) criticised it, with calls for Huang and the board to answer Congress. No hearing date was shown. See [Krishnamoorthi positions](krishnamoorthi-nvidia-export-control-positions.md). Source tier: 3 (single news report; Nvidia's own statement not read).
+
+## Update (3 Dec 2026): Huang testifies publicly
+
+Huang testified before Senate Banking on 3 Dec; see the [hearing reading note](senate-banking-huang-hearing.md). Commerce Secretary Lutnick is reported to be scheduled for 17 Dec.
