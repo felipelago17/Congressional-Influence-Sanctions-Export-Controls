@@ -1,16 +1,25 @@
 {
-  "generated_at": "2026-12-02T04:56:18+00:00",
+  "generated_at": "2026-12-03T09:23:30+00:00",
   "new_days": 7,
   "datasets": [
     {
       "slug": "us_ofac_sdn",
-      "entity_count": 73243,
-      "target_count": 20609,
-      "last_change": "2026-11-23T18:11:34",
-      "last_export": "2026-12-02T04:10:04",
+      "entity_count": 73247,
+      "target_count": 20610,
+      "last_change": "2026-12-02T16:10:05",
+      "last_export": "2026-12-03T08:10:38",
       "publisher_url": "https://ofac.treasury.gov/",
-      "new_targets": [],
-      "new_target_count": 0,
+      "new_targets": [
+        {
+          "name": "Omer Farooq Butt",
+          "schema": "Person",
+          "countries": "ae;pk",
+          "first_seen": "2026-12-02",
+          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
+          "id": "ofac-59177"
+        }
+      ],
+      "new_target_count": 1,
       "label": "OFAC Specially Designated Nationals (SDN)"
     },
     {
@@ -18,7 +27,7 @@
       "entity_count": 2064,
       "target_count": 716,
       "last_change": "2026-11-04T18:36:35",
-      "last_export": "2026-12-02T04:35:04",
+      "last_export": "2026-12-03T08:35:05",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -26,10 +35,10 @@
     },
     {
       "slug": "us_bis_denied",
-      "entity_count": 876,
-      "target_count": 373,
-      "last_change": "2026-11-17T16:57:43",
-      "last_export": "2026-12-02T00:57:07",
+      "entity_count": 871,
+      "target_count": 372,
+      "last_change": "2026-12-03T08:57:05",
+      "last_export": "2026-12-03T08:57:05",
       "publisher_url": "https://www.bis.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -37,12 +46,20 @@
     },
     {
       "slug": "us_trade_csl",
-      "entity_count": 30733,
-      "target_count": 24458,
-      "last_change": "2026-11-30T21:53:04",
-      "last_export": "2026-12-02T03:53:04",
+      "entity_count": 30734,
+      "target_count": 24459,
+      "last_change": "2026-12-02T15:53:04",
+      "last_export": "2026-12-03T06:53:07",
       "publisher_url": "https://www.trade.gov/",
       "new_targets": [
+        {
+          "name": "BUTT, Omer Farooq",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-02",
+          "programs": "",
+          "id": "ofac-59177"
+        },
         {
           "name": "UTAIR AVIATION JSC,",
           "schema": "LegalEntity",
@@ -148,7 +165,7 @@
           "id": "NK-XByaPf3XbL9uYqB7tRVJyZ"
         }
       ],
-      "new_target_count": 13,
+      "new_target_count": 14,
       "label": "Consolidated Screening List (Commerce/State/Treasury)"
     }
   ]

@@ -1,20 +1,27 @@
 # Sanctions and export-control lists (OpenSanctions)
 
-*Auto-generated 2026-12-02 04:56 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
+*Auto-generated 2026-12-03 09:23 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
 
 ## List statistics
 
 | List | Entities | Last change | New in last 7 days |
 |---|---|---|---|
-| [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73243 | 2026-11-23 | 0 |
+| [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73247 | 2026-12-02 | 1 |
 | [OFAC Consolidated (non-SDN) List](https://www.opensanctions.org/datasets/us_ofac_cons/) | 2064 | 2026-11-04 | 0 |
-| [BIS Denied Persons List](https://www.opensanctions.org/datasets/us_bis_denied/) | 876 | 2026-11-17 | 0 |
-| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30733 | 2026-11-30 | 13 |
+| [BIS Denied Persons List](https://www.opensanctions.org/datasets/us_bis_denied/) | 871 | 2026-12-03 | 0 |
+| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30734 | 2026-12-02 | 14 |
+
+## New in OFAC Specially Designated Nationals (SDN) (last 7 days)
+
+| First seen | Name | Type | Countries | Programs |
+|---|---|---|---|---|
+| 2026-12-02 | [Omer Farooq Butt](https://www.opensanctions.org/entities/ofac-59177/) | Person | ae;pk | IRAN-EO13902 - Executive Order 13902 (Iran) |
 
 ## New in Consolidated Screening List (Commerce/State/Treasury) (last 7 days)
 
 | First seen | Name | Type | Countries | Programs |
 |---|---|---|---|---|
+| 2026-12-02 | [BUTT, Omer Farooq](https://www.opensanctions.org/entities/ofac-59177/) | Person |  |  |
 | 2026-11-30 | [UTAIR AVIATION JSC,](https://www.opensanctions.org/entities/NK-d75jvZ3gYr7z5WgfL5vK92/) | LegalEntity | ru | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-09-11 - 2027-09-11 |
 | 2026-11-30 | [URAL AIRLINES JSC](https://www.opensanctions.org/entities/NK-mDbquYrFvHaU72k3n5WwqH/) | LegalEntity | ru | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-09-24 - 2027-09-24 |
 | 2026-11-30 | [ROSSIYA AIRLINES](https://www.opensanctions.org/entities/NK-PdLQgKoNZER4e9jUzUJnU5/) | LegalEntity | ru | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-11-03 - 2027-11-03 |
