@@ -1,6 +1,6 @@
 # Congressional signals (Congress.gov API)
 
-*Auto-generated 2026-12-02 04:42 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
+*Auto-generated 2026-12-03 09:11 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
 
 ## Chamber composition (currently seated members)
 
@@ -8,8 +8,8 @@ Party totals by chamber from the Congress.gov member endpoint. Vacancies are not
 
 | Chamber | D | I | R | Seated |
 |---|---|---|---|---|
-| House | 214 | 1 | 218 | 433 |
-| Senate | 45 | 2 | 54 | 101 |
+| House | 221 | 1 | 227 | 449 |
+| Senate | 39 | 2 | 43 | 84 |
 
 ## Watchlist
 
@@ -37,12 +37,12 @@ Keywords: `sanction`, `export control`, `export administration`, `entity list`, 
 
 | Bill | Title | Latest action | Matched |
 |---|---|---|---|
-| [HR.3369](https://www.congress.gov/bill/118th-congress/house-bill/3369) | Artificial Intelligence Accountability Act | 2023-10-25 — Placed on the Union Calendar, Calendar No. 195. | artificial intelligence |
 | [S.5785](https://www.congress.gov/bill/119th-congress/senate-bill/5785) | Advancing Uniform Disclosure of Investments and Transparency of Artificial Intelligence Act | 2026-11-19 — Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. | artificial intelligence |
 | [S.5830](https://www.congress.gov/bill/119th-congress/senate-bill/5830) | A bill to require an expedited determination regarding the inclusion of Megaspeed International on the Entity List, to establish interim export controls, and for other purposes. | 2026-11-30 — Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. | export control, entity list |
-| [HR.11168](https://www.congress.gov/bill/119th-congress/house-bill/11168) | To amend the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 to modify the amount of duties on countries that purchase Russian-origin crude oil or natural gas or facilitate sanctions evasion. | 2026-11-30 — Referred to the House Committee on Ways and Means. | sanction |
+| [HR.11168](https://www.congress.gov/bill/119th-congress/house-bill/11168) | Strengthening Sanctions on Russia Act | 2026-11-30 — Referred to the House Committee on Ways and Means. | sanction |
 | [S.5171](https://www.congress.gov/bill/119th-congress/senate-bill/5171) | Children's Artificial Intelligence Toy Safety Act of 2026 | 2026-11-30 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 737. | artificial intelligence |
 | [HR.10076](https://www.congress.gov/bill/119th-congress/house-bill/10076) | Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 | 2026-08-10 — Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, Oversight and Government Reform, Financial Services, Ways and Means, Rules, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | sanction |
+| [S.5171](https://www.congress.gov/bill/119th-congress/senate-bill/5171) | Children's Artificial Intelligence Toy Safety Act of 2026 | 2026-11-30 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 737. | artificial intelligence |
 
 ---
 Signals are facts about congressional activity. Any connection to an administration action is recorded separately in `trackers/linkages.yaml` with a [linkage grade](../methodology/linkage-grades.md).
