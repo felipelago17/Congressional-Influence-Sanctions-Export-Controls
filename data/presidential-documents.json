@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:54:36+00:00",
+  "generated_at": "2026-12-03T09:21:13+00:00",
   "source": "https://www.federalregister.gov/api/v1/documents.json",
   "scan_from": "2025-01-20",
   "keywords": [
@@ -109,6 +109,21 @@
     }
   ],
   "scan": [
+    {
+      "document_number": "2026-24499",
+      "title": "Presidential Determination on Eligibility of the Syrian Arab Republic To Receive Defense Articles and Defense Services Under the Foreign Assistance Act of 1961 and the Arms Export Control Act",
+      "type": "Presidential Document",
+      "subtype": "Determination",
+      "executive_order_number": null,
+      "signing_date": "2026-11-20",
+      "publication_date": "2026-12-02",
+      "citation": "91 FR 77763",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24499.pdf",
+      "matched_keywords": [
+        "export control"
+      ]
+    },
     {
       "document_number": "2026-22688",
       "title": "Continuation of the National Emergency With Respect to the Threat From Securities Investments That Finance Certain Companies of the People's Republic of China",
