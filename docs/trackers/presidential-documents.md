@@ -1,6 +1,6 @@
 # Presidential documents (Federal Register API)
 
-*Auto-generated 2026-12-03 09:21 UTC from the [Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1). Executive orders, proclamations and memoranda on sanctions, tariffs and export controls. Public-domain content. Not legal advice.*
+*Auto-generated 2026-12-04 16:20 UTC from the [Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1). Executive orders, proclamations and memoranda on sanctions, tariffs and export controls. Public-domain content. Not legal advice.*
 
 ## Resolved citations (targets)
 
@@ -19,6 +19,8 @@ Keywords: `sanction`, `tariff`, `duties`, `export control`, `export administrati
 
 | Signed | Type | EO No. | FR citation | Title | Matched |
 |---|---|---|---|---|---|
+| 2026-11-30 | Notice | — | [91 FR 79461](https://www.federalregister.gov/documents/2026/12/03/2026-24615/continuation-of-the-national-emergency-with-respect-to-the-global-illicit-drug-trade) | Continuation of the National Emergency With Respect to the Global Illicit Drug Trade | national emergency |
+| 2026-11-30 | Notice | — | [91 FR 79459](https://www.federalregister.gov/documents/2026/12/03/2026-24614/continuation-of-the-national-emergency-with-respect-to-serious-human-rights-abuse-and-corruption) | Continuation of the National Emergency With Respect to Serious Human Rights Abuse and Corruption | national emergency |
 | 2026-11-20 | Determination | — | [91 FR 77763](https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles) | Presidential Determination on Eligibility of the Syrian Arab Republic To Receive Defense Articles and Defense Services Under the Foreign Assistance Act of 1961 and the Arms Export Control Act | export control |
 | 2026-11-03 | Notice | — | [91 FR 69953](https://www.federalregister.gov/documents/2026/11/05/2026-22688/continuation-of-the-national-emergency-with-respect-to-the-threat-from-securities-investments-that) | Continuation of the National Emergency With Respect to the Threat From Securities Investments That Finance Certain Companies of the People's Republic of China | national emergency, china |
 | 2026-11-03 | Notice | — | [91 FR 69951](https://www.federalregister.gov/documents/2026/11/05/2026-22687/continuation-of-the-national-emergency-with-respect-to-the-situation-in-nicaragua) | Continuation of the National Emergency With Respect to the Situation in Nicaragua | national emergency |
