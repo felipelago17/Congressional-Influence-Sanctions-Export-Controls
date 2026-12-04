@@ -1,6 +1,6 @@
 # Sanctions and export-control lists (OpenSanctions)
 
-*Auto-generated 2026-12-03 09:23 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
+*Auto-generated 2026-12-04 16:22 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
 
 ## List statistics
 
@@ -8,8 +8,8 @@
 |---|---|---|---|
 | [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73247 | 2026-12-02 | 1 |
 | [OFAC Consolidated (non-SDN) List](https://www.opensanctions.org/datasets/us_ofac_cons/) | 2064 | 2026-11-04 | 0 |
-| [BIS Denied Persons List](https://www.opensanctions.org/datasets/us_bis_denied/) | 871 | 2026-12-03 | 0 |
-| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30734 | 2026-12-02 | 14 |
+| [BIS Denied Persons List](https://www.opensanctions.org/datasets/us_bis_denied/) | 871 | 2026-12-04 | 0 |
+| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30734 | 2026-12-03 | 14 |
 
 ## New in OFAC Specially Designated Nationals (SDN) (last 7 days)
 
@@ -27,7 +27,7 @@
 | 2026-11-30 | [ROSSIYA AIRLINES](https://www.opensanctions.org/entities/NK-PdLQgKoNZER4e9jUzUJnU5/) | LegalEntity | ru | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-11-03 - 2027-11-03 |
 | 2026-11-30 | [PJSC AEROFLOT](https://www.opensanctions.org/entities/NK-LVyjEWp4GKdvHCQBysu8tQ/) | LegalEntity | ru | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-09-11 - 2027-09-11 |
 | 2026-11-30 | [MEHDI BAHRAMI](https://www.opensanctions.org/entities/NK-W8NTbWxm8Jw2UymWyY2tG3/) | LegalEntity | tr | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22 |
-| 2026-11-30 | [MAHMOUD AMINI](https://www.opensanctions.org/entities/NK-jefWnyALTJ5PFqFzwMWuNW/) | LegalEntity | ae | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 1022;Denied Persons List (DPL) - Bureau of In |
+| 2026-11-30 | [MAHMOUD AMINI](https://www.opensanctions.org/entities/NK-jefWnyALTJ5PFqFzwMWuNW/) | LegalEntity | ae | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22 |
 | 2026-11-30 | [MAHAN AIR GENERAL TRADING LLC](https://www.opensanctions.org/entities/NK-huffMNDMksXxY2UdA7BQdj/) | LegalEntity | ae | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22 |
 | 2026-11-30 | [ISSAM ANWAR](https://www.opensanctions.org/entities/NK-gTyZgDzAvjg4otp7YB5KQs/) | LegalEntity | gb;lb;sy;tr | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22 |
 | 2026-11-30 | [GIE KERMAN AVIATION](https://www.opensanctions.org/entities/NK-kkDVTbM5gf2bdo4ngNii5Y/) | LegalEntity | fr | Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22 |

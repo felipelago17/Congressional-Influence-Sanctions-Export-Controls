@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:23:30+00:00",
+  "generated_at": "2026-12-04T16:22:09+00:00",
   "new_days": 7,
   "datasets": [
     {
@@ -7,7 +7,7 @@
       "entity_count": 73247,
       "target_count": 20610,
       "last_change": "2026-12-02T16:10:05",
-      "last_export": "2026-12-03T08:10:38",
+      "last_export": "2026-12-04T14:10:04",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [
         {
@@ -27,7 +27,7 @@
       "entity_count": 2064,
       "target_count": 716,
       "last_change": "2026-11-04T18:36:35",
-      "last_export": "2026-12-03T08:35:05",
+      "last_export": "2026-12-04T14:35:04",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -36,9 +36,9 @@
     {
       "slug": "us_bis_denied",
       "entity_count": 871,
-      "target_count": 372,
-      "last_change": "2026-12-03T08:57:05",
-      "last_export": "2026-12-03T08:57:05",
+      "target_count": 371,
+      "last_change": "2026-12-04T00:57:10",
+      "last_export": "2026-12-04T08:57:05",
       "publisher_url": "https://www.bis.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -48,8 +48,8 @@
       "slug": "us_trade_csl",
       "entity_count": 30734,
       "target_count": 24459,
-      "last_change": "2026-12-02T15:53:04",
-      "last_export": "2026-12-03T06:53:07",
+      "last_change": "2026-12-03T18:53:06",
+      "last_export": "2026-12-04T15:53:04",
       "publisher_url": "https://www.trade.gov/",
       "new_targets": [
         {
@@ -105,7 +105,7 @@
           "schema": "LegalEntity",
           "countries": "ae",
           "first_seen": "2026-11-30",
-          "programs": "Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 1022;Denied Persons List (DPL) - Bureau of In",
+          "programs": "Denied Persons List (DPL) - Bureau of Industry and Security - 2026-10-22 - 2027-10-22",
           "id": "NK-jefWnyALTJ5PFqFzwMWuNW"
         },
         {
