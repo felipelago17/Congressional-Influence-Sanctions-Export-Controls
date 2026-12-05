@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:05:58+00:00",
+  "generated_at": "2026-12-05T16:27:10+00:00",
   "source": "https://api.congress.gov/v3",
   "chamber_composition": {
     "House": {
@@ -147,28 +147,6 @@
   "scan": [
     {
       "congress": 119,
-      "number": "S.5785",
-      "title": "Advancing Uniform Disclosure of Investments and Transparency of Artificial Intelligence Act",
-      "latest_action_date": "2026-11-19",
-      "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "matched_keywords": [
-        "artificial intelligence"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5785"
-    },
-    {
-      "congress": 119,
-      "number": "S.5824",
-      "title": "Defense Artificial Intelligence Oversight Act of 2026",
-      "latest_action_date": "2026-11-30",
-      "latest_action": "Read twice and referred to the Committee on Armed Services.",
-      "matched_keywords": [
-        "artificial intelligence"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5824"
-    },
-    {
-      "congress": 119,
       "number": "S.5824",
       "title": "Defense Artificial Intelligence Oversight Act of 2026",
       "latest_action_date": "2026-11-30",
@@ -224,6 +202,39 @@
     },
     {
       "congress": 119,
+      "number": "S.5824",
+      "title": "Defense Artificial Intelligence Oversight Act of 2026",
+      "latest_action_date": "2026-11-30",
+      "latest_action": "Read twice and referred to the Committee on Armed Services.",
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5824"
+    },
+    {
+      "congress": 119,
+      "number": "HR.11168",
+      "title": "Strengthening Sanctions on Russia Act",
+      "latest_action_date": "2026-11-30",
+      "latest_action": "Referred to the House Committee on Ways and Means.",
+      "matched_keywords": [
+        "sanction"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11168"
+    },
+    {
+      "congress": 119,
+      "number": "HR.6029",
+      "title": "To amend the Bank Secrecy Act to exempt transactions with respect to cash reward payments by crime stopper organizations from certain currency transaction reports.",
+      "latest_action_date": "2025-11-12",
+      "latest_action": "Referred to the House Committee on Financial Services.",
+      "matched_keywords": [
+        "bank secrecy"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6029"
+    },
+    {
+      "congress": 119,
       "number": "HR.6029",
       "title": "To amend the Bank Secrecy Act to exempt transactions with respect to cash reward payments by crime stopper organizations from certain currency transaction reports.",
       "latest_action_date": "2025-11-12",
@@ -246,36 +257,14 @@
     },
     {
       "congress": 119,
-      "number": "HR.10076",
-      "title": "Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
-      "latest_action_date": "2026-08-10",
-      "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, Oversight and Government Reform, Financial Services, Ways and Means, Rules, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "number": "S.1755",
+      "title": "Hong Kong Judicial Sanctions Act",
+      "latest_action_date": "2025-05-14",
+      "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
       "matched_keywords": [
         "sanction"
       ],
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10076"
-    },
-    {
-      "congress": 119,
-      "number": "S.1110",
-      "title": "Leveraging Artificial Intelligence to Streamline the Code of Federal Regulations Act of 2025",
-      "latest_action_date": "2025-03-25",
-      "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-      "matched_keywords": [
-        "artificial intelligence"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1110"
-    },
-    {
-      "congress": 119,
-      "number": "S.1110",
-      "title": "Leveraging Artificial Intelligence to Streamline the Code of Federal Regulations Act of 2025",
-      "latest_action_date": "2025-03-25",
-      "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-      "matched_keywords": [
-        "artificial intelligence"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1110"
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1755"
     },
     {
       "congress": 119,
@@ -298,6 +287,17 @@
         "sanction"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5476"
+    },
+    {
+      "congress": 119,
+      "number": "HR.733",
+      "title": "To provide for a review of sanctions with respect to Hong Kong.",
+      "latest_action_date": "2025-01-24",
+      "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "matched_keywords": [
+        "sanction"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/733"
     }
   ]
 }
