@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:26:35+00:00",
+  "generated_at": "2026-12-05T16:37:00+00:00",
   "sources_ok": [
     "DOJ RSS (25)",
     "BIS (52)",
@@ -155,39 +155,11 @@
   "scan": [
     {
       "agency": "DOJ",
-      "title": "Member of Vast International Alien Smuggling Organization Sentenced",
-      "url": "https://www.justice.gov/opa/pr/member-vast-international-alien-smuggling-organization-sentenced",
-      "date": "2026-12-02",
-      "matched_keywords": [
-        "smuggl"
-      ]
-    },
-    {
-      "agency": "DOJ",
-      "title": "Chinese ‘Businesswoman’ Indicted on Charges of Acting as a Foreign Agent and Making False Statements to Federal Agencies",
-      "url": "https://www.justice.gov/opa/pr/chinese-businesswoman-indicted-charges-acting-foreign-agent-and-making-false-statements",
-      "date": "2026-12-01",
+      "title": "Felon Indicted for Possession of a Stolen Firearm",
+      "url": "https://www.justice.gov/usao-nv/pr/felon-indicted-possession-stolen-firearm",
+      "date": "2026-12-04",
       "matched_keywords": [
         "indict"
-      ]
-    },
-    {
-      "agency": "DOJ",
-      "title": "Colombian National Indicted in Scheme to Defraud  Victims of Ransomware Attacks",
-      "url": "https://www.justice.gov/opa/pr/colombian-national-indicted-scheme-defraud-victims-ransomware-attacks",
-      "date": "2026-11-25",
-      "matched_keywords": [
-        "indict"
-      ]
-    },
-    {
-      "agency": "DOJ",
-      "title": "Chinese Tech Giant Huawei and Subsidiaries Convicted of Sanctions Violations, Fraud, Conspiracy to Steal Trade Secrets, and Money Laundering",
-      "url": "https://www.justice.gov/opa/pr/chinese-tech-giant-huawei-and-subsidiaries-convicted-sanctions-violations-fraud-conspiracy",
-      "date": "2026-11-24",
-      "matched_keywords": [
-        "sanction",
-        "huawei"
       ]
     },
     {
