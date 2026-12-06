@@ -29,6 +29,7 @@ nav:
       - Sanctions Lists (OpenSanctions): trackers/sanctions-data.md
       - Enforcement Actions: trackers/enforcement-actions.md
   - Analysis:
+      - "US China business advisory on State Council decrees (Dec 2026)": analysis/us-china-business-advisory-state-council-decrees.md
       - "CBS on Nvidia partner VSTECS (Dec 2026)": analysis/cbs-vstecs-nvidia-partner.md
       - "Senate Banking hearing with Nvidia CEO Huang (Dec 2026)": analysis/senate-banking-huang-hearing.md
       - "OICTS Final Determination on RETN (Dec 2026)": analysis/oicts-final-determination-retn.md
