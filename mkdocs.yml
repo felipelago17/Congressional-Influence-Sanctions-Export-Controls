@@ -29,6 +29,7 @@ nav:
       - Sanctions Lists (OpenSanctions): trackers/sanctions-data.md
       - Enforcement Actions: trackers/enforcement-actions.md
   - Analysis:
+      - "CBS on Nvidia partner VSTECS (Dec 2026)": analysis/cbs-vstecs-nvidia-partner.md
       - "Senate Banking hearing with Nvidia CEO Huang (Dec 2026)": analysis/senate-banking-huang-hearing.md
       - "OICTS Final Determination on RETN (Dec 2026)": analysis/oicts-final-determination-retn.md
       - "Sphere Labs: blocking the map isn't enough (Nov 2026)": analysis/sphere-labs-blocking-the-map-circumvention-risk.md
