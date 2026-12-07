@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T16:33:55+00:00",
+  "generated_at": "2026-12-07T20:58:52+00:00",
   "new_days": 7,
   "datasets": [
     {
       "slug": "us_ofac_sdn",
-      "entity_count": 73247,
-      "target_count": 20610,
-      "last_change": "2026-12-02T16:10:05",
-      "last_export": "2026-12-06T16:10:04",
+      "entity_count": 72986,
+      "target_count": 20548,
+      "last_change": "2026-12-07T16:10:05",
+      "last_export": "2026-12-07T20:10:35",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [
         {
@@ -27,7 +27,7 @@
       "entity_count": 2064,
       "target_count": 716,
       "last_change": "2026-11-04T18:36:35",
-      "last_export": "2026-12-06T14:35:05",
+      "last_export": "2026-12-07T20:35:05",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -38,7 +38,7 @@
       "entity_count": 871,
       "target_count": 370,
       "last_change": "2026-12-06T00:57:11",
-      "last_export": "2026-12-06T08:57:05",
+      "last_export": "2026-12-07T16:57:05",
       "publisher_url": "https://www.bis.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -46,10 +46,10 @@
     },
     {
       "slug": "us_trade_csl",
-      "entity_count": 30733,
-      "target_count": 24458,
+      "entity_count": 30671,
+      "target_count": 24396,
       "last_change": "2026-12-03T18:53:06",
-      "last_export": "2026-12-06T15:53:05",
+      "last_export": "2026-12-07T18:53:04",
       "publisher_url": "https://www.trade.gov/",
       "new_targets": [
         {
