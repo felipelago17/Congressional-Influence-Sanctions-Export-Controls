@@ -29,6 +29,8 @@ nav:
       - Sanctions Lists (OpenSanctions): trackers/sanctions-data.md
       - Enforcement Actions: trackers/enforcement-actions.md
   - Analysis:
+      - "CBS on Nvidia Mellanox and Beijing agreement (Dec 2026)": analysis/cbs-nvidia-mellanox-beijing-agreement.md
+      - "Nvidia compliance overhaul and NDAA lobbying (Dec 2026)": analysis/nvidia-compliance-overhaul-and-ndaa-lobbying.md
       - "CTS net assessment of US-China AI compute (Dec 2026)": analysis/cts-us-china-net-assessment-ai-compute.md
       - "US China business advisory on State Council decrees (Dec 2026)": analysis/us-china-business-advisory-state-council-decrees.md
       - "CBS on Nvidia partner VSTECS (Dec 2026)": analysis/cbs-vstecs-nvidia-partner.md
