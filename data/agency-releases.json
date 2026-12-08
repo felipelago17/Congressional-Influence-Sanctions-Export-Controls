@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:01:53+00:00",
+  "generated_at": "2026-12-08T19:48:34+00:00",
   "sources_ok": [
     "DOJ RSS (25)",
     "BIS (52)",
@@ -155,53 +155,28 @@
   "scan": [
     {
       "agency": "DOJ",
-      "title": "Washington Return Preparer Indicted for Conspiracy and Preparing False Tax Returns",
-      "url": "https://www.justice.gov/opa/pr/washington-return-preparer-indicted-conspiracy-and-preparing-false-tax-returns",
-      "date": "2026-12-07",
+      "title": "Three Defendants Charged In Superseding Indictment With Conspiring To Divert U.S. Technology To China",
+      "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "date": "2026-12-08",
       "matched_keywords": [
-        "indict"
+        "indict",
+        "china"
       ]
     },
     {
       "agency": "DOJ",
-      "title": "Illegal Alien from Mexico Pleads Guilty for Role in Deadly Human Smuggling Scheme That Killed 7 Aliens Earlier This Year",
-      "url": "https://www.justice.gov/usao-wdtx/pr/illegal-alien-mexico-pleads-guilty-role-deadly-human-smuggling-scheme-killed-7-aliens",
-      "date": "2026-12-07",
+      "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "date": "2026-12-08",
       "matched_keywords": [
-        "smuggl"
+        "indict",
+        "china"
       ]
     },
     {
       "agency": "DOJ",
-      "title": "31 Foreign Nationals Indicted in $730 Million ACA Enrollment Fraud Scheme",
-      "url": "https://www.justice.gov/usao-wdmo/pr/31-foreign-nationals-indicted-730-million-aca-enrollment-fraud-scheme",
-      "date": "2026-12-07",
-      "matched_keywords": [
-        "indict"
-      ]
-    },
-    {
-      "agency": "DOJ",
-      "title": "Three Dallas men indicted on federal drug trafficking and firearms charges",
-      "url": "https://www.justice.gov/usao-ndtx/pr/three-dallas-men-indicted-federal-drug-trafficking-and-firearms-charges",
-      "date": "2026-12-07",
-      "matched_keywords": [
-        "indict"
-      ]
-    },
-    {
-      "agency": "DOJ",
-      "title": "Fort Worth man indicted in methamphetamine trafficking conspiracy",
-      "url": "https://www.justice.gov/usao-ndtx/pr/fort-worth-man-indicted-methamphetamine-trafficking-conspiracy",
-      "date": "2026-12-07",
-      "matched_keywords": [
-        "indict"
-      ]
-    },
-    {
-      "agency": "DOJ",
-      "title": "31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme",
-      "url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme",
+      "title": "Fort White Man Indicted for Attempting to Meet a 13-Year-Old Child to Engage in Sexual Activity",
+      "url": "https://www.justice.gov/usao-mdfl/pr/fort-white-man-indicted-attempting-meet-13-year-old-child-engage-sexual-activity",
       "date": "2026-12-07",
       "matched_keywords": [
         "indict"
@@ -482,6 +457,16 @@
       "date": "2026-06-17",
       "matched_keywords": [
         "settlement"
+      ]
+    },
+    {
+      "agency": "OFAC",
+      "title": "Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
+      "url": "https://ofac.treasury.gov/recent-actions/20261208",
+      "date": "2026-12-08",
+      "matched_keywords": [
+        "russia",
+        "iran"
       ]
     },
     {

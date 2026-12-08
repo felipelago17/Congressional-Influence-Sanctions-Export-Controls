@@ -1,6 +1,6 @@
 # Agency enforcement releases (DOJ · BIS · OFAC)
 
-*Auto-generated 2026-12-07 21:01 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered. Public-domain content. Not legal advice.*
+*Auto-generated 2026-12-08 19:48 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered. Public-domain content. Not legal advice.*
 
 Sources reachable this run: DOJ RSS (25), BIS (52), OFAC (64)
 
@@ -26,12 +26,10 @@ Keywords: `sanction`, `export control`, `export administration`, `entity list`, 
 
 | Date | Agency | Title | Matched |
 |---|---|---|---|
-| 2026-12-07 | DOJ | [Washington Return Preparer Indicted for Conspiracy and Preparing False Tax Returns](https://www.justice.gov/opa/pr/washington-return-preparer-indicted-conspiracy-and-preparing-false-tax-returns) | indict |
-| 2026-12-07 | DOJ | [Illegal Alien from Mexico Pleads Guilty for Role in Deadly Human Smuggling Scheme That Killed 7 Aliens Earlier This Year](https://www.justice.gov/usao-wdtx/pr/illegal-alien-mexico-pleads-guilty-role-deadly-human-smuggling-scheme-killed-7-aliens) | smuggl |
-| 2026-12-07 | DOJ | [31 Foreign Nationals Indicted in $730 Million ACA Enrollment Fraud Scheme](https://www.justice.gov/usao-wdmo/pr/31-foreign-nationals-indicted-730-million-aca-enrollment-fraud-scheme) | indict |
-| 2026-12-07 | DOJ | [Three Dallas men indicted on federal drug trafficking and firearms charges](https://www.justice.gov/usao-ndtx/pr/three-dallas-men-indicted-federal-drug-trafficking-and-firearms-charges) | indict |
-| 2026-12-07 | DOJ | [Fort Worth man indicted in methamphetamine trafficking conspiracy](https://www.justice.gov/usao-ndtx/pr/fort-worth-man-indicted-methamphetamine-trafficking-conspiracy) | indict |
-| 2026-12-07 | DOJ | [31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme](https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme) | indict |
+| 2026-12-08 | DOJ | [Three Defendants Charged In Superseding Indictment With Conspiring To Divert U.S. Technology To China](https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) | indict, china |
+| 2026-12-08 | DOJ | [Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) | indict, china |
+| 2026-12-08 | OFAC | [Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals](https://ofac.treasury.gov/recent-actions/20261208) | russia, iran |
+| 2026-12-07 | DOJ | [Fort White Man Indicted for Attempting to Meet a 13-Year-Old Child to Engage in Sexual Activity](https://www.justice.gov/usao-mdfl/pr/fort-white-man-indicted-attempting-meet-13-year-old-child-engage-sexual-activity) | indict |
 | 2026-12-02 | OFAC | [Iran-related Designation](https://ofac.treasury.gov/recent-actions/20261202) | iran |
 | 2026-11-23 | OFAC | [Iran-related Designations](https://ofac.treasury.gov/recent-actions/20261123) | iran |
 | 2026-11-20 | OFAC | [Iran Designations; Issuance of Cuba Frequently Asked Questions](https://ofac.treasury.gov/recent-actions/20261120) | iran |
