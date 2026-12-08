@@ -1,6 +1,6 @@
 # Congressional signals (Congress.gov API)
 
-*Auto-generated 2026-12-07 20:52 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
+*Auto-generated 2026-12-08 19:40 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
 
 ## Chamber composition (currently seated members)
 
@@ -37,20 +37,14 @@ Keywords: `sanction`, `export control`, `export administration`, `entity list`, 
 
 | Bill | Title | Latest action | Matched |
 |---|---|---|---|
-| [S.5785](https://www.congress.gov/bill/119th-congress/senate-bill/5785) | Advancing Uniform Disclosure of Investments and Transparency of Artificial Intelligence Act | 2026-11-19 — Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. | artificial intelligence |
 | [S.5824](https://www.congress.gov/bill/119th-congress/senate-bill/5824) | Defense Artificial Intelligence Oversight Act of 2026 | 2026-11-30 — Read twice and referred to the Committee on Armed Services. | artificial intelligence |
-| [HR.11168](https://www.congress.gov/bill/119th-congress/house-bill/11168) | Strengthening Sanctions on Russia Act | 2026-11-30 — Referred to the House Committee on Ways and Means. | sanction |
 | [S.5835](https://www.congress.gov/bill/119th-congress/senate-bill/5835) | A bill to require SelectUSA to coordinate with State-level economic development organizations to increase foreign direct investment in semiconductor-related manufacturing and production. | 2026-12-01 — Read twice and referred to the Committee on Commerce, Science, and Transportation. | semiconductor |
 | [S.4098](https://www.congress.gov/bill/119th-congress/senate-bill/4098) | Artificial Intelligence-Ready Data Act | 2026-03-16 — Read twice and referred to the Committee on Commerce, Science, and Transportation. | artificial intelligence |
-| [S.5785](https://www.congress.gov/bill/119th-congress/senate-bill/5785) | Advancing Uniform Disclosure of Investments and Transparency of Artificial Intelligence Act | 2026-11-19 — Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. | artificial intelligence |
+| [HR.11168](https://www.congress.gov/bill/119th-congress/house-bill/11168) | Strengthening Sanctions on Russia Act | 2026-11-30 — Referred to the House Committee on Ways and Means. | sanction |
 | [HR.6029](https://www.congress.gov/bill/119th-congress/house-bill/6029) | To amend the Bank Secrecy Act to exempt transactions with respect to cash reward payments by crime stopper organizations from certain currency transaction reports. | 2025-11-12 — Referred to the House Committee on Financial Services. | bank secrecy |
-| [S.5856](https://www.congress.gov/bill/119th-congress/senate-bill/5856) | A bill to incorporate independent monitors within artificial intelligence companies to evaluate and report risks relating to artificial intelligence and ensure transparency, and for other purposes. | 2026-12-03 — Read twice and referred to the Committee on Commerce, Science, and Transportation. | artificial intelligence |
-| [S.5856](https://www.congress.gov/bill/119th-congress/senate-bill/5856) | A bill to incorporate independent monitors within artificial intelligence companies to evaluate and report risks relating to artificial intelligence and ensure transparency, and for other purposes. | 2026-12-03 — Read twice and referred to the Committee on Commerce, Science, and Transportation. | artificial intelligence |
-| [S.5171](https://www.congress.gov/bill/119th-congress/senate-bill/5171) | Children's Artificial Intelligence Toy Safety Act of 2026 | 2026-11-30 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 737. | artificial intelligence |
-| [HR.3447](https://www.congress.gov/bill/119th-congress/house-bill/3447) | Chip Security Act | 2026-03-26 — Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 0. | chip security |
-| [S.1755](https://www.congress.gov/bill/119th-congress/senate-bill/1755) | Hong Kong Judicial Sanctions Act | 2025-05-14 — Read twice and referred to the Committee on Foreign Relations. | sanction |
 | [S.1110](https://www.congress.gov/bill/119th-congress/senate-bill/1110) | Leveraging Artificial Intelligence to Streamline the Code of Federal Regulations Act of 2025 | 2025-03-25 — Read twice and referred to the Committee on Homeland Security and Governmental Affairs. | artificial intelligence |
-| [HR.733](https://www.congress.gov/bill/119th-congress/house-bill/733) | To provide for a review of sanctions with respect to Hong Kong. | 2025-01-24 — Referred to the Committee on Foreign Affairs, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | sanction |
+| [S.1755](https://www.congress.gov/bill/119th-congress/senate-bill/1755) | Hong Kong Judicial Sanctions Act | 2025-05-14 — Read twice and referred to the Committee on Foreign Relations. | sanction |
+| [HR.3447](https://www.congress.gov/bill/119th-congress/house-bill/3447) | Chip Security Act | 2026-03-26 — Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 0. | chip security |
 
 ---
 Signals are facts about congressional activity. Any connection to an administration action is recorded separately in `trackers/linkages.yaml` with a [linkage grade](../methodology/linkage-grades.md).
