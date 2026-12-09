@@ -17,7 +17,7 @@ The authors estimate the US has about 8 times China's access to AI compute and m
 | Remote Access Security Act | cited in the remote-access discussion (p. 52) | context only |
 | Chip Security Act | cited for location verification (p. 48) | context only |
 | Stop Stealing Our Chips Act | described as Senate-passed; whistleblower rewards (p. 48) | context only |
-| MATCH Act | one extraction pass mentioned a DUV export-ban mandate; another did not | **unconfirmed** |
+| MATCH Act | one extraction pass mentioned a DUV export-ban mandate; another did not | CTS citation unconfirmed; the bill itself is confirmed by a Pillsbury alert of 8 Dec ([note](pillsbury-rasa-overwatch-match-ndaa.md)) |
 
 Aggregation by party and committee only; the paper names no members as sponsors in the text read.
 
