@@ -8,6 +8,7 @@
 - Chris Timura et al., "BIS Expands Advanced Computing Controls to Address Data Center Remote Access and Third Country Diversion", Gibson Dunn client alert, 18 Nov 2026 — https://www.gibsondunn.com/wp-content/uploads/2026/11/bis-expands-advanced-computing-controls-to-address-data-center-remote-access-and-third-country-diversion.pdf — **Tier 3** (law-firm alert; fetch summary only)
 - Wiley Rein, "BIS Issues Interim Final Rule on Remote Access to Supercomputing Capabilities", client alert, 19 Nov 2026 — https://www.wiley.law/alert-BIS-Issues-Interim-Final-Rule-on-Remote-Access-to-Supercomputing-Capabilities — **Tier 3** (law-firm alert; full text supplied by the user)
 - DLA Piper, "Closing the cloud loophole: New US chip controls hit China and Southeast Asia", client briefing, 20 Nov 2026 (PDF supplied by the user; Tier 3)
+- Orlando Cosme, "GPU loans after the remote access chips rule", Cosme LLC, 9 Dec 2026 (text supplied by the user; Tier 3)
 - BIS press release and display copy of the interim final rule (RIN 0694-AK50), 16 Nov 2026, as summarised in the sibling repository's case note — **Tier 1/2 in the original; not re-read for this note** (the IFR is a pre-publication draft; Federal Register publication was expected 19 Nov per Paul Hastings)
 - Congress.gov entries for H.R. 2683 and S. 3519, as recorded in [Congressional Signals](../trackers/congress-signals.md) — **Tier 1** (not re-queried today)
 
@@ -78,6 +79,15 @@ The [FY2027 NDAA note](fy27-ndaa-ai-chip-export-bills.md) said that if the Remot
 - **Winners and losers:** US-headquartered hyperscaler-anchored projects are expected to proceed largely unaffected; local, Chinese-linked or third-country operators face licensing delay. Preserves existing special arrangements for certain UAE shipments.
 - **Process and volatility:** 60-day comment period after publication; it flags that the rule's scope may become part of US-China trade talks, including a pending trilateral summit. That is a possible administration lever, not a congressional signal.
 - **Consistency:** matches the other alerts on the five-country licence, the 12,000,000 TPP test, the 90-day window and the recommender carve-out.
+
+## 2g. Additional points from Cosme LLC (Tier 3)
+
+*Cosme LLC article of 9 Dec 2026; text supplied by the user and read in full; paraphrased. The rule text and the congress.gov records it cites were not checked.*
+
+- **Dating.** The article cites the rule as published on 19 Nov 2026 (91 Fed. Reg. 74,970) with comments due 19 Jan 2027; earlier notes here rely on the 16 Nov public-inspection copy, which explains the two dates.
+- **RASA status as cited.** The House passed H.R. 2683 on 12 Jan 2026 by 369 to 22 and it was referred to Senate Banking on 13 Jan; the Senate bill S. 3519 was referred to the same committee on 17 Dec 2025 with no later action as of 7 Dec 2026, and has cosponsors from both parties. Both bills lapse unless enacted before the Congress ends on 3 Jan 2027, though a similar bill may return. This complements the NDAA-amendment route described in the [Pillsbury note](pillsbury-rasa-overwatch-match-ndaa.md).
+- **Scope point.** The author reads the rule as likely not reaching a cluster that stays in a U.S. data centre; RASA, which would extend authority to foreign persons' remote access, could. This is the gap the House bill is meant to close.
+- **Finance angle.** Secured lenders face the end-use controls on repossession and sale; see the [sibling case study](https://github.com/felipelago17/Sanctions-and-Export-Controls-AI-and-Oil). No congressional signal is attached to that analysis, and **no linkage grade is assigned**.
 
 ## 3. Assessment against the repository's framework
 
