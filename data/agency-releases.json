@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:48:34+00:00",
+  "generated_at": "2026-12-09T22:47:03+00:00",
   "sources_ok": [
     "DOJ RSS (25)",
     "BIS (52)",
@@ -155,29 +155,27 @@
   "scan": [
     {
       "agency": "DOJ",
-      "title": "Three Defendants Charged In Superseding Indictment With Conspiring To Divert U.S. Technology To China",
-      "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
-      "date": "2026-12-08",
+      "title": "Project Safe Schools: Federal grand jury returns a superseding indictment in case against elementary school teacher and former principal in conspiracy scheme, adding obscenity charges against teacher",
+      "url": "https://www.justice.gov/usao-ndtx/pr/project-safe-schools-federal-grand-jury-returns-superseding-indictment-case-against",
+      "date": "2026-12-09",
       "matched_keywords": [
-        "indict",
-        "china"
+        "indict"
       ]
     },
     {
       "agency": "DOJ",
-      "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
-      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
-      "date": "2026-12-08",
+      "title": "Federal Grand Jury Returns Indictment Against Two Louisville Men in Visa Fraud Conspiracy",
+      "url": "https://www.justice.gov/usao-wdky/pr/federal-grand-jury-returns-indictment-against-two-louisville-men-visa-fraud-conspiracy",
+      "date": "2026-12-09",
       "matched_keywords": [
-        "indict",
-        "china"
+        "indict"
       ]
     },
     {
       "agency": "DOJ",
-      "title": "Fort White Man Indicted for Attempting to Meet a 13-Year-Old Child to Engage in Sexual Activity",
-      "url": "https://www.justice.gov/usao-mdfl/pr/fort-white-man-indicted-attempting-meet-13-year-old-child-engage-sexual-activity",
-      "date": "2026-12-07",
+      "title": "Man Indicted for Distribution and Possession of Child Pornography",
+      "url": "https://www.justice.gov/usao-mn/pr/man-indicted-distribution-and-possession-child-pornography",
+      "date": "2026-12-09",
       "matched_keywords": [
         "indict"
       ]
@@ -511,15 +509,6 @@
       "title": "Iran Designation Update",
       "url": "https://ofac.treasury.gov/recent-actions/20261109",
       "date": "2026-11-09",
-      "matched_keywords": [
-        "iran"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "Iran-related Designations",
-      "url": "https://ofac.treasury.gov/recent-actions/20261106",
-      "date": "2026-11-06",
       "matched_keywords": [
         "iran"
       ]
