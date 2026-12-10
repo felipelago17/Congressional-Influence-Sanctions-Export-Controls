@@ -29,6 +29,7 @@ nav:
       - Sanctions Lists (OpenSanctions): trackers/sanctions-data.md
       - Enforcement Actions: trackers/enforcement-actions.md
   - Analysis:
+      - "CSET on Legal Limits of AI Export Controls (Dec 2026)": analysis/cset-legal-limits-export-controls-ai-models.md
       - "Pillsbury on RASA, OVERWATCH, MATCH in the NDAA (Dec 2026)": analysis/pillsbury-rasa-overwatch-match-ndaa.md
       - "SDNY indictment of Shao, Megaspeed servers (Dec 2026)": analysis/sdny-superseding-indictment-megaspeed.md
       - "CBS on Nvidia Mellanox and Beijing agreement (Dec 2026)": analysis/cbs-nvidia-mellanox-beijing-agreement.md
