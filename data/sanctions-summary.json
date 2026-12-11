@@ -1,15 +1,31 @@
 {
-  "generated_at": "2026-12-09T22:43:29+00:00",
+  "generated_at": "2026-12-11T00:36:04+00:00",
   "new_days": 7,
   "datasets": [
     {
       "slug": "us_ofac_sdn",
-      "entity_count": 73270,
-      "target_count": 20614,
-      "last_change": "2026-12-09T16:10:04",
-      "last_export": "2026-12-09T22:10:33",
+      "entity_count": 73279,
+      "target_count": 20616,
+      "last_change": "2026-12-10T16:10:04",
+      "last_export": "2026-12-11T00:13:51",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [
+        {
+          "name": "Sa'ad bin Atef al-Awlaki",
+          "schema": "Person",
+          "countries": "ye",
+          "first_seen": "2026-12-10",
+          "programs": "SDGT - Executive Order 13224 (Terrorism)",
+          "id": "ofac-59360"
+        },
+        {
+          "name": "Ibrahim Ahmed Mahmoud al-Qosi",
+          "schema": "Person",
+          "countries": "sd;ye",
+          "first_seen": "2026-12-10",
+          "programs": "SDGT - Executive Order 13224 (Terrorism)",
+          "id": "ofac-59361"
+        },
         {
           "name": "Virginio CONEJO CHAVEZ",
           "schema": "Person",
@@ -473,25 +489,9 @@
           "first_seen": "2026-12-08",
           "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
           "id": "ofac-59344"
-        },
-        {
-          "name": "Equus Mare Shipping and Trading Co. PTE. LTD.",
-          "schema": "Organization",
-          "countries": "sg",
-          "first_seen": "2026-12-08",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59328"
-        },
-        {
-          "name": "Dominion Ship Services LP",
-          "schema": "Organization",
-          "countries": "gb",
-          "first_seen": "2026-12-08",
-          "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59343"
         }
       ],
-      "new_target_count": 69,
+      "new_target_count": 70,
       "label": "OFAC Specially Designated Nationals (SDN)"
     },
     {
@@ -499,7 +499,7 @@
       "entity_count": 2064,
       "target_count": 716,
       "last_change": "2026-11-04T18:36:35",
-      "last_export": "2026-12-09T22:35:04",
+      "last_export": "2026-12-10T22:35:04",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -510,7 +510,7 @@
       "entity_count": 871,
       "target_count": 370,
       "last_change": "2026-12-06T00:57:11",
-      "last_export": "2026-12-09T16:57:06",
+      "last_export": "2026-12-10T16:57:05",
       "publisher_url": "https://www.bis.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -518,12 +518,28 @@
     },
     {
       "slug": "us_trade_csl",
-      "entity_count": 30737,
-      "target_count": 24462,
-      "last_change": "2026-12-09T15:53:05",
-      "last_export": "2026-12-09T21:53:04",
+      "entity_count": 30740,
+      "target_count": 24465,
+      "last_change": "2026-12-10T15:53:05",
+      "last_export": "2026-12-10T21:53:05",
       "publisher_url": "https://www.trade.gov/",
       "new_targets": [
+        {
+          "name": "AL-QOSI, Ibrahim Ahmed Mahmoud",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-10",
+          "programs": "",
+          "id": "ofac-59361"
+        },
+        {
+          "name": "AL-AWLAKI, Sa'ad bin Atef",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-10",
+          "programs": "",
+          "id": "ofac-59360"
+        },
         {
           "name": "VACACIONES VG, S.A. DE C.V.",
           "schema": "Organization",
@@ -987,25 +1003,9 @@
           "first_seen": "2026-12-08",
           "programs": "",
           "id": "ofac-59344"
-        },
-        {
-          "name": "EQUUS MARE SHIPPING AND TRADING CO. PTE. LTD.",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-12-08",
-          "programs": "",
-          "id": "ofac-59328"
-        },
-        {
-          "name": "DOMINION SHIP SERVICES LP",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-12-08",
-          "programs": "",
-          "id": "ofac-59343"
         }
       ],
-      "new_target_count": 69,
+      "new_target_count": 70,
       "label": "Consolidated Screening List (Commerce/State/Treasury)"
     }
   ]

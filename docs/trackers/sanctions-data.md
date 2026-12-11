@@ -1,20 +1,22 @@
 # Sanctions and export-control lists (OpenSanctions)
 
-*Auto-generated 2026-12-09 22:43 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
+*Auto-generated 2026-12-11 00:36 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
 
 ## List statistics
 
 | List | Entities | Last change | New in last 7 days |
 |---|---|---|---|
-| [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73270 | 2026-12-09 | 69 |
+| [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73279 | 2026-12-10 | 70 |
 | [OFAC Consolidated (non-SDN) List](https://www.opensanctions.org/datasets/us_ofac_cons/) | 2064 | 2026-11-04 | 0 |
 | [BIS Denied Persons List](https://www.opensanctions.org/datasets/us_bis_denied/) | 871 | 2026-12-06 | 0 |
-| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30737 | 2026-12-09 | 69 |
+| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30740 | 2026-12-10 | 70 |
 
 ## New in OFAC Specially Designated Nationals (SDN) (last 7 days)
 
 | First seen | Name | Type | Countries | Programs |
 |---|---|---|---|---|
+| 2026-12-10 | [Sa'ad bin Atef al-Awlaki](https://www.opensanctions.org/entities/ofac-59360/) | Person | ye | SDGT - Executive Order 13224 (Terrorism) |
+| 2026-12-10 | [Ibrahim Ahmed Mahmoud al-Qosi](https://www.opensanctions.org/entities/ofac-59361/) | Person | sd;ye | SDGT - Executive Order 13224 (Terrorism) |
 | 2026-12-09 | [Virginio CONEJO CHAVEZ](https://www.opensanctions.org/entities/ofac-59205/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) |
 | 2026-12-09 | [VACACIONES VG, S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59003/) | Organization | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) |
 | 2026-12-09 | [Susana GUTIERREZ AGUIRRE](https://www.opensanctions.org/entities/ofac-58877/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) |
@@ -73,15 +75,15 @@
 | 2026-12-08 | [Ioannis Flouris](https://www.opensanctions.org/entities/ofac-59335/) | Person | gr | SDGT - Executive Order 13224 (Terrorism) |
 | 2026-12-08 | [HAO FAN](https://www.opensanctions.org/entities/NK-iFC5enJc8Z4rH8Ny8NmUnt/) | Vessel | ni | IRAN-EO13902 - Executive Order 13902 (Iran) |
 | 2026-12-08 | [Everloading LP](https://www.opensanctions.org/entities/ofac-59344/) | Organization | gb | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-12-08 | [Equus Mare Shipping and Trading Co. PTE. LTD.](https://www.opensanctions.org/entities/ofac-59328/) | Organization | sg | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-12-08 | [Dominion Ship Services LP](https://www.opensanctions.org/entities/ofac-59343/) | Organization | gb | IRAN-EO13902 - Executive Order 13902 (Iran) |
 
-_Showing 60 of 69._
+_Showing 60 of 70._
 
 ## New in Consolidated Screening List (Commerce/State/Treasury) (last 7 days)
 
 | First seen | Name | Type | Countries | Programs |
 |---|---|---|---|---|
+| 2026-12-10 | [AL-QOSI, Ibrahim Ahmed Mahmoud](https://www.opensanctions.org/entities/ofac-59361/) | Person |  |  |
+| 2026-12-10 | [AL-AWLAKI, Sa'ad bin Atef](https://www.opensanctions.org/entities/ofac-59360/) | Person |  |  |
 | 2026-12-09 | [VACACIONES VG, S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59003/) | Organization |  |  |
 | 2026-12-09 | [SIDERCO S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59193/) | Organization |  |  |
 | 2026-12-09 | [SERVICIOS DLMAR, S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59002/) | Organization |  |  |
@@ -140,10 +142,8 @@ _Showing 60 of 69._
 | 2026-12-08 | [HAMED, Karim Mohamed Osman](https://www.opensanctions.org/entities/ofac-59338/) | Person |  |  |
 | 2026-12-08 | [FLOURIS, Ioannis](https://www.opensanctions.org/entities/ofac-59335/) | Person |  |  |
 | 2026-12-08 | [EVERLOADING LP](https://www.opensanctions.org/entities/ofac-59344/) | Organization |  |  |
-| 2026-12-08 | [EQUUS MARE SHIPPING AND TRADING CO. PTE. LTD.](https://www.opensanctions.org/entities/ofac-59328/) | Organization |  |  |
-| 2026-12-08 | [DOMINION SHIP SERVICES LP](https://www.opensanctions.org/entities/ofac-59343/) | Organization |  |  |
 
-_Showing 60 of 69._
+_Showing 60 of 70._
 
 ---
 Designation volume is an **action** metric. It is never read as evidence of congressional influence unless a [graded linkage](../methodology/linkage-grades.md) is documented.
