@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:34:38+00:00",
+  "generated_at": "2026-12-11T00:22:33+00:00",
   "source": "https://api.congress.gov/v3",
   "chamber_composition": {
     "House": {
@@ -80,10 +80,10 @@
         "R": 1
       },
       "cosponsor_party_counts": {
-        "D": 4,
+        "D": 5,
         "R": 3
       },
-      "cosponsor_total": 7,
+      "cosponsor_total": 8,
       "policy_area": "Foreign Trade and International Finance",
       "committees_url": "https://api.congress.gov/v3/bill/119/s/3519/committees?format=json",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3519"
@@ -147,17 +147,6 @@
   "scan": [
     {
       "congress": 119,
-      "number": "S.4098",
-      "title": "Artificial Intelligence-Ready Data Act",
-      "latest_action_date": "2026-03-16",
-      "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-      "matched_keywords": [
-        "artificial intelligence"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4098"
-    },
-    {
-      "congress": 119,
       "number": "S.2381",
       "title": "PROACTIV Artificial Intelligence Data Act of 2025",
       "latest_action_date": "2025-07-22",
@@ -169,14 +158,25 @@
     },
     {
       "congress": 119,
-      "number": "HR.6029",
-      "title": "To amend the Bank Secrecy Act to exempt transactions with respect to cash reward payments by crime stopper organizations from certain currency transaction reports.",
-      "latest_action_date": "2025-11-12",
-      "latest_action": "Referred to the House Committee on Financial Services.",
+      "number": "S.5824",
+      "title": "Defense Artificial Intelligence Oversight Act of 2026",
+      "latest_action_date": "2026-11-30",
+      "latest_action": "Read twice and referred to the Committee on Armed Services.",
       "matched_keywords": [
-        "bank secrecy"
+        "artificial intelligence"
       ],
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6029"
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5824"
+    },
+    {
+      "congress": 119,
+      "number": "S.5835",
+      "title": "Securing Semiconductor Supply Chains Act of 2025",
+      "latest_action_date": "2026-12-01",
+      "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "matched_keywords": [
+        "semiconductor"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5835"
     },
     {
       "congress": 119,
@@ -192,25 +192,80 @@
     },
     {
       "congress": 119,
-      "number": "HR.6029",
-      "title": "To amend the Bank Secrecy Act to exempt transactions with respect to cash reward payments by crime stopper organizations from certain currency transaction reports.",
-      "latest_action_date": "2025-11-12",
-      "latest_action": "Referred to the House Committee on Financial Services.",
-      "matched_keywords": [
-        "bank secrecy"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6029"
-    },
-    {
-      "congress": 119,
-      "number": "S.5171",
-      "title": "Children's Artificial Intelligence Toy Safety Act of 2026",
-      "latest_action_date": "2026-11-30",
-      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 737.",
+      "number": "S.5889",
+      "title": "A bill to impose a moratorium on the construction or upgrading of artificial intelligence data centers for 1 year.",
+      "latest_action_date": "2026-12-09",
+      "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "matched_keywords": [
         "artificial intelligence"
       ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5171"
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5889"
+    },
+    {
+      "congress": 119,
+      "number": "S.5886",
+      "title": "A bill to establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes.",
+      "latest_action_date": "2026-12-09",
+      "latest_action": "Read twice and referred to the Committee on the Judiciary.",
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5886"
+    },
+    {
+      "congress": 119,
+      "number": "HR.11312",
+      "title": "To establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes.",
+      "latest_action_date": "2026-12-09",
+      "latest_action": "Referred to the House Committee on the Judiciary.",
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11312"
+    },
+    {
+      "congress": 119,
+      "number": "HR.11305",
+      "title": "To require the Director of National Intelligence to establish a pilot program to assess the feasibility and advisability of facilitating the secure sharing or exchange of threat information with certain United States developers, deployers, and operators of artificial intelligence models and critical enabling infrastructure, and for other purposes.",
+      "latest_action_date": "2026-12-09",
+      "latest_action": "Referred to the House Permanent Select Committee on Intelligence.",
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11305"
+    },
+    {
+      "congress": 119,
+      "number": "HR.11301",
+      "title": "To require covered platforms to collect and maintain registration information from users who upload or download certain artificial intelligence models, agents, and tools, and for other purposes.",
+      "latest_action_date": "2026-12-09",
+      "latest_action": "Referred to the House Committee on Energy and Commerce.",
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11301"
+    },
+    {
+      "congress": 119,
+      "number": "HR.11285",
+      "title": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include quantum and semiconductor technologies, and for other purposes.",
+      "latest_action_date": "2026-12-09",
+      "latest_action": "Referred to the House Committee on Financial Services.",
+      "matched_keywords": [
+        "semiconductor"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11285"
+    },
+    {
+      "congress": 119,
+      "number": "HR.11293",
+      "title": "EXIM Sanctions Risk Mitigation Act",
+      "latest_action_date": "2026-12-09",
+      "latest_action": "Referred to the House Committee on Financial Services.",
+      "matched_keywords": [
+        "sanction"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11293"
     }
   ]
 }

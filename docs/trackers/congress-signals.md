@@ -1,6 +1,6 @@
 # Congressional signals (Congress.gov API)
 
-*Auto-generated 2026-12-09 22:34 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
+*Auto-generated 2026-12-11 00:22 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
 
 ## Chamber composition (currently seated members)
 
@@ -16,7 +16,7 @@ Party totals by chamber from the Congress.gov member endpoint. Vacancies are not
 | Bill | Title | Latest action | Sponsor | Cosponsors by party | Total |
 |---|---|---|---|---|---|
 | [HR.2683](https://www.congress.gov/bill/119th-congress/house-bill/2683) (119th) | Remote Access Security Act | 2026-01-13 — Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. | R 1 | D 9, R 8 | 17 |
-| [S.3519](https://www.congress.gov/bill/119th-congress/senate-bill/3519) (119th) | Remote Access Security Act | 2025-12-17 — Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. | R 1 | D 4, R 3 | 7 |
+| [S.3519](https://www.congress.gov/bill/119th-congress/senate-bill/3519) (119th) | Remote Access Security Act | 2025-12-17 — Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. | R 1 | D 5, R 3 | 8 |
 | [HR.5334](https://www.congress.gov/bill/119th-congress/house-bill/5334) (119th) | Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 | 2026-09-18 — Became Public Law No: 119-111. | D 1 | D 18, R 5 | 23 |
 
 ### Recorded votes on watchlist bills
@@ -37,12 +37,17 @@ Keywords: `sanction`, `export control`, `export administration`, `entity list`, 
 
 | Bill | Title | Latest action | Matched |
 |---|---|---|---|
-| [S.4098](https://www.congress.gov/bill/119th-congress/senate-bill/4098) | Artificial Intelligence-Ready Data Act | 2026-03-16 — Read twice and referred to the Committee on Commerce, Science, and Transportation. | artificial intelligence |
 | [S.2381](https://www.congress.gov/bill/119th-congress/senate-bill/2381) | PROACTIV Artificial Intelligence Data Act of 2025 | 2025-07-22 — Read twice and referred to the Committee on Commerce, Science, and Transportation. | artificial intelligence |
-| [HR.6029](https://www.congress.gov/bill/119th-congress/house-bill/6029) | To amend the Bank Secrecy Act to exempt transactions with respect to cash reward payments by crime stopper organizations from certain currency transaction reports. | 2025-11-12 — Referred to the House Committee on Financial Services. | bank secrecy |
+| [S.5824](https://www.congress.gov/bill/119th-congress/senate-bill/5824) | Defense Artificial Intelligence Oversight Act of 2026 | 2026-11-30 — Read twice and referred to the Committee on Armed Services. | artificial intelligence |
+| [S.5835](https://www.congress.gov/bill/119th-congress/senate-bill/5835) | Securing Semiconductor Supply Chains Act of 2025 | 2026-12-01 — Read twice and referred to the Committee on Commerce, Science, and Transportation. | semiconductor |
 | [HR.11251](https://www.congress.gov/bill/119th-congress/house-bill/11251) | To amend the Export Control Reform Act of 2018 to establish the Office of Technology Security in the Bureau of Industry and Security of the Department of Commerce, and for other purposes. | 2026-12-08 — Referred to the Committee on Foreign Affairs, and in addition to the Committee on Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | export control, bureau of industry and security |
-| [HR.6029](https://www.congress.gov/bill/119th-congress/house-bill/6029) | To amend the Bank Secrecy Act to exempt transactions with respect to cash reward payments by crime stopper organizations from certain currency transaction reports. | 2025-11-12 — Referred to the House Committee on Financial Services. | bank secrecy |
-| [S.5171](https://www.congress.gov/bill/119th-congress/senate-bill/5171) | Children's Artificial Intelligence Toy Safety Act of 2026 | 2026-11-30 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 737. | artificial intelligence |
+| [S.5889](https://www.congress.gov/bill/119th-congress/senate-bill/5889) | A bill to impose a moratorium on the construction or upgrading of artificial intelligence data centers for 1 year. | 2026-12-09 — Read twice and referred to the Committee on Commerce, Science, and Transportation. | artificial intelligence |
+| [S.5886](https://www.congress.gov/bill/119th-congress/senate-bill/5886) | A bill to establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes. | 2026-12-09 — Read twice and referred to the Committee on the Judiciary. | artificial intelligence |
+| [HR.11312](https://www.congress.gov/bill/119th-congress/house-bill/11312) | To establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes. | 2026-12-09 — Referred to the House Committee on the Judiciary. | artificial intelligence |
+| [HR.11305](https://www.congress.gov/bill/119th-congress/house-bill/11305) | To require the Director of National Intelligence to establish a pilot program to assess the feasibility and advisability of facilitating the secure sharing or exchange of threat information with certain United States developers, deployers, and operators of artificial intelligence models and critical enabling infrastructure, and for other purposes. | 2026-12-09 — Referred to the House Permanent Select Committee on Intelligence. | artificial intelligence |
+| [HR.11301](https://www.congress.gov/bill/119th-congress/house-bill/11301) | To require covered platforms to collect and maintain registration information from users who upload or download certain artificial intelligence models, agents, and tools, and for other purposes. | 2026-12-09 — Referred to the House Committee on Energy and Commerce. | artificial intelligence |
+| [HR.11285](https://www.congress.gov/bill/119th-congress/house-bill/11285) | To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include quantum and semiconductor technologies, and for other purposes. | 2026-12-09 — Referred to the House Committee on Financial Services. | semiconductor |
+| [HR.11293](https://www.congress.gov/bill/119th-congress/house-bill/11293) | EXIM Sanctions Risk Mitigation Act | 2026-12-09 — Referred to the House Committee on Financial Services. | sanction |
 
 ---
 Signals are facts about congressional activity. Any connection to an administration action is recorded separately in `trackers/linkages.yaml` with a [linkage grade](../methodology/linkage-grades.md).
