@@ -1,6 +1,6 @@
 # Agency enforcement releases (DOJ · BIS · OFAC)
 
-*Auto-generated 2026-12-09 22:47 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered. Public-domain content. Not legal advice.*
+*Auto-generated 2026-12-11 00:44 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered. Public-domain content. Not legal advice.*
 
 Sources reachable this run: DOJ RSS (25), BIS (52), OFAC (64)
 
@@ -26,15 +26,15 @@ Keywords: `sanction`, `export control`, `export administration`, `entity list`, 
 
 | Date | Agency | Title | Matched |
 |---|---|---|---|
-| 2026-12-09 | DOJ | [Project Safe Schools: Federal grand jury returns a superseding indictment in case against elementary school teacher and former principal in conspiracy scheme, adding obscenity charges against teacher](https://www.justice.gov/usao-ndtx/pr/project-safe-schools-federal-grand-jury-returns-superseding-indictment-case-against) | indict |
-| 2026-12-09 | DOJ | [Federal Grand Jury Returns Indictment Against Two Louisville Men in Visa Fraud Conspiracy](https://www.justice.gov/usao-wdky/pr/federal-grand-jury-returns-indictment-against-two-louisville-men-visa-fraud-conspiracy) | indict |
-| 2026-12-09 | DOJ | [Man Indicted for Distribution and Possession of Child Pornography](https://www.justice.gov/usao-mn/pr/man-indicted-distribution-and-possession-child-pornography) | indict |
+| 2026-12-10 | DOJ | [Former U.S. Army Soldier Sentenced for an Espionage Act Conspiracy to Obtain and Transmit National Defense Information to the People’s Republic of China](https://www.justice.gov/usao-or/pr/former-us-army-soldier-sentenced-espionage-act-conspiracy-obtain-and-transmit-national) | china |
+| 2026-12-10 | DOJ | [Former U.S. Army Soldier Sentenced For Espionage Act Conspiracy to Obtain and Transmit National Defense Information to the People’s Republic of China](https://www.justice.gov/opa/pr/former-us-army-soldier-sentenced-espionage-act-conspiracy-obtain-and-transmit-national) | china |
+| 2026-12-10 | DOJ | [Two Connecticut Men Indicted in Connection with 2021 Stolen Vehicles Investigation](https://www.justice.gov/usao-nh/pr/two-connecticut-men-indicted-connection-2021-stolen-vehicles-investigation) | indict |
+| 2026-12-10 | OFAC | [Counter Terrorism Designations and Designation Update; Issuance of Amended Venezuela-related General License and Frequently Asked Question](https://ofac.treasury.gov/recent-actions/20261210) | general license |
 | 2026-12-08 | OFAC | [Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals](https://ofac.treasury.gov/recent-actions/20261208) | russia, iran |
 | 2026-12-02 | OFAC | [Iran-related Designation](https://ofac.treasury.gov/recent-actions/20261202) | iran |
 | 2026-11-23 | OFAC | [Iran-related Designations](https://ofac.treasury.gov/recent-actions/20261123) | iran |
 | 2026-11-20 | OFAC | [Iran Designations; Issuance of Cuba Frequently Asked Questions](https://ofac.treasury.gov/recent-actions/20261120) | iran |
 | 2026-11-19 | OFAC | [Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions](https://ofac.treasury.gov/recent-actions/20261119) | russia, general license |
-| 2026-11-09 | OFAC | [Iran Designation Update](https://ofac.treasury.gov/recent-actions/20261109) | iran |
 | 2026-10-02 | BIS | [BIS Reaches Administrative Enforcement Settlement with Lambda Research Corporation](https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-lambda-research-corporation) | settlement |
 | 2026-10-02 | BIS | [BIS Reaches Administrative Enforcement Settlement with Lambda Research Corporation](https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-lambda-research-corporation) | settlement |
 | 2026-10-02 | BIS | [BIS Reaches Administrative Enforcement Settlement with Container Manufacturing Ltd.](https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-container-manufacturing-ltd.) | settlement |

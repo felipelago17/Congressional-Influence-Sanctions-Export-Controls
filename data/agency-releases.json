@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:47:03+00:00",
+  "generated_at": "2026-12-11T00:44:32+00:00",
   "sources_ok": [
     "DOJ RSS (25)",
     "BIS (52)",
@@ -155,27 +155,27 @@
   "scan": [
     {
       "agency": "DOJ",
-      "title": "Project Safe Schools: Federal grand jury returns a superseding indictment in case against elementary school teacher and former principal in conspiracy scheme, adding obscenity charges against teacher",
-      "url": "https://www.justice.gov/usao-ndtx/pr/project-safe-schools-federal-grand-jury-returns-superseding-indictment-case-against",
-      "date": "2026-12-09",
+      "title": "Former U.S. Army Soldier Sentenced for an Espionage Act Conspiracy to Obtain and Transmit National Defense Information to the People’s Republic of China",
+      "url": "https://www.justice.gov/usao-or/pr/former-us-army-soldier-sentenced-espionage-act-conspiracy-obtain-and-transmit-national",
+      "date": "2026-12-10",
       "matched_keywords": [
-        "indict"
+        "china"
       ]
     },
     {
       "agency": "DOJ",
-      "title": "Federal Grand Jury Returns Indictment Against Two Louisville Men in Visa Fraud Conspiracy",
-      "url": "https://www.justice.gov/usao-wdky/pr/federal-grand-jury-returns-indictment-against-two-louisville-men-visa-fraud-conspiracy",
-      "date": "2026-12-09",
+      "title": "Former U.S. Army Soldier Sentenced For Espionage Act Conspiracy to Obtain and Transmit National Defense Information to the People’s Republic of China",
+      "url": "https://www.justice.gov/opa/pr/former-us-army-soldier-sentenced-espionage-act-conspiracy-obtain-and-transmit-national",
+      "date": "2026-12-10",
       "matched_keywords": [
-        "indict"
+        "china"
       ]
     },
     {
       "agency": "DOJ",
-      "title": "Man Indicted for Distribution and Possession of Child Pornography",
-      "url": "https://www.justice.gov/usao-mn/pr/man-indicted-distribution-and-possession-child-pornography",
-      "date": "2026-12-09",
+      "title": "Two Connecticut Men Indicted in Connection with 2021 Stolen Vehicles Investigation",
+      "url": "https://www.justice.gov/usao-nh/pr/two-connecticut-men-indicted-connection-2021-stolen-vehicles-investigation",
+      "date": "2026-12-10",
       "matched_keywords": [
         "indict"
       ]
@@ -459,6 +459,15 @@
     },
     {
       "agency": "OFAC",
+      "title": "Counter Terrorism Designations and Designation Update; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
+      "url": "https://ofac.treasury.gov/recent-actions/20261210",
+      "date": "2026-12-10",
+      "matched_keywords": [
+        "general license"
+      ]
+    },
+    {
+      "agency": "OFAC",
       "title": "Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
       "url": "https://ofac.treasury.gov/recent-actions/20261208",
       "date": "2026-12-08",
@@ -502,15 +511,6 @@
       "matched_keywords": [
         "russia",
         "general license"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "Iran Designation Update",
-      "url": "https://ofac.treasury.gov/recent-actions/20261109",
-      "date": "2026-11-09",
-      "matched_keywords": [
-        "iran"
       ]
     },
     {
