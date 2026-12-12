@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T00:51:01+00:00",
+  "generated_at": "2026-12-12T23:24:22+00:00",
   "sources_ok": [
     "DOJ RSS (25)",
-    "BIS (52)",
+    "BIS (0)",
     "OFAC (64)"
   ],
   "sources_failed": [],
@@ -65,12 +65,7 @@
       "title_keywords": [
         "lambda research"
       ],
-      "resolved": {
-        "agency": "BIS",
-        "title": "BIS Reaches Administrative Enforcement Settlement with Lambda Research Corporation",
-        "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-lambda-research-corporation",
-        "date": "2026-10-02"
-      }
+      "resolved": null
     },
     {
       "id": "container-manufacturing-bis-2026-08",
@@ -79,12 +74,7 @@
       "title_keywords": [
         "container manufacturing"
       ],
-      "resolved": {
-        "agency": "BIS",
-        "title": "BIS Reaches Administrative Enforcement Settlement with Container Manufacturing Ltd.",
-        "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-container-manufacturing-ltd.",
-        "date": "2026-08-24"
-      }
+      "resolved": null
     },
     {
       "id": "plexon-bis-2026-08",
@@ -93,12 +83,7 @@
       "title_keywords": [
         "plexon"
       ],
-      "resolved": {
-        "agency": "BIS",
-        "title": "BIS Reaches Administrative Enforcement Settlement with Plexon, Inc.",
-        "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-plexon-inc.",
-        "date": "2026-08-14"
-      }
+      "resolved": null
     },
     {
       "id": "coastal-pva-bis-2026-04",
@@ -107,12 +92,7 @@
       "title_keywords": [
         "coastal pva"
       ],
-      "resolved": {
-        "agency": "BIS",
-        "title": "BIS Reaches Administrative Enforcement Settlement with Coastal PVA Technology, Inc.",
-        "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-coastal-pva-technology-inc.",
-        "date": "2026-04-14"
-      }
+      "resolved": null
     },
     {
       "id": "solventum-bis-2026-03",
@@ -121,12 +101,7 @@
       "title_keywords": [
         "solventum"
       ],
-      "resolved": {
-        "agency": "BIS",
-        "title": "BIS Reaches Administrative Enforcement Settlement with Solventum Corporation Order",
-        "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-solventum-corporation-order",
-        "date": "2026-03-27"
-      }
+      "resolved": null
     },
     {
       "id": "vizicom-bis-2026-02",
@@ -135,12 +110,7 @@
       "title_keywords": [
         "vizicom"
       ],
-      "resolved": {
-        "agency": "BIS",
-        "title": "BIS Reaches Administrative Enforcement Settlement with Vizicom ICT",
-        "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-vizicom-ict",
-        "date": "2026-02-25"
-      }
+      "resolved": null
     },
     {
       "id": "bulgarian-national-sentenced-2026-02",
@@ -188,283 +158,6 @@
       "date": "2026-12-11",
       "matched_keywords": [
         "indict"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "BIS Reaches Administrative Enforcement Settlement with Lambda Research Corporation",
-      "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-lambda-research-corporation",
-      "date": "2026-10-02",
-      "matched_keywords": [
-        "settlement"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "BIS Reaches Administrative Enforcement Settlement with Container Manufacturing Ltd.",
-      "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-container-manufacturing-ltd.",
-      "date": "2026-08-24",
-      "matched_keywords": [
-        "settlement"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "BIS Reaches Administrative Enforcement Settlement with Plexon, Inc.",
-      "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-plexon-inc.",
-      "date": "2026-08-14",
-      "matched_keywords": [
-        "settlement"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "Department of Commerce Streamlines Export Controls for Sound Suppressors",
-      "url": "https://www.bis.gov/press-release/department-commerce-streamlines-export-controls-sound-suppressors",
-      "date": "2026-07-27",
-      "matched_keywords": [
-        "export control"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "Department of Commerce Eases Export Controls for UAE",
-      "url": "https://www.bis.gov/press-release/department-commerce-eases-export-controls-uae",
-      "date": "2026-07-10",
-      "matched_keywords": [
-        "export control"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "Robert Bosch GmbH (Bosch) To Pay $36 Million Penalty to BIS for Violations Pertaining to Shipments to Huawei",
-      "url": "https://www.bis.gov/press-release/robert-bosch-gmbh-bosch-pay-36-million-penalty-bis-violations-pertaining-shipments-huawei",
-      "date": "2026-06-17",
-      "matched_keywords": [
-        "huawei",
-        "penalty"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "BIS Reaches Administrative Enforcement Settlement with Coastal PVA Technology, Inc.",
-      "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-coastal-pva-technology-inc.",
-      "date": "2026-04-14",
-      "matched_keywords": [
-        "settlement"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "BIS Reaches Administrative Enforcement Settlement with Solventum Corporation Order",
-      "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-solventum-corporation-order",
-      "date": "2026-03-27",
-      "matched_keywords": [
-        "settlement"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "BIS Reaches Administrative Enforcement Settlement with Teledyne FLIR LLC and its affiliates, FLIR Optoelectronic Technology (Shanghai) Co. Ltd. and Teledyne FLIR Commercial Systems Inc.",
-      "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-teledyne-flir-llc-its-affiliates-flir-optoelectronic",
-      "date": "2026-02-26",
-      "matched_keywords": [
-        "settlement"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "BIS Reaches Administrative Enforcement Settlement with Vizicom ICT",
-      "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-vizicom-ict",
-      "date": "2026-02-25",
-      "matched_keywords": [
-        "settlement"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "Applied Materials to Pay $252 Million Penalty to BIS for Illegally Exporting Semiconductor Manufacturing Equipment",
-      "url": "https://www.bis.gov/press-release/applied-materials-pay-252-million-penalty-bis-illegally-exporting-semiconductor-manufacturing-equipment",
-      "date": "2026-02-12",
-      "matched_keywords": [
-        "semiconductor",
-        "penalty"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "Department of Commerce Revises License Review Policy for Semiconductors Exported to China",
-      "url": "https://www.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china",
-      "date": "2026-01-13",
-      "matched_keywords": [
-        "semiconductor",
-        "china"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "BIS Imposes Administrative Penalty on Exyte Management GmbH",
-      "url": "https://www.bis.gov/press-release/bis-imposes-administrative-penalty-exyte-management-gmbh",
-      "date": "2026-01-07",
-      "matched_keywords": [
-        "penalty"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "BIS Reaches Administrative Enforcement Settlement with Luminultra Technologies, Inc.",
-      "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-luminultra-technologies-inc.",
-      "date": "2025-10-01",
-      "matched_keywords": [
-        "settlement"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "BIS Imposes Administrative Penalty on Hallewell Ventures Ltd.",
-      "url": "https://www.bis.gov/press-release/bis-imposes-administrative-penalty-hallewell-ventures-ltd",
-      "date": "2025-10-01",
-      "matched_keywords": [
-        "penalty"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "Department of Commerce Rescinds Biden-Era Firearms Rule, Restoring Common Sense to Export Controls on Civilian Firearms",
-      "url": "https://www.bis.gov/press-release/department-commerce-rescinds-biden-era-firearms-rule-restoring-common-sense-export-controls-civilian",
-      "date": "2025-09-29",
-      "matched_keywords": [
-        "export control"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "Department of Commerce Expands Entity List to Cover Affiliates of Listed Entities",
-      "url": "https://www.bis.gov/press-release/department-commerce-expands-entity-list-cover-affiliates-listed-entities",
-      "date": "2025-09-29",
-      "matched_keywords": [
-        "entity list"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "Department of Commerce Closes Export Controls Loophole for Foreign-Owned Semiconductor Fabs in China",
-      "url": "https://www.bis.gov/press-release/department-commerce-closes-export-controls-loophole-foreign-owned-semiconductor-fabs-china",
-      "date": "2025-08-29",
-      "matched_keywords": [
-        "export control",
-        "semiconductor",
-        "china"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "Commerce Eases Export Controls on Syria",
-      "url": "https://www.bis.gov/press-release/commerce-eases-export-controls-syria",
-      "date": "2025-08-28",
-      "matched_keywords": [
-        "export control"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "BIS Reaches Administrative Enforcement Settlement with Andritz Inc. ORDER",
-      "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-andritz-inc.-order",
-      "date": "2025-07-29",
-      "matched_keywords": [
-        "settlement"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "Cadence Design Systems to Pay $95 Million Penalty to BIS for Unauthorized Exports to Chinese Entities Tied to Development of Military Supercomputers",
-      "url": "https://www.bis.gov/press-release/cadence-design-systems-pay-95-million-penalty-bis-unauthorized-exports-chinese-entities-tied-development",
-      "date": "2025-07-28",
-      "matched_keywords": [
-        "penalty"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "BIS Reaches Administrative Enforcement Settlement with Alpha and Omega Semiconductor Incorporated ORDER",
-      "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-alpha-omega-semiconductor-incorporated-order",
-      "date": "2025-07-02",
-      "matched_keywords": [
-        "semiconductor",
-        "settlement"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "BIS Reaches Administrative Enforcement Settlement with Unicat Catalyst Technologies, LLC ORDER",
-      "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-unicat-catalyst-technologies-llc-order",
-      "date": "2025-06-23",
-      "matched_keywords": [
-        "settlement"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "Department of Commerce Announces Rescission of Biden-Era Artificial Intelligence Diffusion Rule, Strengthens Chip-Related Export Controls",
-      "url": "https://www.bis.gov/press-release/department-commerce-announces-rescission-biden-era-artificial-intelligence-diffusion-rule-strengthens",
-      "date": "2025-05-13",
-      "matched_keywords": [
-        "export control"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "Commerce Further Restricts China’s Super Intelligence and Advanced Computing Capabilities",
-      "url": "https://www.bis.gov/press-release/commerce-further-restricts-chinas-super-intelligence-advanced-computing-capabilities",
-      "date": "2025-03-25",
-      "matched_keywords": [
-        "china"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "BIS Reaches Administrative Enforcement Settlement with Lambda Research Corporation",
-      "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-lambda-research-corporation",
-      "date": "2026-10-02",
-      "matched_keywords": [
-        "settlement"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "BIS Reaches Administrative Enforcement Settlement with Container Manufacturing Ltd.",
-      "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-container-manufacturing-ltd.",
-      "date": "2026-10-02",
-      "matched_keywords": [
-        "settlement"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "BIS Reaches Administrative Enforcement Settlement with Plexon, Inc.",
-      "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-plexon-inc.",
-      "date": "2026-08-24",
-      "matched_keywords": [
-        "settlement"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "Robert Bosch GmbH (Bosch) To Pay $36 Million Penalty to BIS for Violations Pertaining to Shipments to Huawei",
-      "url": "https://www.bis.gov/press-release/robert-bosch-gmbh-bosch-pay-36-million-penalty-bis-violations-pertaining-shipments-huawei",
-      "date": "2026-08-14",
-      "matched_keywords": [
-        "huawei",
-        "penalty"
-      ]
-    },
-    {
-      "agency": "BIS",
-      "title": "BIS Reaches Administrative Enforcement Settlement with Coastal PVA Technology, Inc.",
-      "url": "https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-coastal-pva-technology-inc.",
-      "date": "2026-06-17",
-      "matched_keywords": [
-        "settlement"
       ]
     },
     {
