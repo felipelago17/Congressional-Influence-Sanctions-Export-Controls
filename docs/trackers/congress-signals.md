@@ -1,6 +1,6 @@
 # Congressional signals (Congress.gov API)
 
-*Auto-generated 2026-12-11 00:22 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
+*Auto-generated 2026-12-12 00:38 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
 
 ## Chamber composition (currently seated members)
 
@@ -9,7 +9,7 @@ Party totals by chamber from the Congress.gov member endpoint. Vacancies are not
 | Chamber | D | I | R | Seated |
 |---|---|---|---|---|
 | House | 213 | 1 | 218 | 432 |
-| Senate | 45 | 2 | 54 | 101 |
+| Senate | 45 | 2 | 53 | 100 |
 
 ## Watchlist
 
@@ -37,17 +37,23 @@ Keywords: `sanction`, `export control`, `export administration`, `entity list`, 
 
 | Bill | Title | Latest action | Matched |
 |---|---|---|---|
+| [S.3519](https://www.congress.gov/bill/119th-congress/senate-bill/3519) | Remote Access Security Act | 2025-12-17 — Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. | remote access |
 | [S.2381](https://www.congress.gov/bill/119th-congress/senate-bill/2381) | PROACTIV Artificial Intelligence Data Act of 2025 | 2025-07-22 — Read twice and referred to the Committee on Commerce, Science, and Transportation. | artificial intelligence |
-| [S.5824](https://www.congress.gov/bill/119th-congress/senate-bill/5824) | Defense Artificial Intelligence Oversight Act of 2026 | 2026-11-30 — Read twice and referred to the Committee on Armed Services. | artificial intelligence |
+| [S.5835](https://www.congress.gov/bill/119th-congress/senate-bill/5835) | Securing Semiconductor Supply Chains Act of 2025 | 2026-12-01 — Read twice and referred to the Committee on Commerce, Science, and Transportation. | semiconductor |
 | [S.5835](https://www.congress.gov/bill/119th-congress/senate-bill/5835) | Securing Semiconductor Supply Chains Act of 2025 | 2026-12-01 — Read twice and referred to the Committee on Commerce, Science, and Transportation. | semiconductor |
 | [HR.11251](https://www.congress.gov/bill/119th-congress/house-bill/11251) | To amend the Export Control Reform Act of 2018 to establish the Office of Technology Security in the Bureau of Industry and Security of the Department of Commerce, and for other purposes. | 2026-12-08 — Referred to the Committee on Foreign Affairs, and in addition to the Committee on Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | export control, bureau of industry and security |
-| [S.5889](https://www.congress.gov/bill/119th-congress/senate-bill/5889) | A bill to impose a moratorium on the construction or upgrading of artificial intelligence data centers for 1 year. | 2026-12-09 — Read twice and referred to the Committee on Commerce, Science, and Transportation. | artificial intelligence |
-| [S.5886](https://www.congress.gov/bill/119th-congress/senate-bill/5886) | A bill to establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes. | 2026-12-09 — Read twice and referred to the Committee on the Judiciary. | artificial intelligence |
 | [HR.11312](https://www.congress.gov/bill/119th-congress/house-bill/11312) | To establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes. | 2026-12-09 — Referred to the House Committee on the Judiciary. | artificial intelligence |
 | [HR.11305](https://www.congress.gov/bill/119th-congress/house-bill/11305) | To require the Director of National Intelligence to establish a pilot program to assess the feasibility and advisability of facilitating the secure sharing or exchange of threat information with certain United States developers, deployers, and operators of artificial intelligence models and critical enabling infrastructure, and for other purposes. | 2026-12-09 — Referred to the House Permanent Select Committee on Intelligence. | artificial intelligence |
 | [HR.11301](https://www.congress.gov/bill/119th-congress/house-bill/11301) | To require covered platforms to collect and maintain registration information from users who upload or download certain artificial intelligence models, agents, and tools, and for other purposes. | 2026-12-09 — Referred to the House Committee on Energy and Commerce. | artificial intelligence |
-| [HR.11285](https://www.congress.gov/bill/119th-congress/house-bill/11285) | To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include quantum and semiconductor technologies, and for other purposes. | 2026-12-09 — Referred to the House Committee on Financial Services. | semiconductor |
 | [HR.11293](https://www.congress.gov/bill/119th-congress/house-bill/11293) | EXIM Sanctions Risk Mitigation Act | 2026-12-09 — Referred to the House Committee on Financial Services. | sanction |
+| [S.5889](https://www.congress.gov/bill/119th-congress/senate-bill/5889) | A bill to impose a moratorium on the construction or upgrading of artificial intelligence data centers for 1 year. | 2026-12-09 — Read twice and referred to the Committee on Commerce, Science, and Transportation. | artificial intelligence |
+| [HRES.1694](https://www.congress.gov/bill/119th-congress/house-resolution/1694) | Expressing the sense of the House of Representatives that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk. | 2026-12-10 — Referred to the House Committee on Financial Services. | artificial intelligence |
+| [S.5886](https://www.congress.gov/bill/119th-congress/senate-bill/5886) | A bill to establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes. | 2026-12-09 — Read twice and referred to the Committee on the Judiciary. | artificial intelligence |
+| [HR.11312](https://www.congress.gov/bill/119th-congress/house-bill/11312) | To establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes. | 2026-12-09 — Referred to the House Committee on the Judiciary. | artificial intelligence |
+| [HR.11305](https://www.congress.gov/bill/119th-congress/house-bill/11305) | To require the Director of National Intelligence to establish a pilot program to assess the feasibility and advisability of facilitating the secure sharing or exchange of threat information with certain United States developers, deployers, and operators of artificial intelligence models and critical enabling infrastructure, and for other purposes. | 2026-12-09 — Referred to the House Permanent Select Committee on Intelligence. | artificial intelligence |
+| [HRES.1694](https://www.congress.gov/bill/119th-congress/house-resolution/1694) | Expressing the sense of the House of Representatives that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk. | 2026-12-10 — Referred to the House Committee on Financial Services. | artificial intelligence |
+| [S.5896](https://www.congress.gov/bill/119th-congress/senate-bill/5896) | A bill to direct the Secretary of Commerce to support the adoption and use of open artificial intelligence models developed by the United States persons, and for other purposes. | 2026-12-10 — Read twice and referred to the Committee on Commerce, Science, and Transportation. | artificial intelligence |
+| [S.5171](https://www.congress.gov/bill/119th-congress/senate-bill/5171) | Children's Artificial Intelligence Toy Safety Act of 2026 | 2026-12-10 — Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6151-6152; text: CR S6151-6152) | artificial intelligence |
 
 ---
 Signals are facts about congressional activity. Any connection to an administration action is recorded separately in `trackers/linkages.yaml` with a [linkage grade](../methodology/linkage-grades.md).
