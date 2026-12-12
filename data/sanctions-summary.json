@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:36:04+00:00",
+  "generated_at": "2026-12-12T00:46:45+00:00",
   "new_days": 7,
   "datasets": [
     {
@@ -7,7 +7,7 @@
       "entity_count": 73279,
       "target_count": 20616,
       "last_change": "2026-12-10T16:10:04",
-      "last_export": "2026-12-11T00:13:51",
+      "last_export": "2026-12-12T00:14:13",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [
         {
@@ -16,7 +16,7 @@
           "countries": "ye",
           "first_seen": "2026-12-10",
           "programs": "SDGT - Executive Order 13224 (Terrorism)",
-          "id": "ofac-59360"
+          "id": "NK-6TtNqpeFotuUV3oXd37kwB"
         },
         {
           "name": "Ibrahim Ahmed Mahmoud al-Qosi",
@@ -24,7 +24,7 @@
           "countries": "sd;ye",
           "first_seen": "2026-12-10",
           "programs": "SDGT - Executive Order 13224 (Terrorism)",
-          "id": "ofac-59361"
+          "id": "Q5984787"
         },
         {
           "name": "Virginio CONEJO CHAVEZ",
@@ -296,7 +296,7 @@
           "countries": "ae",
           "first_seen": "2026-12-08",
           "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59315"
+          "id": "NK-3DiKTH4Xbf3kDRmHLTrwvN"
         },
         {
           "name": "Viktor Baranskyi",
@@ -312,7 +312,7 @@
           "countries": "ae",
           "first_seen": "2026-12-08",
           "programs": "SDGT - Executive Order 13224 (Terrorism)",
-          "id": "ofac-59354"
+          "id": "NK-iQ2CVCdh8KBwa3qYaxXtGc"
         },
         {
           "name": "Societatea cu Răspundere Limitată ZOLOS SHIPPING",
@@ -320,7 +320,7 @@
           "countries": "md",
           "first_seen": "2026-12-08",
           "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59330"
+          "id": "NK-EZWBz9Trr9mKm2GBVy5uoW"
         },
         {
           "name": "Selma Shipping LP",
@@ -328,7 +328,7 @@
           "countries": "gb",
           "first_seen": "2026-12-08",
           "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59350"
+          "id": "NK-kDbAEvJaZtb4ZdPJJ5SF5s"
         },
         {
           "name": "Sapphire Maritime LTD",
@@ -344,7 +344,7 @@
           "countries": "md",
           "first_seen": "2026-12-08",
           "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59356"
+          "id": "NK-cDohAnnWKTATniPZUhB8n4"
         },
         {
           "name": "SALUTE LEGEND",
@@ -352,7 +352,7 @@
           "countries": "cn;hk",
           "first_seen": "2026-12-08",
           "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59316"
+          "id": "NK-8d2GTJckhAUqKCps8rhqhd"
         },
         {
           "name": "Progressive Tankers LP",
@@ -360,7 +360,7 @@
           "countries": "gb",
           "first_seen": "2026-12-08",
           "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59348"
+          "id": "NK-R8ixGDeCABbvwjE6aqhUgo"
         },
         {
           "name": "Powerful Super Limited",
@@ -368,7 +368,7 @@
           "countries": "cn;hk;vg",
           "first_seen": "2026-12-08",
           "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59314"
+          "id": "NK-Ue2ujmot4aBsHS4vVffjTP"
         },
         {
           "name": "Porto Shipping LP",
@@ -376,7 +376,7 @@
           "countries": "gb",
           "first_seen": "2026-12-08",
           "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59347"
+          "id": "NK-758QeNij5TTVfokv4yKHfv"
         },
         {
           "name": "Olima Ship Services LP",
@@ -384,7 +384,7 @@
           "countries": "gb",
           "first_seen": "2026-12-08",
           "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59345"
+          "id": "NK-Ebnj3cin6DptmLzK7cyDtV"
         },
         {
           "name": "Oleksii Kuznetsov",
@@ -392,7 +392,7 @@
           "countries": "gb;ua",
           "first_seen": "2026-12-08",
           "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59318"
+          "id": "NK-N66PrPT5rkrxmbdQMvGUTY"
         },
         {
           "name": "Ocean Wind Shipping LTD",
@@ -400,7 +400,7 @@
           "countries": "mh",
           "first_seen": "2026-12-08",
           "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59334"
+          "id": "NK-JiXsRzJepfXGeg5kaHyDPq"
         },
         {
           "name": "Naema Trading LP",
@@ -408,7 +408,7 @@
           "countries": "gb",
           "first_seen": "2026-12-08",
           "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59351"
+          "id": "NK-gDj3jSET4oYHgpAVMiSk8r"
         },
         {
           "name": "Mykhailo Ivanov",
@@ -416,7 +416,7 @@
           "countries": "ae;ua",
           "first_seen": "2026-12-08",
           "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59311"
+          "id": "NK-BTDgVTPtEAuKzXpVexiUA2"
         },
         {
           "name": "MRK Shipmanagement SRL",
@@ -424,7 +424,7 @@
           "countries": "md",
           "first_seen": "2026-12-08",
           "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59325"
+          "id": "NK-2cLzexx7sCiRmYABz6zuNb"
         },
         {
           "name": "Ludmila Romanovscaia",
@@ -432,7 +432,7 @@
           "countries": "md",
           "first_seen": "2026-12-08",
           "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59322"
+          "id": "NK-Rm8wy9W6pDrs54x5u34QWi"
         },
         {
           "name": "Lakan Prison",
@@ -440,7 +440,7 @@
           "countries": "ir",
           "first_seen": "2026-12-08",
           "programs": "CAATSA - IRAN - CAATSA - Section 106",
-          "id": "ofac-59359"
+          "id": "NK-VYYSoPJHYJZFQRaqUrjLuZ"
         },
         {
           "name": "Labrini Christoforidi",
@@ -448,7 +448,7 @@
           "countries": "gr",
           "first_seen": "2026-12-08",
           "programs": "SDGT - Executive Order 13224 (Terrorism)",
-          "id": "ofac-59339"
+          "id": "NK-8bMKqrUgu2JYxKohCncQza"
         },
         {
           "name": "Kirill Vladimirovich Averin",
@@ -456,7 +456,7 @@
           "countries": "ru;tr",
           "first_seen": "2026-12-08",
           "programs": "SDGT - Executive Order 13224 (Terrorism)",
-          "id": "ofac-59346"
+          "id": "NK-VRBZ6kqHKQYynyzZDV9mtM"
         },
         {
           "name": "Karim Mohamed Osman Hamed",
@@ -464,7 +464,7 @@
           "countries": "eg;gr",
           "first_seen": "2026-12-08",
           "programs": "SDGT - Executive Order 13224 (Terrorism)",
-          "id": "ofac-59338"
+          "id": "NK-eR9GWj5tUu3Q4APiv5XkEt"
         },
         {
           "name": "Ioannis Flouris",
@@ -472,7 +472,7 @@
           "countries": "gr",
           "first_seen": "2026-12-08",
           "programs": "SDGT - Executive Order 13224 (Terrorism)",
-          "id": "ofac-59335"
+          "id": "NK-2WdxN2EJyQETYqH4ZGxunk"
         },
         {
           "name": "HAO FAN",
@@ -488,7 +488,7 @@
           "countries": "gb",
           "first_seen": "2026-12-08",
           "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-          "id": "ofac-59344"
+          "id": "NK-JNCsQVMaRBNFqq6GvLMNMf"
         }
       ],
       "new_target_count": 70,
@@ -499,7 +499,7 @@
       "entity_count": 2064,
       "target_count": 716,
       "last_change": "2026-11-04T18:36:35",
-      "last_export": "2026-12-10T22:35:04",
+      "last_export": "2026-12-12T00:35:04",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -510,7 +510,7 @@
       "entity_count": 871,
       "target_count": 370,
       "last_change": "2026-12-06T00:57:11",
-      "last_export": "2026-12-10T16:57:05",
+      "last_export": "2026-12-11T16:57:05",
       "publisher_url": "https://www.bis.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -521,7 +521,7 @@
       "entity_count": 30740,
       "target_count": 24465,
       "last_change": "2026-12-10T15:53:05",
-      "last_export": "2026-12-10T21:53:05",
+      "last_export": "2026-12-11T21:53:04",
       "publisher_url": "https://www.trade.gov/",
       "new_targets": [
         {
@@ -530,7 +530,7 @@
           "countries": "",
           "first_seen": "2026-12-10",
           "programs": "",
-          "id": "ofac-59361"
+          "id": "Q5984787"
         },
         {
           "name": "AL-AWLAKI, Sa'ad bin Atef",
@@ -538,7 +538,7 @@
           "countries": "",
           "first_seen": "2026-12-10",
           "programs": "",
-          "id": "ofac-59360"
+          "id": "NK-6TtNqpeFotuUV3oXd37kwB"
         },
         {
           "name": "VACACIONES VG, S.A. DE C.V.",
@@ -810,7 +810,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59330"
+          "id": "NK-EZWBz9Trr9mKm2GBVy5uoW"
         },
         {
           "name": "ZINGER SHIPPING LLC FZ",
@@ -818,7 +818,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59315"
+          "id": "NK-3DiKTH4Xbf3kDRmHLTrwvN"
         },
         {
           "name": "VICTORIA SHIPPING VENTURES LLC FZ",
@@ -826,7 +826,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59354"
+          "id": "NK-iQ2CVCdh8KBwa3qYaxXtGc"
         },
         {
           "name": "SYNC SOLUTION, SRL",
@@ -834,7 +834,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59356"
+          "id": "NK-cDohAnnWKTATniPZUhB8n4"
         },
         {
           "name": "STERGIOPOULOS, Alexandros",
@@ -842,7 +842,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59329"
+          "id": "NK-d4YKZSknoz46QoxTWbSQPR"
         },
         {
           "name": "SELMA SHIPPING LP",
@@ -850,7 +850,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59350"
+          "id": "NK-kDbAEvJaZtb4ZdPJJ5SF5s"
         },
         {
           "name": "SAPPHIRE MARITIME LTD",
@@ -866,7 +866,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59332"
+          "id": "NK-HAyMX73wsUnv5w5vojLLY7"
         },
         {
           "name": "SALUTE LEGEND",
@@ -874,7 +874,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59316"
+          "id": "NK-8d2GTJckhAUqKCps8rhqhd"
         },
         {
           "name": "ROMANOVSCAIA, Ludmila",
@@ -882,7 +882,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59322"
+          "id": "NK-Rm8wy9W6pDrs54x5u34QWi"
         },
         {
           "name": "PROGRESSIVE TANKERS LP",
@@ -890,7 +890,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59348"
+          "id": "NK-R8ixGDeCABbvwjE6aqhUgo"
         },
         {
           "name": "POWERFUL SUPER LIMITED",
@@ -898,7 +898,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59314"
+          "id": "NK-Ue2ujmot4aBsHS4vVffjTP"
         },
         {
           "name": "PORTO SHIPPING LP",
@@ -906,7 +906,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59347"
+          "id": "NK-758QeNij5TTVfokv4yKHfv"
         },
         {
           "name": "OLIMA SHIP SERVICES LP",
@@ -914,7 +914,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59345"
+          "id": "NK-Ebnj3cin6DptmLzK7cyDtV"
         },
         {
           "name": "OCEAN WIND SHIPPING LTD",
@@ -922,7 +922,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59334"
+          "id": "NK-JiXsRzJepfXGeg5kaHyDPq"
         },
         {
           "name": "NAEMA TRADING LP",
@@ -930,7 +930,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59351"
+          "id": "NK-gDj3jSET4oYHgpAVMiSk8r"
         },
         {
           "name": "MRK SHIPMANAGEMENT SRL",
@@ -938,7 +938,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59325"
+          "id": "NK-2cLzexx7sCiRmYABz6zuNb"
         },
         {
           "name": "LAKAN PRISON",
@@ -946,7 +946,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59359"
+          "id": "NK-VYYSoPJHYJZFQRaqUrjLuZ"
         },
         {
           "name": "KUZNETSOV, Oleksii",
@@ -954,7 +954,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59318"
+          "id": "NK-N66PrPT5rkrxmbdQMvGUTY"
         },
         {
           "name": "IVANOV, Mykhailo",
@@ -962,7 +962,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59311"
+          "id": "NK-BTDgVTPtEAuKzXpVexiUA2"
         },
         {
           "name": "IALAIA, Ariadne",
@@ -970,7 +970,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59342"
+          "id": "NK-gKHACoLYcWDn6uhHvt6npg"
         },
         {
           "name": "HAO FAN",
@@ -986,7 +986,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59338"
+          "id": "NK-eR9GWj5tUu3Q4APiv5XkEt"
         },
         {
           "name": "FLOURIS, Ioannis",
@@ -994,7 +994,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59335"
+          "id": "NK-2WdxN2EJyQETYqH4ZGxunk"
         },
         {
           "name": "EVERLOADING LP",
@@ -1002,7 +1002,7 @@
           "countries": "",
           "first_seen": "2026-12-08",
           "programs": "",
-          "id": "ofac-59344"
+          "id": "NK-JNCsQVMaRBNFqq6GvLMNMf"
         }
       ],
       "new_target_count": 70,

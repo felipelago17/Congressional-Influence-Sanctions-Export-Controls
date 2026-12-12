@@ -1,6 +1,6 @@
 # Sanctions and export-control lists (OpenSanctions)
 
-*Auto-generated 2026-12-11 00:36 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
+*Auto-generated 2026-12-12 00:46 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
 
 ## List statistics
 
@@ -15,8 +15,8 @@
 
 | First seen | Name | Type | Countries | Programs |
 |---|---|---|---|---|
-| 2026-12-10 | [Sa'ad bin Atef al-Awlaki](https://www.opensanctions.org/entities/ofac-59360/) | Person | ye | SDGT - Executive Order 13224 (Terrorism) |
-| 2026-12-10 | [Ibrahim Ahmed Mahmoud al-Qosi](https://www.opensanctions.org/entities/ofac-59361/) | Person | sd;ye | SDGT - Executive Order 13224 (Terrorism) |
+| 2026-12-10 | [Sa'ad bin Atef al-Awlaki](https://www.opensanctions.org/entities/NK-6TtNqpeFotuUV3oXd37kwB/) | Person | ye | SDGT - Executive Order 13224 (Terrorism) |
+| 2026-12-10 | [Ibrahim Ahmed Mahmoud al-Qosi](https://www.opensanctions.org/entities/Q5984787/) | Person | sd;ye | SDGT - Executive Order 13224 (Terrorism) |
 | 2026-12-09 | [Virginio CONEJO CHAVEZ](https://www.opensanctions.org/entities/ofac-59205/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) |
 | 2026-12-09 | [VACACIONES VG, S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59003/) | Organization | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) |
 | 2026-12-09 | [Susana GUTIERREZ AGUIRRE](https://www.opensanctions.org/entities/ofac-58877/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) |
@@ -50,31 +50,31 @@
 | 2026-12-09 | [CUSTODIA REVENUE](https://www.opensanctions.org/entities/ofac-58998/) | Organization | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) |
 | 2026-12-09 | [CENTRO CAMBIARIO TIO SAM S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59192/) | Organization | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) |
 | 2026-12-09 | [Alberto Caballero Brousset](https://www.opensanctions.org/entities/ofac-58995/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) |
-| 2026-12-08 | [Zinger Shipping LLC FZ](https://www.opensanctions.org/entities/ofac-59315/) | Organization | ae | IRAN-EO13902 - Executive Order 13902 (Iran) |
+| 2026-12-08 | [Zinger Shipping LLC FZ](https://www.opensanctions.org/entities/NK-3DiKTH4Xbf3kDRmHLTrwvN/) | Organization | ae | IRAN-EO13902 - Executive Order 13902 (Iran) |
 | 2026-12-08 | [Viktor Baranskyi](https://www.opensanctions.org/entities/NK-cw6TVnA8avkxWGii2bUSTG/) | Person | ae;md;ro;ru;ua | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-12-08 | [Victoria Shipping Ventures LLC FZ](https://www.opensanctions.org/entities/ofac-59354/) | Organization | ae | SDGT - Executive Order 13224 (Terrorism) |
-| 2026-12-08 | [Societatea cu Răspundere Limitată ZOLOS SHIPPING](https://www.opensanctions.org/entities/ofac-59330/) | Organization | md | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-12-08 | [Selma Shipping LP](https://www.opensanctions.org/entities/ofac-59350/) | Organization | gb | IRAN-EO13902 - Executive Order 13902 (Iran) |
+| 2026-12-08 | [Victoria Shipping Ventures LLC FZ](https://www.opensanctions.org/entities/NK-iQ2CVCdh8KBwa3qYaxXtGc/) | Organization | ae | SDGT - Executive Order 13224 (Terrorism) |
+| 2026-12-08 | [Societatea cu Răspundere Limitată ZOLOS SHIPPING](https://www.opensanctions.org/entities/NK-EZWBz9Trr9mKm2GBVy5uoW/) | Organization | md | IRAN-EO13902 - Executive Order 13902 (Iran) |
+| 2026-12-08 | [Selma Shipping LP](https://www.opensanctions.org/entities/NK-kDbAEvJaZtb4ZdPJJ5SF5s/) | Organization | gb | IRAN-EO13902 - Executive Order 13902 (Iran) |
 | 2026-12-08 | [Sapphire Maritime LTD](https://www.opensanctions.org/entities/NK-f8UwMs6iKhh7hj6ngg3GkB/) | Organization | sc | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-12-08 | [SOCIETATEA CU RĂSPUNDERE LIMITATĂ SYNC SOLUTION](https://www.opensanctions.org/entities/ofac-59356/) | Organization | md | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-12-08 | [SALUTE LEGEND](https://www.opensanctions.org/entities/ofac-59316/) | Vessel | cn;hk | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-12-08 | [Progressive Tankers LP](https://www.opensanctions.org/entities/ofac-59348/) | Organization | gb | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-12-08 | [Powerful Super Limited](https://www.opensanctions.org/entities/ofac-59314/) | Organization | cn;hk;vg | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-12-08 | [Porto Shipping LP](https://www.opensanctions.org/entities/ofac-59347/) | Organization | gb | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-12-08 | [Olima Ship Services LP](https://www.opensanctions.org/entities/ofac-59345/) | Organization | gb | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-12-08 | [Oleksii Kuznetsov](https://www.opensanctions.org/entities/ofac-59318/) | Person | gb;ua | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-12-08 | [Ocean Wind Shipping LTD](https://www.opensanctions.org/entities/ofac-59334/) | Organization | mh | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-12-08 | [Naema Trading LP](https://www.opensanctions.org/entities/ofac-59351/) | Organization | gb | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-12-08 | [Mykhailo Ivanov](https://www.opensanctions.org/entities/ofac-59311/) | Person | ae;ua | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-12-08 | [MRK Shipmanagement SRL](https://www.opensanctions.org/entities/ofac-59325/) | Organization | md | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-12-08 | [Ludmila Romanovscaia](https://www.opensanctions.org/entities/ofac-59322/) | Person | md | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-12-08 | [Lakan Prison](https://www.opensanctions.org/entities/ofac-59359/) | Organization | ir | CAATSA - IRAN - CAATSA - Section 106 |
-| 2026-12-08 | [Labrini Christoforidi](https://www.opensanctions.org/entities/ofac-59339/) | Person | gr | SDGT - Executive Order 13224 (Terrorism) |
-| 2026-12-08 | [Kirill Vladimirovich Averin](https://www.opensanctions.org/entities/ofac-59346/) | Person | ru;tr | SDGT - Executive Order 13224 (Terrorism) |
-| 2026-12-08 | [Karim Mohamed Osman Hamed](https://www.opensanctions.org/entities/ofac-59338/) | Person | eg;gr | SDGT - Executive Order 13224 (Terrorism) |
-| 2026-12-08 | [Ioannis Flouris](https://www.opensanctions.org/entities/ofac-59335/) | Person | gr | SDGT - Executive Order 13224 (Terrorism) |
+| 2026-12-08 | [SOCIETATEA CU RĂSPUNDERE LIMITATĂ SYNC SOLUTION](https://www.opensanctions.org/entities/NK-cDohAnnWKTATniPZUhB8n4/) | Organization | md | IRAN-EO13902 - Executive Order 13902 (Iran) |
+| 2026-12-08 | [SALUTE LEGEND](https://www.opensanctions.org/entities/NK-8d2GTJckhAUqKCps8rhqhd/) | Vessel | cn;hk | IRAN-EO13902 - Executive Order 13902 (Iran) |
+| 2026-12-08 | [Progressive Tankers LP](https://www.opensanctions.org/entities/NK-R8ixGDeCABbvwjE6aqhUgo/) | Organization | gb | IRAN-EO13902 - Executive Order 13902 (Iran) |
+| 2026-12-08 | [Powerful Super Limited](https://www.opensanctions.org/entities/NK-Ue2ujmot4aBsHS4vVffjTP/) | Organization | cn;hk;vg | IRAN-EO13902 - Executive Order 13902 (Iran) |
+| 2026-12-08 | [Porto Shipping LP](https://www.opensanctions.org/entities/NK-758QeNij5TTVfokv4yKHfv/) | Organization | gb | IRAN-EO13902 - Executive Order 13902 (Iran) |
+| 2026-12-08 | [Olima Ship Services LP](https://www.opensanctions.org/entities/NK-Ebnj3cin6DptmLzK7cyDtV/) | Organization | gb | IRAN-EO13902 - Executive Order 13902 (Iran) |
+| 2026-12-08 | [Oleksii Kuznetsov](https://www.opensanctions.org/entities/NK-N66PrPT5rkrxmbdQMvGUTY/) | Person | gb;ua | IRAN-EO13902 - Executive Order 13902 (Iran) |
+| 2026-12-08 | [Ocean Wind Shipping LTD](https://www.opensanctions.org/entities/NK-JiXsRzJepfXGeg5kaHyDPq/) | Organization | mh | IRAN-EO13902 - Executive Order 13902 (Iran) |
+| 2026-12-08 | [Naema Trading LP](https://www.opensanctions.org/entities/NK-gDj3jSET4oYHgpAVMiSk8r/) | Organization | gb | IRAN-EO13902 - Executive Order 13902 (Iran) |
+| 2026-12-08 | [Mykhailo Ivanov](https://www.opensanctions.org/entities/NK-BTDgVTPtEAuKzXpVexiUA2/) | Person | ae;ua | IRAN-EO13902 - Executive Order 13902 (Iran) |
+| 2026-12-08 | [MRK Shipmanagement SRL](https://www.opensanctions.org/entities/NK-2cLzexx7sCiRmYABz6zuNb/) | Organization | md | IRAN-EO13902 - Executive Order 13902 (Iran) |
+| 2026-12-08 | [Ludmila Romanovscaia](https://www.opensanctions.org/entities/NK-Rm8wy9W6pDrs54x5u34QWi/) | Person | md | IRAN-EO13902 - Executive Order 13902 (Iran) |
+| 2026-12-08 | [Lakan Prison](https://www.opensanctions.org/entities/NK-VYYSoPJHYJZFQRaqUrjLuZ/) | Organization | ir | CAATSA - IRAN - CAATSA - Section 106 |
+| 2026-12-08 | [Labrini Christoforidi](https://www.opensanctions.org/entities/NK-8bMKqrUgu2JYxKohCncQza/) | Person | gr | SDGT - Executive Order 13224 (Terrorism) |
+| 2026-12-08 | [Kirill Vladimirovich Averin](https://www.opensanctions.org/entities/NK-VRBZ6kqHKQYynyzZDV9mtM/) | Person | ru;tr | SDGT - Executive Order 13224 (Terrorism) |
+| 2026-12-08 | [Karim Mohamed Osman Hamed](https://www.opensanctions.org/entities/NK-eR9GWj5tUu3Q4APiv5XkEt/) | Person | eg;gr | SDGT - Executive Order 13224 (Terrorism) |
+| 2026-12-08 | [Ioannis Flouris](https://www.opensanctions.org/entities/NK-2WdxN2EJyQETYqH4ZGxunk/) | Person | gr | SDGT - Executive Order 13224 (Terrorism) |
 | 2026-12-08 | [HAO FAN](https://www.opensanctions.org/entities/NK-iFC5enJc8Z4rH8Ny8NmUnt/) | Vessel | ni | IRAN-EO13902 - Executive Order 13902 (Iran) |
-| 2026-12-08 | [Everloading LP](https://www.opensanctions.org/entities/ofac-59344/) | Organization | gb | IRAN-EO13902 - Executive Order 13902 (Iran) |
+| 2026-12-08 | [Everloading LP](https://www.opensanctions.org/entities/NK-JNCsQVMaRBNFqq6GvLMNMf/) | Organization | gb | IRAN-EO13902 - Executive Order 13902 (Iran) |
 
 _Showing 60 of 70._
 
@@ -82,8 +82,8 @@ _Showing 60 of 70._
 
 | First seen | Name | Type | Countries | Programs |
 |---|---|---|---|---|
-| 2026-12-10 | [AL-QOSI, Ibrahim Ahmed Mahmoud](https://www.opensanctions.org/entities/ofac-59361/) | Person |  |  |
-| 2026-12-10 | [AL-AWLAKI, Sa'ad bin Atef](https://www.opensanctions.org/entities/ofac-59360/) | Person |  |  |
+| 2026-12-10 | [AL-QOSI, Ibrahim Ahmed Mahmoud](https://www.opensanctions.org/entities/Q5984787/) | Person |  |  |
+| 2026-12-10 | [AL-AWLAKI, Sa'ad bin Atef](https://www.opensanctions.org/entities/NK-6TtNqpeFotuUV3oXd37kwB/) | Person |  |  |
 | 2026-12-09 | [VACACIONES VG, S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59003/) | Organization |  |  |
 | 2026-12-09 | [SIDERCO S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59193/) | Organization |  |  |
 | 2026-12-09 | [SERVICIOS DLMAR, S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59002/) | Organization |  |  |
@@ -117,31 +117,31 @@ _Showing 60 of 70._
 | 2026-12-09 | [CABALLERO BROUSSET, Alberto](https://www.opensanctions.org/entities/ofac-58995/) | Person |  |  |
 | 2026-12-09 | [BERRELLEZ PELAYO, Edgar Ruben](https://www.opensanctions.org/entities/ofac-58994/) | Person |  |  |
 | 2026-12-09 | [ARELLANO SANCHEZ, Eduardo](https://www.opensanctions.org/entities/ofac-59201/) | Person |  |  |
-| 2026-12-08 | [ZOLOS SHIPPING SRL](https://www.opensanctions.org/entities/ofac-59330/) | Organization |  |  |
-| 2026-12-08 | [ZINGER SHIPPING LLC FZ](https://www.opensanctions.org/entities/ofac-59315/) | Organization |  |  |
-| 2026-12-08 | [VICTORIA SHIPPING VENTURES LLC FZ](https://www.opensanctions.org/entities/ofac-59354/) | Organization |  |  |
-| 2026-12-08 | [SYNC SOLUTION, SRL](https://www.opensanctions.org/entities/ofac-59356/) | Organization |  |  |
-| 2026-12-08 | [STERGIOPOULOS, Alexandros](https://www.opensanctions.org/entities/ofac-59329/) | Person |  |  |
-| 2026-12-08 | [SELMA SHIPPING LP](https://www.opensanctions.org/entities/ofac-59350/) | Organization |  |  |
+| 2026-12-08 | [ZOLOS SHIPPING SRL](https://www.opensanctions.org/entities/NK-EZWBz9Trr9mKm2GBVy5uoW/) | Organization |  |  |
+| 2026-12-08 | [ZINGER SHIPPING LLC FZ](https://www.opensanctions.org/entities/NK-3DiKTH4Xbf3kDRmHLTrwvN/) | Organization |  |  |
+| 2026-12-08 | [VICTORIA SHIPPING VENTURES LLC FZ](https://www.opensanctions.org/entities/NK-iQ2CVCdh8KBwa3qYaxXtGc/) | Organization |  |  |
+| 2026-12-08 | [SYNC SOLUTION, SRL](https://www.opensanctions.org/entities/NK-cDohAnnWKTATniPZUhB8n4/) | Organization |  |  |
+| 2026-12-08 | [STERGIOPOULOS, Alexandros](https://www.opensanctions.org/entities/NK-d4YKZSknoz46QoxTWbSQPR/) | Person |  |  |
+| 2026-12-08 | [SELMA SHIPPING LP](https://www.opensanctions.org/entities/NK-kDbAEvJaZtb4ZdPJJ5SF5s/) | Organization |  |  |
 | 2026-12-08 | [SAPPHIRE MARITIME LTD](https://www.opensanctions.org/entities/NK-f8UwMs6iKhh7hj6ngg3GkB/) | Organization |  |  |
-| 2026-12-08 | [SAMSON, Alina](https://www.opensanctions.org/entities/ofac-59332/) | Person |  |  |
-| 2026-12-08 | [SALUTE LEGEND](https://www.opensanctions.org/entities/ofac-59316/) | Vessel |  |  |
-| 2026-12-08 | [ROMANOVSCAIA, Ludmila](https://www.opensanctions.org/entities/ofac-59322/) | Person |  |  |
-| 2026-12-08 | [PROGRESSIVE TANKERS LP](https://www.opensanctions.org/entities/ofac-59348/) | Organization |  |  |
-| 2026-12-08 | [POWERFUL SUPER LIMITED](https://www.opensanctions.org/entities/ofac-59314/) | Organization |  |  |
-| 2026-12-08 | [PORTO SHIPPING LP](https://www.opensanctions.org/entities/ofac-59347/) | Organization |  |  |
-| 2026-12-08 | [OLIMA SHIP SERVICES LP](https://www.opensanctions.org/entities/ofac-59345/) | Organization |  |  |
-| 2026-12-08 | [OCEAN WIND SHIPPING LTD](https://www.opensanctions.org/entities/ofac-59334/) | Organization |  |  |
-| 2026-12-08 | [NAEMA TRADING LP](https://www.opensanctions.org/entities/ofac-59351/) | Organization |  |  |
-| 2026-12-08 | [MRK SHIPMANAGEMENT SRL](https://www.opensanctions.org/entities/ofac-59325/) | Organization |  |  |
-| 2026-12-08 | [LAKAN PRISON](https://www.opensanctions.org/entities/ofac-59359/) | Organization |  |  |
-| 2026-12-08 | [KUZNETSOV, Oleksii](https://www.opensanctions.org/entities/ofac-59318/) | Person |  |  |
-| 2026-12-08 | [IVANOV, Mykhailo](https://www.opensanctions.org/entities/ofac-59311/) | Person |  |  |
-| 2026-12-08 | [IALAIA, Ariadne](https://www.opensanctions.org/entities/ofac-59342/) | Person |  |  |
+| 2026-12-08 | [SAMSON, Alina](https://www.opensanctions.org/entities/NK-HAyMX73wsUnv5w5vojLLY7/) | Person |  |  |
+| 2026-12-08 | [SALUTE LEGEND](https://www.opensanctions.org/entities/NK-8d2GTJckhAUqKCps8rhqhd/) | Vessel |  |  |
+| 2026-12-08 | [ROMANOVSCAIA, Ludmila](https://www.opensanctions.org/entities/NK-Rm8wy9W6pDrs54x5u34QWi/) | Person |  |  |
+| 2026-12-08 | [PROGRESSIVE TANKERS LP](https://www.opensanctions.org/entities/NK-R8ixGDeCABbvwjE6aqhUgo/) | Organization |  |  |
+| 2026-12-08 | [POWERFUL SUPER LIMITED](https://www.opensanctions.org/entities/NK-Ue2ujmot4aBsHS4vVffjTP/) | Organization |  |  |
+| 2026-12-08 | [PORTO SHIPPING LP](https://www.opensanctions.org/entities/NK-758QeNij5TTVfokv4yKHfv/) | Organization |  |  |
+| 2026-12-08 | [OLIMA SHIP SERVICES LP](https://www.opensanctions.org/entities/NK-Ebnj3cin6DptmLzK7cyDtV/) | Organization |  |  |
+| 2026-12-08 | [OCEAN WIND SHIPPING LTD](https://www.opensanctions.org/entities/NK-JiXsRzJepfXGeg5kaHyDPq/) | Organization |  |  |
+| 2026-12-08 | [NAEMA TRADING LP](https://www.opensanctions.org/entities/NK-gDj3jSET4oYHgpAVMiSk8r/) | Organization |  |  |
+| 2026-12-08 | [MRK SHIPMANAGEMENT SRL](https://www.opensanctions.org/entities/NK-2cLzexx7sCiRmYABz6zuNb/) | Organization |  |  |
+| 2026-12-08 | [LAKAN PRISON](https://www.opensanctions.org/entities/NK-VYYSoPJHYJZFQRaqUrjLuZ/) | Organization |  |  |
+| 2026-12-08 | [KUZNETSOV, Oleksii](https://www.opensanctions.org/entities/NK-N66PrPT5rkrxmbdQMvGUTY/) | Person |  |  |
+| 2026-12-08 | [IVANOV, Mykhailo](https://www.opensanctions.org/entities/NK-BTDgVTPtEAuKzXpVexiUA2/) | Person |  |  |
+| 2026-12-08 | [IALAIA, Ariadne](https://www.opensanctions.org/entities/NK-gKHACoLYcWDn6uhHvt6npg/) | Person |  |  |
 | 2026-12-08 | [HAO FAN](https://www.opensanctions.org/entities/NK-iFC5enJc8Z4rH8Ny8NmUnt/) | Vessel |  |  |
-| 2026-12-08 | [HAMED, Karim Mohamed Osman](https://www.opensanctions.org/entities/ofac-59338/) | Person |  |  |
-| 2026-12-08 | [FLOURIS, Ioannis](https://www.opensanctions.org/entities/ofac-59335/) | Person |  |  |
-| 2026-12-08 | [EVERLOADING LP](https://www.opensanctions.org/entities/ofac-59344/) | Organization |  |  |
+| 2026-12-08 | [HAMED, Karim Mohamed Osman](https://www.opensanctions.org/entities/NK-eR9GWj5tUu3Q4APiv5XkEt/) | Person |  |  |
+| 2026-12-08 | [FLOURIS, Ioannis](https://www.opensanctions.org/entities/NK-2WdxN2EJyQETYqH4ZGxunk/) | Person |  |  |
+| 2026-12-08 | [EVERLOADING LP](https://www.opensanctions.org/entities/NK-JNCsQVMaRBNFqq6GvLMNMf/) | Organization |  |  |
 
 _Showing 60 of 70._
 
