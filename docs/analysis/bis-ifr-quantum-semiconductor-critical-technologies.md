@@ -1,6 +1,6 @@
 # Reading note — BIS interim final rule on critical quantum and semiconductor technologies (FR Doc. 2026-25447, Dec 2026)
 
-**Source (Tier 1, agency document, pre-publication):** BIS interim final rule, "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies", FR Doc. 2026-25447, public-inspection copy (scheduled publication 15 Dec 2026), read through an automated extraction of the PDF; **not the published text and not read line by line.** **Not read:** the Federal Register version, comments, any congressional correspondence. See the [sibling case study](https://github.com/felipelago17/Sanctions-and-Export-Controls-AI-and-Oil) for the technical content.
+**Source (Tier 1, agency document, pre-publication):** BIS interim final rule, "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies", FR Doc. 2026-25447, public-inspection copy (scheduled publication 15 Dec 2026), first summarised through an automated extraction, then **checked against the supplied PDF (pages 1 to 30 read directly)**; not the published text. **Not read:** the Federal Register version, comments, any congressional correspondence. See the [sibling case study](https://github.com/felipelago17/Sanctions-and-Export-Controls-AI-and-Oil) for the technical content.
 
 **Not legal advice.**
 
@@ -14,9 +14,9 @@ The rule would impose a worldwide licence requirement on helium refrigeration, c
 
 | Signal | Detail | Tier |
 |---|---|---|
-| Statutory basis | Export Control Reform Act of 2018 (50 U.S.C. 4801–4852) and, for the CFIUS tag, 50 U.S.C. 4565 | 1 (as extracted) |
-| Executive action | Issued by BIS; the rule cites a January 2026 White House proclamation | 1 (as extracted) |
-| Congressional request | None found in the extracted text | n/a |
+| Statutory basis | Export Control Reform Act of 2018 (50 U.S.C. 4801–4852) and, for the CFIUS tag, 50 U.S.C. 4565 | 1 |
+| Executive action | Issued by BIS under ECRA section 1762(a) without notice and comment; the preamble cites the March 2026 Intelligence Community Annual Threat Assessment and a January 2026 White House proclamation on semiconductor imports | 1 |
+| Congressional request | None found in the pages read (1 to 30) | n/a |
 
 Aggregation by committee and party only; no per-member positions are recorded here.
 
@@ -25,7 +25,7 @@ Aggregation by committee and party only; no per-member positions are recorded he
 1. **Linkage grade: none assigned.** The extracted text shows executive action under standing ECRA authority and cites no congressional request or mandate. `statutory-mandate` would apply only if a specific statute directed this rule.
 2. **`proximity-only` note** for any relation to the NDAA proposals (RASA, OVERWATCH, MATCH), which target chips, compute and manufacturing equipment: the subject areas are adjacent and the timing is close, but **no inference of causation is drawn**.
 3. **Use:** records that BIS is extending controls upstream to design tools and enabling equipment while Congress debates compute and equipment bills ([Pillsbury NDAA note](pillsbury-rasa-overwatch-match-ndaa.md)).
-4. **Limits:** pre-publication text; placeholders for dates; possible extraction errors.
+4. **Limits:** pre-publication text; placeholders for dates; pages 31 onward not read page by page; a drafting inconsistency on 3D006 in § 740.2(a)(27) is noted in the sibling case study.
 
 ## What would change the assessment
 
