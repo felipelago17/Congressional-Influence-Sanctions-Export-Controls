@@ -1,6 +1,6 @@
 # Sanctions and export-control lists (OpenSanctions)
 
-*Auto-generated 2026-12-12 23:19 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
+*Auto-generated 2026-12-13 23:04 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
 
 ## List statistics
 
@@ -8,7 +8,7 @@
 |---|---|---|---|
 | [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73279 | 2026-12-10 | 70 |
 | [OFAC Consolidated (non-SDN) List](https://www.opensanctions.org/datasets/us_ofac_cons/) | 2064 | 2026-11-04 | 0 |
-| [BIS Denied Persons List](https://www.opensanctions.org/datasets/us_bis_denied/) | 871 | 2026-12-06 | 0 |
+| [BIS Denied Persons List](https://www.opensanctions.org/datasets/us_bis_denied/) | 871 | 2026-12-13 | 0 |
 | [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30740 | 2026-12-10 | 70 |
 
 ## New in OFAC Specially Designated Nationals (SDN) (last 7 days)
