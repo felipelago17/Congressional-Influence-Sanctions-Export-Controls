@@ -1,6 +1,6 @@
 # Agency enforcement releases (DOJ · BIS · OFAC)
 
-*Auto-generated 2026-12-13 23:11 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered. Public-domain content. Not legal advice.*
+*Auto-generated 2026-12-15 04:04 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered. Public-domain content. Not legal advice.*
 
 Sources reachable this run: DOJ RSS (25), BIS (52), OFAC (64)
 
@@ -26,10 +26,14 @@ Keywords: `sanction`, `export control`, `export administration`, `entity list`, 
 
 | Date | Agency | Title | Matched |
 |---|---|---|---|
-| 2026-12-11 | DOJ | [Salvadoran National Unlawfully Residing in the United States Indicted After Investigators Seize Nearly 200 Pounds of Methamphetamine](https://www.justice.gov/usao-or/pr/salvadoran-national-unlawfully-residing-united-states-indicted-after-investigators-seize) | indict |
-| 2026-12-11 | DOJ | [Bel Air Man Sentenced to 1 Year in Prison for Violating U.S. Sanctions on Iran by Sending Millions of Dollars’ Worth of Digital and Gift Cards](https://www.justice.gov/usao-cdca/pr/bel-air-man-sentenced-1-year-prison-violating-us-sanctions-iran-sending-millions) | sanction, iran |
-| 2026-12-11 | DOJ | [Three Seattle-area men indicted for conspiring to commit money laundering and sex trafficking of multiple victims as part of fraudulent OnlyFans talent management scheme](https://www.justice.gov/usao-wdwa/pr/three-seattle-area-men-indicted-conspiring-commit-money-laundering-and-sex-trafficking) | indict |
-| 2026-12-11 | DOJ | [Three indicted in alleged scheme to traffic Barrett .50-caliber rifles to Mexico](https://www.justice.gov/usao-ndtx/pr/three-indicted-alleged-scheme-traffic-barrett-50-caliber-rifles-mexico) | indict |
+| 2026-12-14 | DOJ | [5 Cochran Crips Gang Members Indicted for Racketeering Conspiracy and 7 Murders](https://www.justice.gov/opa/pr/5-cochran-crips-gang-members-indicted-racketeering-conspiracy-and-7-murders) | indict |
+| 2026-12-14 | DOJ | [Raleigh Pastor Arrested and Indicted for Federal Tax Fraud  and  COVID Relief Loan Scheme](https://www.justice.gov/usao-ednc/pr/raleigh-pastor-arrested-and-indicted-federal-tax-fraud-and-covid-relief-loan-scheme) | indict |
+| 2026-12-14 | DOJ | [Texas Man Indicted for Sex Trafficking and Transportation for Prostitution](https://www.justice.gov/usao-edla/pr/texas-man-indicted-sex-trafficking-and-transportation-prostitution) | indict |
+| 2026-12-14 | DOJ | [Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions](https://www.justice.gov/usao-nj/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions) | sanction, indict, russia |
+| 2026-12-14 | DOJ | [Grand jury indicts 11 illegal aliens tied to brutal transnational gang in North Texas child sex trafficking ring](https://www.justice.gov/usao-ndtx/pr/grand-jury-indicts-11-illegal-aliens-tied-brutal-transnational-gang-north-texas-child) | indict |
+| 2026-12-14 | DOJ | [Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions](https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions) | sanction, indict, russia |
+| 2026-12-14 | DOJ | [Five More Cochran Crips Members Indicted for Racketeering Conspiracy and 7 St. Louis Murders](https://www.justice.gov/usao-edmo/pr/five-more-cochran-crips-members-indicted-racketeering-conspiracy-and-7-st-louis) | indict |
+| 2026-12-14 | OFAC | [Issuance of Amended Russia-related General Licenses and Frequently Asked Questions; Publication of OFAC/OFSI Joint Blog Post](https://ofac.treasury.gov/recent-actions/20261214) | ofac, russia, general license |
 | 2026-12-10 | OFAC | [Counter Terrorism Designations and Designation Update; Issuance of Amended Venezuela-related General License and Frequently Asked Question](https://ofac.treasury.gov/recent-actions/20261210) | general license |
 | 2026-12-08 | OFAC | [Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals](https://ofac.treasury.gov/recent-actions/20261208) | russia, iran |
 | 2026-12-02 | OFAC | [Iran-related Designation](https://ofac.treasury.gov/recent-actions/20261202) | iran |

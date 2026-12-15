@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:11:17+00:00",
+  "generated_at": "2026-12-15T04:04:44+00:00",
   "sources_ok": [
     "DOJ RSS (25)",
     "BIS (52)",
@@ -155,37 +155,67 @@
   "scan": [
     {
       "agency": "DOJ",
-      "title": "Salvadoran National Unlawfully Residing in the United States Indicted After Investigators Seize Nearly 200 Pounds of Methamphetamine",
-      "url": "https://www.justice.gov/usao-or/pr/salvadoran-national-unlawfully-residing-united-states-indicted-after-investigators-seize",
-      "date": "2026-12-11",
+      "title": "5 Cochran Crips Gang Members Indicted for Racketeering Conspiracy and 7 Murders",
+      "url": "https://www.justice.gov/opa/pr/5-cochran-crips-gang-members-indicted-racketeering-conspiracy-and-7-murders",
+      "date": "2026-12-14",
       "matched_keywords": [
         "indict"
       ]
     },
     {
       "agency": "DOJ",
-      "title": "Bel Air Man Sentenced to 1 Year in Prison for Violating U.S. Sanctions on Iran by Sending Millions of Dollars’ Worth of Digital and Gift Cards",
-      "url": "https://www.justice.gov/usao-cdca/pr/bel-air-man-sentenced-1-year-prison-violating-us-sanctions-iran-sending-millions",
-      "date": "2026-12-11",
+      "title": "Raleigh Pastor Arrested and Indicted for Federal Tax Fraud  and  COVID Relief Loan Scheme",
+      "url": "https://www.justice.gov/usao-ednc/pr/raleigh-pastor-arrested-and-indicted-federal-tax-fraud-and-covid-relief-loan-scheme",
+      "date": "2026-12-14",
+      "matched_keywords": [
+        "indict"
+      ]
+    },
+    {
+      "agency": "DOJ",
+      "title": "Texas Man Indicted for Sex Trafficking and Transportation for Prostitution",
+      "url": "https://www.justice.gov/usao-edla/pr/texas-man-indicted-sex-trafficking-and-transportation-prostitution",
+      "date": "2026-12-14",
+      "matched_keywords": [
+        "indict"
+      ]
+    },
+    {
+      "agency": "DOJ",
+      "title": "Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions",
+      "url": "https://www.justice.gov/usao-nj/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
+      "date": "2026-12-14",
       "matched_keywords": [
         "sanction",
-        "iran"
+        "indict",
+        "russia"
       ]
     },
     {
       "agency": "DOJ",
-      "title": "Three Seattle-area men indicted for conspiring to commit money laundering and sex trafficking of multiple victims as part of fraudulent OnlyFans talent management scheme",
-      "url": "https://www.justice.gov/usao-wdwa/pr/three-seattle-area-men-indicted-conspiring-commit-money-laundering-and-sex-trafficking",
-      "date": "2026-12-11",
+      "title": "Grand jury indicts 11 illegal aliens tied to brutal transnational gang in North Texas child sex trafficking ring",
+      "url": "https://www.justice.gov/usao-ndtx/pr/grand-jury-indicts-11-illegal-aliens-tied-brutal-transnational-gang-north-texas-child",
+      "date": "2026-12-14",
       "matched_keywords": [
         "indict"
       ]
     },
     {
       "agency": "DOJ",
-      "title": "Three indicted in alleged scheme to traffic Barrett .50-caliber rifles to Mexico",
-      "url": "https://www.justice.gov/usao-ndtx/pr/three-indicted-alleged-scheme-traffic-barrett-50-caliber-rifles-mexico",
-      "date": "2026-12-11",
+      "title": "Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions",
+      "url": "https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
+      "date": "2026-12-14",
+      "matched_keywords": [
+        "sanction",
+        "indict",
+        "russia"
+      ]
+    },
+    {
+      "agency": "DOJ",
+      "title": "Five More Cochran Crips Members Indicted for Racketeering Conspiracy and 7 St. Louis Murders",
+      "url": "https://www.justice.gov/usao-edmo/pr/five-more-cochran-crips-members-indicted-racketeering-conspiracy-and-7-st-louis",
+      "date": "2026-12-14",
       "matched_keywords": [
         "indict"
       ]
@@ -465,6 +495,17 @@
       "date": "2026-06-17",
       "matched_keywords": [
         "settlement"
+      ]
+    },
+    {
+      "agency": "OFAC",
+      "title": "Issuance of Amended Russia-related General Licenses and Frequently Asked Questions; Publication of OFAC/OFSI Joint Blog Post",
+      "url": "https://ofac.treasury.gov/recent-actions/20261214",
+      "date": "2026-12-14",
+      "matched_keywords": [
+        "ofac",
+        "russia",
+        "general license"
       ]
     },
     {
