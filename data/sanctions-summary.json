@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:04:15+00:00",
+  "generated_at": "2026-12-15T04:00:02+00:00",
   "new_days": 7,
   "datasets": [
     {
@@ -7,7 +7,7 @@
       "entity_count": 73279,
       "target_count": 20616,
       "last_change": "2026-12-10T16:10:04",
-      "last_export": "2026-12-13T22:10:05",
+      "last_export": "2026-12-15T02:11:40",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [
         {
@@ -31,7 +31,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59205"
         },
         {
@@ -39,7 +39,7 @@
           "schema": "Organization",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59003"
         },
         {
@@ -47,7 +47,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-58877"
         },
         {
@@ -55,7 +55,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59209"
         },
         {
@@ -63,7 +63,7 @@
           "schema": "Organization",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59193"
         },
         {
@@ -71,7 +71,7 @@
           "schema": "Organization",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59002"
         },
         {
@@ -79,7 +79,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59190"
         },
         {
@@ -87,7 +87,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59196"
         },
         {
@@ -95,7 +95,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59202"
         },
         {
@@ -103,7 +103,7 @@
           "schema": "Organization",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-58878"
         },
         {
@@ -111,7 +111,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59213"
         },
         {
@@ -119,7 +119,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59211"
         },
         {
@@ -127,7 +127,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59207"
         },
         {
@@ -135,7 +135,7 @@
           "schema": "Organization",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59195"
         },
         {
@@ -143,7 +143,7 @@
           "schema": "Organization",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59001"
         },
         {
@@ -151,7 +151,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59200"
         },
         {
@@ -159,7 +159,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59199"
         },
         {
@@ -167,7 +167,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59197"
         },
         {
@@ -175,7 +175,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59210"
         },
         {
@@ -183,7 +183,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59204"
         },
         {
@@ -191,7 +191,7 @@
           "schema": "Organization",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59000"
         },
         {
@@ -199,7 +199,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59191"
         },
         {
@@ -207,7 +207,7 @@
           "schema": "Organization",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59194"
         },
         {
@@ -215,7 +215,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59198"
         },
         {
@@ -223,7 +223,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59201"
         },
         {
@@ -231,7 +231,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-58994"
         },
         {
@@ -239,7 +239,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59212"
         },
         {
@@ -247,7 +247,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-58996"
         },
         {
@@ -255,7 +255,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59206"
         },
         {
@@ -263,7 +263,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59208"
         },
         {
@@ -271,7 +271,7 @@
           "schema": "Organization",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-58998"
         },
         {
@@ -279,7 +279,7 @@
           "schema": "Organization",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-59192"
         },
         {
@@ -287,7 +287,7 @@
           "schema": "Person",
           "countries": "mx",
           "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism)",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 13224 (Terrorism) - Executive Order 14059 (Illicit Drugs)",
           "id": "ofac-58995"
         },
         {
@@ -499,7 +499,7 @@
       "entity_count": 2064,
       "target_count": 716,
       "last_change": "2026-11-04T18:36:35",
-      "last_export": "2026-12-13T22:35:04",
+      "last_export": "2026-12-15T02:35:04",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -508,9 +508,9 @@
     {
       "slug": "us_bis_denied",
       "entity_count": 871,
-      "target_count": 369,
-      "last_change": "2026-12-13T00:57:09",
-      "last_export": "2026-12-13T16:57:05",
+      "target_count": 367,
+      "last_change": "2026-12-15T00:57:07",
+      "last_export": "2026-12-15T00:57:07",
       "publisher_url": "https://www.bis.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -520,10 +520,74 @@
       "slug": "us_trade_csl",
       "entity_count": 30740,
       "target_count": 24465,
-      "last_change": "2026-12-10T15:53:05",
-      "last_export": "2026-12-13T21:53:05",
+      "last_change": "2026-12-14T21:53:04",
+      "last_export": "2026-12-15T03:53:05",
       "publisher_url": "https://www.trade.gov/",
       "new_targets": [
+        {
+          "name": "Swiftdata Pte. Ltd.",
+          "schema": "LegalEntity",
+          "countries": "sg",
+          "first_seen": "2026-12-14",
+          "programs": "Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR) - 2026-11",
+          "id": "trade-csl-dad923ee88b78f934fcf618987dadca8a3ff3850df0f5df4b0144f0a"
+        },
+        {
+          "name": "Speedmatrix Sdn Bhd.",
+          "schema": "LegalEntity",
+          "countries": "my",
+          "first_seen": "2026-12-14",
+          "programs": "Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR) - 2026-11",
+          "id": "trade-csl-f32af712a3a009c99e6879c172076211bb1266ae8856436367d3a810"
+        },
+        {
+          "name": "Pt Megaspeed International",
+          "schema": "LegalEntity",
+          "countries": "my",
+          "first_seen": "2026-12-14",
+          "programs": "Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR) - 2026-11",
+          "id": "trade-csl-eb572369d0e8ae32274fcfc9b903e0fb63f83f2c0022b01809c55a35"
+        },
+        {
+          "name": "Megaspeed International Pte. Ltd.",
+          "schema": "LegalEntity",
+          "countries": "sg",
+          "first_seen": "2026-12-14",
+          "programs": "Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR) - 2026-11",
+          "id": "trade-csl-974a8e21b5ab910a66659da01fbe14c49bb17d40903030622200c833"
+        },
+        {
+          "name": "Megaspeed (Thailand) Co., Ltd.",
+          "schema": "LegalEntity",
+          "countries": "th",
+          "first_seen": "2026-12-14",
+          "programs": "Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR) - 2026-11",
+          "id": "trade-csl-ff40c0232c0e5712bd0e9596e968b61ee5fa141a3eb8e2f9da6e3d38"
+        },
+        {
+          "name": "MSFusion Sdn. Bhd.",
+          "schema": "LegalEntity",
+          "countries": "my",
+          "first_seen": "2026-12-14",
+          "programs": "Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR) - 2026-11",
+          "id": "trade-csl-0405dc367348a004f096601be1d77c4725419d228e7fd98cd82169f7"
+        },
+        {
+          "name": "Apex Enterprise Solutions (Singapore) Private Limited",
+          "schema": "LegalEntity",
+          "countries": "sg",
+          "first_seen": "2026-12-14",
+          "programs": "Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR) - 2026-11",
+          "id": "trade-csl-eff6d01e172a6a85ab98bad4280a0720d55300ed5823c7fd38c7010c"
+        },
+        {
+          "name": "54th Research Institute of China",
+          "schema": "LegalEntity",
+          "countries": "cn",
+          "first_seen": "2026-12-14",
+          "programs": "Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR - 2001-05-14",
+          "id": "trade-csl-8f526eccafb0bbafc7879dc0b86a50db4590b43f77cb91a53ca22fd0"
+        },
         {
           "name": "AL-QOSI, Ibrahim Ahmed Mahmoud",
           "schema": "Person",
@@ -939,73 +1003,9 @@
           "first_seen": "2026-12-08",
           "programs": "",
           "id": "NK-2cLzexx7sCiRmYABz6zuNb"
-        },
-        {
-          "name": "LAKAN PRISON",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-12-08",
-          "programs": "",
-          "id": "NK-VYYSoPJHYJZFQRaqUrjLuZ"
-        },
-        {
-          "name": "KUZNETSOV, Oleksii",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-08",
-          "programs": "",
-          "id": "NK-N66PrPT5rkrxmbdQMvGUTY"
-        },
-        {
-          "name": "IVANOV, Mykhailo",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-08",
-          "programs": "",
-          "id": "NK-BTDgVTPtEAuKzXpVexiUA2"
-        },
-        {
-          "name": "IALAIA, Ariadne",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-08",
-          "programs": "",
-          "id": "NK-gKHACoLYcWDn6uhHvt6npg"
-        },
-        {
-          "name": "HAO FAN",
-          "schema": "Vessel",
-          "countries": "",
-          "first_seen": "2026-12-08",
-          "programs": "",
-          "id": "NK-iFC5enJc8Z4rH8Ny8NmUnt"
-        },
-        {
-          "name": "HAMED, Karim Mohamed Osman",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-08",
-          "programs": "",
-          "id": "NK-eR9GWj5tUu3Q4APiv5XkEt"
-        },
-        {
-          "name": "FLOURIS, Ioannis",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-08",
-          "programs": "",
-          "id": "NK-2WdxN2EJyQETYqH4ZGxunk"
-        },
-        {
-          "name": "EVERLOADING LP",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-12-08",
-          "programs": "",
-          "id": "NK-JNCsQVMaRBNFqq6GvLMNMf"
         }
       ],
-      "new_target_count": 70,
+      "new_target_count": 78,
       "label": "Consolidated Screening List (Commerce/State/Treasury)"
     }
   ]
