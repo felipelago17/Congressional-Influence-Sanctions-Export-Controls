@@ -1,6 +1,6 @@
 # Agency enforcement releases (DOJ · BIS · OFAC)
 
-*Auto-generated 2026-12-16 03:13 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered. Public-domain content. Not legal advice.*
+*Auto-generated 2026-12-16 18:24 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered. Public-domain content. Not legal advice.*
 
 Sources reachable this run: DOJ RSS (25), BIS (52), OFAC (64)
 
@@ -26,18 +26,19 @@ Keywords: `sanction`, `export control`, `export administration`, `entity list`, 
 
 | Date | Agency | Title | Matched |
 |---|---|---|---|
-| 2026-12-15 | DOJ | [Lacombe Woman Indicted for Obstruction of Correspondence](https://www.justice.gov/usao-edla/pr/lacombe-woman-indicted-obstruction-correspondence-0) | indict |
-| 2026-12-15 | DOJ | [Former Mayor of Dolton, Ill. Indicted on Federal Charges for Allegedly Embezzling Government Funds for Personal Use](https://www.justice.gov/usao-ndil/pr/former-mayor-dolton-ill-indicted-federal-charges-allegedly-embezzling-government-funds) | indict |
-| 2026-12-15 | DOJ | [Nevada Man, Texas Women Arrested on Federal Indictment Charging Them with Knowingly Selling Toxic ‘Diamond Shruumz’ Food Products](https://www.justice.gov/usao-cdca/pr/nevada-man-texas-women-arrested-federal-indictment-charging-them-knowingly-selling) | indict |
-| 2026-12-15 | DOJ | [Federal Prosecutors Seek Death Penalty in Jasper County Carjacking Case](https://www.justice.gov/usao-wdmo/pr/federal-prosecutors-seek-death-penalty-jasper-county-carjacking-case) | penalty |
-| 2026-12-15 | DOJ | [Lacombe Woman Indicted for Obstruction of Correspondence](https://www.justice.gov/usao-edla/pr/lacombe-woman-indicted-obstruction-correspondence) | indict |
+| 2026-12-16 | DOJ | [Indian National Charged with Smuggling 5 Aliens Across Northern Border into United States](https://www.justice.gov/opa/pr/indian-national-charged-smuggling-5-aliens-across-northern-border-united-states) | smuggl |
+| 2026-12-16 | DOJ | [Two Fort Worth men indicted in Project Safe Neighborhoods machinegun conversion device investigation](https://www.justice.gov/usao-ndtx/pr/two-fort-worth-men-indicted-project-safe-neighborhoods-machinegun-conversion-device) | indict |
+| 2026-12-16 | DOJ | [Three men indicted in a drone smuggling scheme to deliver methamphetamine and other contraband into a federal prison](https://www.justice.gov/usao-ndtx/pr/three-men-indicted-drone-smuggling-scheme-deliver-methamphetamine-and-other-contraband) | smuggl, indict |
+| 2026-12-16 | DOJ | [Postal Employee Indicted for Delay and Destruction of U.S. Mail](https://www.justice.gov/usao-edla/pr/postal-employee-indicted-delay-and-destruction-us-mail) | indict |
+| 2026-12-16 | DOJ | [Lacombe Woman Indicted for Theft of Mail](https://www.justice.gov/usao-edla/pr/lacombe-woman-indicted-theft-mail) | indict |
+| 2026-12-16 | DOJ | [Homeland Security Task Force investigation leads to charges against Russian national in Canada who allegedly imported carfentanil into U.S. via Dark Web](https://www.justice.gov/usao-sdoh/pr/homeland-security-task-force-investigation-leads-charges-against-russian-national) | russia |
+| 2026-12-16 | OFAC | [Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals](https://ofac.treasury.gov/recent-actions/20261216) | north korea |
 | 2026-12-14 | OFAC | [Issuance of Amended Russia-related General Licenses and Frequently Asked Questions; Publication of OFAC/OFSI Joint Blog Post](https://ofac.treasury.gov/recent-actions/20261214) | ofac, russia, general license |
 | 2026-12-10 | OFAC | [Counter Terrorism Designations and Designation Update; Issuance of Amended Venezuela-related General License and Frequently Asked Question](https://ofac.treasury.gov/recent-actions/20261210) | general license |
 | 2026-12-08 | OFAC | [Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals](https://ofac.treasury.gov/recent-actions/20261208) | russia, iran |
 | 2026-12-02 | OFAC | [Iran-related Designation](https://ofac.treasury.gov/recent-actions/20261202) | iran |
 | 2026-11-23 | OFAC | [Iran-related Designations](https://ofac.treasury.gov/recent-actions/20261123) | iran |
 | 2026-11-20 | OFAC | [Iran Designations; Issuance of Cuba Frequently Asked Questions](https://ofac.treasury.gov/recent-actions/20261120) | iran |
-| 2026-11-19 | OFAC | [Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions](https://ofac.treasury.gov/recent-actions/20261119) | russia, general license |
 | 2026-10-02 | BIS | [BIS Reaches Administrative Enforcement Settlement with Lambda Research Corporation](https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-lambda-research-corporation) | settlement |
 | 2026-10-02 | BIS | [BIS Reaches Administrative Enforcement Settlement with Lambda Research Corporation](https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-lambda-research-corporation) | settlement |
 | 2026-10-02 | BIS | [BIS Reaches Administrative Enforcement Settlement with Container Manufacturing Ltd.](https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-container-manufacturing-ltd.) | settlement |
