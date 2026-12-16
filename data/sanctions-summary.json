@@ -1,15 +1,207 @@
 {
-  "generated_at": "2026-12-16T03:07:31+00:00",
+  "generated_at": "2026-12-16T18:19:45+00:00",
   "new_days": 7,
   "datasets": [
     {
       "slug": "us_ofac_sdn",
-      "entity_count": 73310,
-      "target_count": 20624,
-      "last_change": "2026-12-15T16:10:04",
-      "last_export": "2026-12-16T02:11:44",
+      "entity_count": 73262,
+      "target_count": 20599,
+      "last_change": "2026-12-16T14:18:56",
+      "last_export": "2026-12-16T16:10:04",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [
+        {
+          "name": "Vandyke Seymour",
+          "schema": "Person",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56738"
+        },
+        {
+          "name": "Top Notch Builders Limited",
+          "schema": "Organization",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56528"
+        },
+        {
+          "name": "Sheikh Vashon Ellis",
+          "schema": "Person",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56734"
+        },
+        {
+          "name": "Samson Robert Hield",
+          "schema": "Person",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56530"
+        },
+        {
+          "name": "Riccardo Adolphus Davis",
+          "schema": "Person",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56525"
+        },
+        {
+          "name": "Ricardo Medina Marmolejo",
+          "schema": "Person",
+          "countries": "bs;co",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56653"
+        },
+        {
+          "name": "Raleigh Seymour",
+          "schema": "Person",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56739"
+        },
+        {
+          "name": "Prince Albert Symonette",
+          "schema": "Person",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56526"
+        },
+        {
+          "name": "Pedro Vincent Smith",
+          "schema": "Person",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56732"
+        },
+        {
+          "name": "PPP INVESTMENTS AND CONSTRUCTION CO. LTD",
+          "schema": "Organization",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56529"
+        },
+        {
+          "name": "Mario Alexander Bowe Jr.",
+          "schema": "Person",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56652"
+        },
+        {
+          "name": "Khadaff Travaldo Whyms",
+          "schema": "Person",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56444"
+        },
+        {
+          "name": "K.W. PAVING LTD.",
+          "schema": "Organization",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-59353"
+        },
+        {
+          "name": "Joshua McDonald Scavella",
+          "schema": "Person",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56524"
+        },
+        {
+          "name": "Elvis Elkana Oliver",
+          "schema": "Person",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56654"
+        },
+        {
+          "name": "Dwayne Andrew Bassett",
+          "schema": "Person",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56741"
+        },
+        {
+          "name": "Domonick Cordell Delancy",
+          "schema": "Person",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56522"
+        },
+        {
+          "name": "Darren Arthur Ferguson",
+          "schema": "Person",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56523"
+        },
+        {
+          "name": "Danny Davidson",
+          "schema": "Person",
+          "countries": "jm",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56736"
+        },
+        {
+          "name": "COMPLETE CONSTRUCTION INVESTMENT AND DEVELOPMENT CO. LTD",
+          "schema": "Organization",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56534"
+        },
+        {
+          "name": "C6-JET",
+          "schema": "Airplane",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-59352"
+        },
+        {
+          "name": "BOWEPARTNERS AND ASSOCIATES MANAGEMENT COMPANY LIMITED COUNSEL AND ATTORNEYS-AT-LAW",
+          "schema": "Organization",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56532"
+        },
+        {
+          "name": "BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED",
+          "schema": "Organization",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56533"
+        },
+        {
+          "name": "Alecia Shawjuan Bowe",
+          "schema": "Person",
+          "countries": "bs",
+          "first_seen": "2026-12-16",
+          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16",
+          "id": "ofac-56531"
+        },
         {
           "name": "ZD SECURITY CO., LTD.",
           "schema": "Organization",
@@ -297,65 +489,9 @@
           "first_seen": "2026-12-09",
           "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
           "id": "ofac-58994"
-        },
-        {
-          "name": "Edgar Eduardo MARMOLEJO CARMONA",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59212"
-        },
-        {
-          "name": "Daniel Esperon Otero",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-58996"
-        },
-        {
-          "name": "Conrrado GARCIA ROJAS",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59206"
-        },
-        {
-          "name": "Carlos Vidal MEZA ESPINOSA",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59208"
-        },
-        {
-          "name": "CUSTODIA REVENUE",
-          "schema": "Organization",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-58998"
-        },
-        {
-          "name": "CENTRO CAMBIARIO TIO SAM S.A. DE C.V.",
-          "schema": "Organization",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59192"
-        },
-        {
-          "name": "Alberto Caballero Brousset",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-58995"
         }
       ],
-      "new_target_count": 43,
+      "new_target_count": 67,
       "label": "OFAC Specially Designated Nationals (SDN)"
     },
     {
@@ -363,7 +499,7 @@
       "entity_count": 2064,
       "target_count": 716,
       "last_change": "2026-12-15T08:06:02",
-      "last_export": "2026-12-16T02:35:04",
+      "last_export": "2026-12-16T16:35:05",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -374,7 +510,7 @@
       "entity_count": 865,
       "target_count": 368,
       "last_change": "2026-12-15T08:05:50",
-      "last_export": "2026-12-16T00:57:21",
+      "last_export": "2026-12-16T16:57:05",
       "publisher_url": "https://www.bis.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -382,12 +518,220 @@
     },
     {
       "slug": "us_trade_csl",
-      "entity_count": 30742,
-      "target_count": 24473,
-      "last_change": "2026-12-15T15:53:06",
-      "last_export": "2026-12-16T00:57:23",
+      "entity_count": 30717,
+      "target_count": 24448,
+      "last_change": "2026-12-16T15:53:04",
+      "last_export": "2026-12-16T15:53:04",
       "publisher_url": "https://www.trade.gov/",
       "new_targets": [
+        {
+          "name": "WHYMS, Khadaff Travaldo",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56444"
+        },
+        {
+          "name": "TOP NOTCH BUILDERS LIMITED",
+          "schema": "Organization",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56528"
+        },
+        {
+          "name": "SYMONETTE, Prince Albert",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56526"
+        },
+        {
+          "name": "SMITH, Pedro Vincent",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56732"
+        },
+        {
+          "name": "SIBERIAN AIRLINES D/B/A S7 AIRLINES",
+          "schema": "LegalEntity",
+          "countries": "ru",
+          "first_seen": "2026-12-16",
+          "programs": "Denied Persons List (DPL) - Bureau of Industry and Security - active - 2026-12-01 - 2027-12-01",
+          "id": "NK-fnGQah9pjBHquAk27QhdUj"
+        },
+        {
+          "name": "SEYMOUR, Vandyke",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56738"
+        },
+        {
+          "name": "SEYMOUR, Raleigh",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56739"
+        },
+        {
+          "name": "SCAVELLA, Joshua McDonald",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56524"
+        },
+        {
+          "name": "PPP INVESTMENTS AND CONSTRUCTION CO. LTD",
+          "schema": "Organization",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56529"
+        },
+        {
+          "name": "OLIVER, Elvis Elkana",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56654"
+        },
+        {
+          "name": "NORDWIND AIRLINES",
+          "schema": "LegalEntity",
+          "countries": "ru",
+          "first_seen": "2026-12-16",
+          "programs": "Denied Persons List (DPL) - Bureau of Industry and Security - inactive - 2025-12-05 - 2026-12-05",
+          "id": "NK-bw3Hw6sK7AbDPmnbq7wdP8"
+        },
+        {
+          "name": "MEDINA MARMOLEJO, Ricardo",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56653"
+        },
+        {
+          "name": "K.W. PAVING LTD.",
+          "schema": "Organization",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-59353"
+        },
+        {
+          "name": "HIELD, Samson Robert",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56530"
+        },
+        {
+          "name": "FERGUSON, Darren Arthur",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56523"
+        },
+        {
+          "name": "ELLIS, Sheikh Vashon",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56734"
+        },
+        {
+          "name": "DELANCY, Domonick Cordell",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56522"
+        },
+        {
+          "name": "DAVIS, Riccardo Adolphus",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56525"
+        },
+        {
+          "name": "DAVIDSON, Danny",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56736"
+        },
+        {
+          "name": "COMPLETE CONSTRUCTION INVESTMENT AND DEVELOPMENT CO. LTD",
+          "schema": "Organization",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56534"
+        },
+        {
+          "name": "C6-JET",
+          "schema": "Airplane",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-59352"
+        },
+        {
+          "name": "BOWEPARTNERS AND ASSOCIATES MANAGEMENT COMPANY LIMITED COUNSEL AND ATTORNEYS-AT-LAW",
+          "schema": "Organization",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56532"
+        },
+        {
+          "name": "BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED",
+          "schema": "Organization",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56533"
+        },
+        {
+          "name": "BOWE, Alecia Shawjuan",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56531"
+        },
+        {
+          "name": "BOWE JR., Mario Alexander",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56652"
+        },
+        {
+          "name": "BASSETT, Dwayne Andrew",
+          "schema": "Person",
+          "countries": "",
+          "first_seen": "2026-12-16",
+          "programs": "",
+          "id": "ofac-56741"
+        },
         {
           "name": "ZD SECURITY CO., LTD.",
           "schema": "Organization",
@@ -659,145 +1003,9 @@
           "first_seen": "2026-12-09",
           "programs": "",
           "id": "ofac-59197"
-        },
-        {
-          "name": "MACHAIN CHAVARIN, Hector Ivan",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59204"
-        },
-        {
-          "name": "LARIOS GARCIA, Martin",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59211"
-        },
-        {
-          "name": "KVY LA CRUZ, S.A. DE C.V.",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59001"
-        },
-        {
-          "name": "ISIORDIA MARQUEZ, Jorge Luis",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59210"
-        },
-        {
-          "name": "HOSPEDAJE MXMAR, S.A. DE C.V.",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59000"
-        },
-        {
-          "name": "GUTIERREZ AGUIRRE, Susana",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-58877"
-        },
-        {
-          "name": "GRUPO EMPRESARIAL GORILLA CROWN S.A. DE C.V.",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59194"
-        },
-        {
-          "name": "GARCIA ROJAS, Conrrado",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59206"
-        },
-        {
-          "name": "ESPERON OTERO, Daniel",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-58996"
-        },
-        {
-          "name": "DOMINGUEZ AGRAZ, Maclovio",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59207"
-        },
-        {
-          "name": "CUSTODIA REVENUE",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-58998"
-        },
-        {
-          "name": "CUEVA COVARRUBIAS, Gabriel",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59191"
-        },
-        {
-          "name": "CONEJO CHAVEZ, Virginio",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59205"
-        },
-        {
-          "name": "CENTRO CAMBIARIO TIO SAM S.A. DE C.V.",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59192"
-        },
-        {
-          "name": "CABALLERO BROUSSET, Alberto",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-58995"
-        },
-        {
-          "name": "BERRELLEZ PELAYO, Edgar Ruben",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-58994"
-        },
-        {
-          "name": "ARELLANO SANCHEZ, Eduardo",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59201"
         }
       ],
-      "new_target_count": 51,
+      "new_target_count": 77,
       "label": "Consolidated Screening List (Commerce/State/Treasury)"
     }
   ]

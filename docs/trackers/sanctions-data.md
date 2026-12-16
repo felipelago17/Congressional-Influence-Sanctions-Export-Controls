@@ -1,20 +1,44 @@
 # Sanctions and export-control lists (OpenSanctions)
 
-*Auto-generated 2026-12-16 03:07 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
+*Auto-generated 2026-12-16 18:19 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
 
 ## List statistics
 
 | List | Entities | Last change | New in last 7 days |
 |---|---|---|---|
-| [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73310 | 2026-12-15 | 43 |
+| [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73262 | 2026-12-16 | 67 |
 | [OFAC Consolidated (non-SDN) List](https://www.opensanctions.org/datasets/us_ofac_cons/) | 2064 | 2026-12-15 | 0 |
 | [BIS Denied Persons List](https://www.opensanctions.org/datasets/us_bis_denied/) | 865 | 2026-12-15 | 0 |
-| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30742 | 2026-12-15 | 51 |
+| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30717 | 2026-12-16 | 77 |
 
 ## New in OFAC Specially Designated Nationals (SDN) (last 7 days)
 
 | First seen | Name | Type | Countries | Programs |
 |---|---|---|---|---|
+| 2026-12-16 | [Vandyke Seymour](https://www.opensanctions.org/entities/ofac-56738/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [Top Notch Builders Limited](https://www.opensanctions.org/entities/ofac-56528/) | Organization | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [Sheikh Vashon Ellis](https://www.opensanctions.org/entities/ofac-56734/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [Samson Robert Hield](https://www.opensanctions.org/entities/ofac-56530/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [Riccardo Adolphus Davis](https://www.opensanctions.org/entities/ofac-56525/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [Ricardo Medina Marmolejo](https://www.opensanctions.org/entities/ofac-56653/) | Person | bs;co | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [Raleigh Seymour](https://www.opensanctions.org/entities/ofac-56739/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [Prince Albert Symonette](https://www.opensanctions.org/entities/ofac-56526/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [Pedro Vincent Smith](https://www.opensanctions.org/entities/ofac-56732/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [PPP INVESTMENTS AND CONSTRUCTION CO. LTD](https://www.opensanctions.org/entities/ofac-56529/) | Organization | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [Mario Alexander Bowe Jr.](https://www.opensanctions.org/entities/ofac-56652/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [Khadaff Travaldo Whyms](https://www.opensanctions.org/entities/ofac-56444/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [K.W. PAVING LTD.](https://www.opensanctions.org/entities/ofac-59353/) | Organization | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [Joshua McDonald Scavella](https://www.opensanctions.org/entities/ofac-56524/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [Elvis Elkana Oliver](https://www.opensanctions.org/entities/ofac-56654/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [Dwayne Andrew Bassett](https://www.opensanctions.org/entities/ofac-56741/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [Domonick Cordell Delancy](https://www.opensanctions.org/entities/ofac-56522/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [Darren Arthur Ferguson](https://www.opensanctions.org/entities/ofac-56523/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [Danny Davidson](https://www.opensanctions.org/entities/ofac-56736/) | Person | jm | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [COMPLETE CONSTRUCTION INVESTMENT AND DEVELOPMENT CO. LTD](https://www.opensanctions.org/entities/ofac-56534/) | Organization | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [C6-JET](https://www.opensanctions.org/entities/ofac-59352/) | Airplane |  | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [BOWEPARTNERS AND ASSOCIATES MANAGEMENT COMPANY LIMITED COUNSEL AND ATTORNEYS-AT-LAW](https://www.opensanctions.org/entities/ofac-56532/) | Organization | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED](https://www.opensanctions.org/entities/ofac-56533/) | Organization | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
+| 2026-12-16 | [Alecia Shawjuan Bowe](https://www.opensanctions.org/entities/ofac-56531/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
 | 2026-12-15 | [ZD SECURITY CO., LTD.](https://www.opensanctions.org/entities/ofac-59362/) | Organization | kh | CYBER4 - Executive Order 14144 (Cyber) - 2026-12-15 |
 | 2026-12-15 | [SECURITY RESPONSE CAMBODIA CO., LTD.](https://www.opensanctions.org/entities/ofac-59331/) | Organization | kh | CYBER4 - Executive Order 14144 (Cyber) - 2026-12-15 |
 | 2026-12-15 | [Phat Kimleap](https://www.opensanctions.org/entities/ofac-59327/) | Person | kh | CYBER4 - Executive Order 14144 (Cyber) - 2026-12-15 |
@@ -51,18 +75,39 @@
 | 2026-12-09 | [Fernando Antonio OLAZABA RAZO](https://www.opensanctions.org/entities/ofac-59198/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
 | 2026-12-09 | [Eduardo ARELLANO SANCHEZ](https://www.opensanctions.org/entities/ofac-59201/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
 | 2026-12-09 | [Edgar Ruben Berrellez Pelayo](https://www.opensanctions.org/entities/ofac-58994/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Edgar Eduardo MARMOLEJO CARMONA](https://www.opensanctions.org/entities/ofac-59212/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Daniel Esperon Otero](https://www.opensanctions.org/entities/ofac-58996/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Conrrado GARCIA ROJAS](https://www.opensanctions.org/entities/ofac-59206/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Carlos Vidal MEZA ESPINOSA](https://www.opensanctions.org/entities/ofac-59208/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [CUSTODIA REVENUE](https://www.opensanctions.org/entities/ofac-58998/) | Organization | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [CENTRO CAMBIARIO TIO SAM S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59192/) | Organization | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Alberto Caballero Brousset](https://www.opensanctions.org/entities/ofac-58995/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
+
+_Showing 60 of 67._
 
 ## New in Consolidated Screening List (Commerce/State/Treasury) (last 7 days)
 
 | First seen | Name | Type | Countries | Programs |
 |---|---|---|---|---|
+| 2026-12-16 | [WHYMS, Khadaff Travaldo](https://www.opensanctions.org/entities/ofac-56444/) | Person |  |  |
+| 2026-12-16 | [TOP NOTCH BUILDERS LIMITED](https://www.opensanctions.org/entities/ofac-56528/) | Organization |  |  |
+| 2026-12-16 | [SYMONETTE, Prince Albert](https://www.opensanctions.org/entities/ofac-56526/) | Person |  |  |
+| 2026-12-16 | [SMITH, Pedro Vincent](https://www.opensanctions.org/entities/ofac-56732/) | Person |  |  |
+| 2026-12-16 | [SIBERIAN AIRLINES D/B/A S7 AIRLINES](https://www.opensanctions.org/entities/NK-fnGQah9pjBHquAk27QhdUj/) | LegalEntity | ru | Denied Persons List (DPL) - Bureau of Industry and Security - active - 2026-12-01 - 2027-12-01 |
+| 2026-12-16 | [SEYMOUR, Vandyke](https://www.opensanctions.org/entities/ofac-56738/) | Person |  |  |
+| 2026-12-16 | [SEYMOUR, Raleigh](https://www.opensanctions.org/entities/ofac-56739/) | Person |  |  |
+| 2026-12-16 | [SCAVELLA, Joshua McDonald](https://www.opensanctions.org/entities/ofac-56524/) | Person |  |  |
+| 2026-12-16 | [PPP INVESTMENTS AND CONSTRUCTION CO. LTD](https://www.opensanctions.org/entities/ofac-56529/) | Organization |  |  |
+| 2026-12-16 | [OLIVER, Elvis Elkana](https://www.opensanctions.org/entities/ofac-56654/) | Person |  |  |
+| 2026-12-16 | [NORDWIND AIRLINES](https://www.opensanctions.org/entities/NK-bw3Hw6sK7AbDPmnbq7wdP8/) | LegalEntity | ru | Denied Persons List (DPL) - Bureau of Industry and Security - inactive - 2025-12-05 - 2026-12-05 |
+| 2026-12-16 | [MEDINA MARMOLEJO, Ricardo](https://www.opensanctions.org/entities/ofac-56653/) | Person |  |  |
+| 2026-12-16 | [K.W. PAVING LTD.](https://www.opensanctions.org/entities/ofac-59353/) | Organization |  |  |
+| 2026-12-16 | [HIELD, Samson Robert](https://www.opensanctions.org/entities/ofac-56530/) | Person |  |  |
+| 2026-12-16 | [FERGUSON, Darren Arthur](https://www.opensanctions.org/entities/ofac-56523/) | Person |  |  |
+| 2026-12-16 | [ELLIS, Sheikh Vashon](https://www.opensanctions.org/entities/ofac-56734/) | Person |  |  |
+| 2026-12-16 | [DELANCY, Domonick Cordell](https://www.opensanctions.org/entities/ofac-56522/) | Person |  |  |
+| 2026-12-16 | [DAVIS, Riccardo Adolphus](https://www.opensanctions.org/entities/ofac-56525/) | Person |  |  |
+| 2026-12-16 | [DAVIDSON, Danny](https://www.opensanctions.org/entities/ofac-56736/) | Person |  |  |
+| 2026-12-16 | [COMPLETE CONSTRUCTION INVESTMENT AND DEVELOPMENT CO. LTD](https://www.opensanctions.org/entities/ofac-56534/) | Organization |  |  |
+| 2026-12-16 | [C6-JET](https://www.opensanctions.org/entities/ofac-59352/) | Airplane |  |  |
+| 2026-12-16 | [BOWEPARTNERS AND ASSOCIATES MANAGEMENT COMPANY LIMITED COUNSEL AND ATTORNEYS-AT-LAW](https://www.opensanctions.org/entities/ofac-56532/) | Organization |  |  |
+| 2026-12-16 | [BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED](https://www.opensanctions.org/entities/ofac-56533/) | Organization |  |  |
+| 2026-12-16 | [BOWE, Alecia Shawjuan](https://www.opensanctions.org/entities/ofac-56531/) | Person |  |  |
+| 2026-12-16 | [BOWE JR., Mario Alexander](https://www.opensanctions.org/entities/ofac-56652/) | Person |  |  |
+| 2026-12-16 | [BASSETT, Dwayne Andrew](https://www.opensanctions.org/entities/ofac-56741/) | Person |  |  |
 | 2026-12-15 | [ZD SECURITY CO., LTD.](https://www.opensanctions.org/entities/ofac-59362/) | Organization |  |  |
 | 2026-12-15 | [SOPHAT, Ban](https://www.opensanctions.org/entities/ofac-59323/) | Person |  |  |
 | 2026-12-15 | [SECURITY RESPONSE CAMBODIA CO., LTD.](https://www.opensanctions.org/entities/ofac-59331/) | Organization |  |  |
@@ -97,23 +142,8 @@
 | 2026-12-09 | [MARMOLEJO CARMONA, Edgar Eduardo](https://www.opensanctions.org/entities/ofac-59212/) | Person |  |  |
 | 2026-12-09 | [MARANATHA RANCHO LOS CUEVA S. DE P.R. DE R.L.](https://www.opensanctions.org/entities/ofac-59195/) | Organization |  |  |
 | 2026-12-09 | [MACHUCA BAILON, Jose Antonio](https://www.opensanctions.org/entities/ofac-59197/) | Person |  |  |
-| 2026-12-09 | [MACHAIN CHAVARIN, Hector Ivan](https://www.opensanctions.org/entities/ofac-59204/) | Person |  |  |
-| 2026-12-09 | [LARIOS GARCIA, Martin](https://www.opensanctions.org/entities/ofac-59211/) | Person |  |  |
-| 2026-12-09 | [KVY LA CRUZ, S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59001/) | Organization |  |  |
-| 2026-12-09 | [ISIORDIA MARQUEZ, Jorge Luis](https://www.opensanctions.org/entities/ofac-59210/) | Person |  |  |
-| 2026-12-09 | [HOSPEDAJE MXMAR, S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59000/) | Organization |  |  |
-| 2026-12-09 | [GUTIERREZ AGUIRRE, Susana](https://www.opensanctions.org/entities/ofac-58877/) | Person |  |  |
-| 2026-12-09 | [GRUPO EMPRESARIAL GORILLA CROWN S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59194/) | Organization |  |  |
-| 2026-12-09 | [GARCIA ROJAS, Conrrado](https://www.opensanctions.org/entities/ofac-59206/) | Person |  |  |
-| 2026-12-09 | [ESPERON OTERO, Daniel](https://www.opensanctions.org/entities/ofac-58996/) | Person |  |  |
-| 2026-12-09 | [DOMINGUEZ AGRAZ, Maclovio](https://www.opensanctions.org/entities/ofac-59207/) | Person |  |  |
-| 2026-12-09 | [CUSTODIA REVENUE](https://www.opensanctions.org/entities/ofac-58998/) | Organization |  |  |
-| 2026-12-09 | [CUEVA COVARRUBIAS, Gabriel](https://www.opensanctions.org/entities/ofac-59191/) | Person |  |  |
-| 2026-12-09 | [CONEJO CHAVEZ, Virginio](https://www.opensanctions.org/entities/ofac-59205/) | Person |  |  |
-| 2026-12-09 | [CENTRO CAMBIARIO TIO SAM S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59192/) | Organization |  |  |
-| 2026-12-09 | [CABALLERO BROUSSET, Alberto](https://www.opensanctions.org/entities/ofac-58995/) | Person |  |  |
-| 2026-12-09 | [BERRELLEZ PELAYO, Edgar Ruben](https://www.opensanctions.org/entities/ofac-58994/) | Person |  |  |
-| 2026-12-09 | [ARELLANO SANCHEZ, Eduardo](https://www.opensanctions.org/entities/ofac-59201/) | Person |  |  |
+
+_Showing 60 of 77._
 
 ---
 Designation volume is an **action** metric. It is never read as evidence of congressional influence unless a [graded linkage](../methodology/linkage-grades.md) is documented.
