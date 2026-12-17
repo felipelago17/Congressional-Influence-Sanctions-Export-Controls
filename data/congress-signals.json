@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:07:13+00:00",
+  "generated_at": "2026-12-17T14:28:29+00:00",
   "source": "https://api.congress.gov/v3",
   "chamber_composition": {
     "House": {
@@ -147,17 +147,6 @@
   "scan": [
     {
       "congress": 119,
-      "number": "S.5835",
-      "title": "Securing Semiconductor Supply Chains Act of 2025",
-      "latest_action_date": "2026-12-01",
-      "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-      "matched_keywords": [
-        "semiconductor"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5835"
-    },
-    {
-      "congress": 119,
       "number": "S.3519",
       "title": "Remote Access Security Act",
       "latest_action_date": "2025-12-17",
@@ -169,14 +158,25 @@
     },
     {
       "congress": 119,
-      "number": "S.2381",
-      "title": "PROACTIV Artificial Intelligence Data Act of 2025",
-      "latest_action_date": "2025-07-22",
-      "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "number": "HR.11168",
+      "title": "Strengthening Sanctions on Russia Act",
+      "latest_action_date": "2026-11-30",
+      "latest_action": "Referred to the House Committee on Ways and Means.",
+      "matched_keywords": [
+        "sanction"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11168"
+    },
+    {
+      "congress": 119,
+      "number": "S.4774",
+      "title": "Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026",
+      "latest_action_date": "2026-06-11",
+      "latest_action": "Read twice and referred to the Committee on Rules and Administration.",
       "matched_keywords": [
         "artificial intelligence"
       ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2381"
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4774"
     },
     {
       "congress": 119,
@@ -202,15 +202,14 @@
     },
     {
       "congress": 119,
-      "number": "HR.11251",
-      "title": "To amend the Export Control Reform Act of 2018 to establish the Office of Technology Security in the Bureau of Industry and Security of the Department of Commerce, and for other purposes.",
-      "latest_action_date": "2026-12-08",
-      "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "number": "HRES.1694",
+      "title": "Expressing the sense of the House of Representatives that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk.",
+      "latest_action_date": "2026-12-10",
+      "latest_action": "Referred to the House Committee on Financial Services.",
       "matched_keywords": [
-        "export control",
-        "bureau of industry and security"
+        "artificial intelligence"
       ],
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11251"
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1694"
     },
     {
       "congress": 119,
@@ -255,6 +254,17 @@
         "artificial intelligence"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5896"
+    },
+    {
+      "congress": 119,
+      "number": "S.5933",
+      "title": "A bill to promote international cooperation to prevent the diversion of advanced semiconductors, and for other purposes.",
+      "latest_action_date": "2026-12-11",
+      "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
+      "matched_keywords": [
+        "semiconductor"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5933"
     },
     {
       "congress": 119,
@@ -313,14 +323,91 @@
     },
     {
       "congress": 119,
-      "number": "HR.11453",
-      "title": "To establish independent oversight of artificial intelligence, duties for developers and deployers, protections for individuals affected by consequential decisions, and remedies for violations, and for other purposes.",
+      "number": "S.5970",
+      "title": "A bill to improve transparency with respect to adding entities to the Entity List.",
       "latest_action_date": "2026-12-15",
-      "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Oversight and Government Reform, and Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "matched_keywords": [
+        "entity list"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5970"
+    },
+    {
+      "congress": 119,
+      "number": "S.5959",
+      "title": "A bill to require an annual review with respect to United States nationals wrongfully detained in China, to impose certain sanctions to the extent that such wrongful detention persists, and to expand the authority of the Special Presidential Envoy for Hostage Affairs to address additional cases of concern involving non-United States nationals wrongfully detained by China, and for other purposes.",
+      "latest_action_date": "2026-12-15",
+      "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
+      "matched_keywords": [
+        "sanction"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5959"
+    },
+    {
+      "congress": 119,
+      "number": "S.5962",
+      "title": "A bill to amend the Internal Revenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers.",
+      "latest_action_date": "2026-12-15",
+      "latest_action": "Read twice and referred to the Committee on Finance.",
       "matched_keywords": [
         "artificial intelligence"
       ],
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11453"
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5962"
+    },
+    {
+      "congress": 119,
+      "number": "S.5958",
+      "title": "A bill to impose sanctions relating to undermining democracy in Pakistan.",
+      "latest_action_date": "2026-12-15",
+      "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
+      "matched_keywords": [
+        "sanction"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5958"
+    },
+    {
+      "congress": 119,
+      "number": "S.5995",
+      "title": "A bill to develop, validate, and maintain a Federal artificial intelligence risk assessment and safety framework for artificial intelligence applications across consequential domains.",
+      "latest_action_date": "2026-12-16",
+      "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5995"
+    },
+    {
+      "congress": 119,
+      "number": "S.6004",
+      "title": "A bill to establish a Federal examination program for certain developers of frontier artificial intelligence models to identify, assess, and monitor risks to the national security of the United States, and for other purposes.",
+      "latest_action_date": "2026-12-16",
+      "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6004"
+    },
+    {
+      "congress": 119,
+      "number": "S.5981",
+      "title": "A bill to require the Secretary of Homeland Security to partner with artificial intelligence cybersecurity defense providers, to reauthorize the State and Local Cybersecurity Grant Program, to establish a Federal cause of action and an affirmative defense regarding frontier artificial intelligence developers, to establish the Critical Infrastructure Cyber Recovery Fund, to authorize the National Laboratories to develop open-source artificial intelligence models, and for other purposes.",
+      "latest_action_date": "2026-12-16",
+      "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5981"
+    },
+    {
+      "congress": 119,
+      "number": "HR.11476",
+      "title": "To amend the National Defense Authorization Act for Fiscal Year 2021 to reauthorize the Center for Artificial Intelligence of the National Oceanic and Atmospheric Administration, and for other purposes.",
+      "latest_action_date": "2026-12-16",
+      "latest_action": "Referred to the Committee on Natural Resources, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11476"
     },
     {
       "congress": 119,
@@ -332,6 +419,17 @@
         "artificial intelligence"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11462"
+    },
+    {
+      "congress": 119,
+      "number": "HR.11474",
+      "title": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes.",
+      "latest_action_date": "2026-12-16",
+      "latest_action": "Referred to the House Committee on Energy and Commerce.",
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11474"
     },
     {
       "congress": 119,
@@ -376,6 +474,39 @@
         "sanction"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5958"
+    },
+    {
+      "congress": 119,
+      "number": "HR.11487",
+      "title": "To direct the Secretary of Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments.",
+      "latest_action_date": "2026-12-16",
+      "latest_action": "Referred to the House Committee on Energy and Commerce.",
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11487"
+    },
+    {
+      "congress": 119,
+      "number": "HR.11497",
+      "title": "To establish the Federal Artificial Intelligence Commission, to require general purpose AI models with systemic risk be reviewed before public access, and for other purposes.",
+      "latest_action_date": "2026-12-16",
+      "latest_action": "Referred to the House Committee on Energy and Commerce.",
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11497"
+    },
+    {
+      "congress": 119,
+      "number": "HR.11477",
+      "title": "To require interagency assessments of the Rassvet satellite communications network of, and to impose sanctions and other measures with respect to, the Russian Federation, and for other purposes.",
+      "latest_action_date": "2026-12-16",
+      "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, and Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "matched_keywords": [
+        "sanction"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11477"
     }
   ]
 }
