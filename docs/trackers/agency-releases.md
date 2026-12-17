@@ -1,6 +1,6 @@
 # Agency enforcement releases (DOJ · BIS · OFAC)
 
-*Auto-generated 2026-12-16 18:24 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered. Public-domain content. Not legal advice.*
+*Auto-generated 2026-12-17 14:39 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered. Public-domain content. Not legal advice.*
 
 Sources reachable this run: DOJ RSS (25), BIS (52), OFAC (64)
 
@@ -26,13 +26,11 @@ Keywords: `sanction`, `export control`, `export administration`, `entity list`, 
 
 | Date | Agency | Title | Matched |
 |---|---|---|---|
+| 2026-12-16 | DOJ | [Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy](https://www.justice.gov/opa/pr/cuban-national-sentenced-international-alien-smuggling-and-money-laundering-conspiracy) | smuggl |
 | 2026-12-16 | DOJ | [Indian National Charged with Smuggling 5 Aliens Across Northern Border into United States](https://www.justice.gov/opa/pr/indian-national-charged-smuggling-5-aliens-across-northern-border-united-states) | smuggl |
-| 2026-12-16 | DOJ | [Two Fort Worth men indicted in Project Safe Neighborhoods machinegun conversion device investigation](https://www.justice.gov/usao-ndtx/pr/two-fort-worth-men-indicted-project-safe-neighborhoods-machinegun-conversion-device) | indict |
-| 2026-12-16 | DOJ | [Three men indicted in a drone smuggling scheme to deliver methamphetamine and other contraband into a federal prison](https://www.justice.gov/usao-ndtx/pr/three-men-indicted-drone-smuggling-scheme-deliver-methamphetamine-and-other-contraband) | smuggl, indict |
-| 2026-12-16 | DOJ | [Postal Employee Indicted for Delay and Destruction of U.S. Mail](https://www.justice.gov/usao-edla/pr/postal-employee-indicted-delay-and-destruction-us-mail) | indict |
-| 2026-12-16 | DOJ | [Lacombe Woman Indicted for Theft of Mail](https://www.justice.gov/usao-edla/pr/lacombe-woman-indicted-theft-mail) | indict |
-| 2026-12-16 | DOJ | [Homeland Security Task Force investigation leads to charges against Russian national in Canada who allegedly imported carfentanil into U.S. via Dark Web](https://www.justice.gov/usao-sdoh/pr/homeland-security-task-force-investigation-leads-charges-against-russian-national) | russia |
 | 2026-12-16 | OFAC | [Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals](https://ofac.treasury.gov/recent-actions/20261216) | north korea |
+| 2026-12-14 | DOJ | [5 Cochran Crips Gang Members Indicted for Racketeering Conspiracy and 7 Murders](https://www.justice.gov/opa/pr/5-cochran-crips-gang-members-indicted-racketeering-conspiracy-and-7-murders) | indict |
+| 2026-12-14 | DOJ | [Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions](https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions) | sanction, indict, russia |
 | 2026-12-14 | OFAC | [Issuance of Amended Russia-related General Licenses and Frequently Asked Questions; Publication of OFAC/OFSI Joint Blog Post](https://ofac.treasury.gov/recent-actions/20261214) | ofac, russia, general license |
 | 2026-12-10 | OFAC | [Counter Terrorism Designations and Designation Update; Issuance of Amended Venezuela-related General License and Frequently Asked Question](https://ofac.treasury.gov/recent-actions/20261210) | general license |
 | 2026-12-08 | OFAC | [Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals](https://ofac.treasury.gov/recent-actions/20261208) | russia, iran |

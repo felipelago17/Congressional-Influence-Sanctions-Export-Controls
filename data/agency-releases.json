@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:24:37+00:00",
+  "generated_at": "2026-12-17T14:39:19+00:00",
   "sources_ok": [
     "DOJ RSS (25)",
     "BIS (52)",
@@ -155,6 +155,15 @@
   "scan": [
     {
       "agency": "DOJ",
+      "title": "Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy",
+      "url": "https://www.justice.gov/opa/pr/cuban-national-sentenced-international-alien-smuggling-and-money-laundering-conspiracy",
+      "date": "2026-12-16",
+      "matched_keywords": [
+        "smuggl"
+      ]
+    },
+    {
+      "agency": "DOJ",
       "title": "Indian National Charged with Smuggling 5 Aliens Across Northern Border into United States",
       "url": "https://www.justice.gov/opa/pr/indian-national-charged-smuggling-5-aliens-across-northern-border-united-states",
       "date": "2026-12-16",
@@ -164,47 +173,21 @@
     },
     {
       "agency": "DOJ",
-      "title": "Two Fort Worth men indicted in Project Safe Neighborhoods machinegun conversion device investigation",
-      "url": "https://www.justice.gov/usao-ndtx/pr/two-fort-worth-men-indicted-project-safe-neighborhoods-machinegun-conversion-device",
-      "date": "2026-12-16",
+      "title": "5 Cochran Crips Gang Members Indicted for Racketeering Conspiracy and 7 Murders",
+      "url": "https://www.justice.gov/opa/pr/5-cochran-crips-gang-members-indicted-racketeering-conspiracy-and-7-murders",
+      "date": "2026-12-14",
       "matched_keywords": [
         "indict"
       ]
     },
     {
       "agency": "DOJ",
-      "title": "Three men indicted in a drone smuggling scheme to deliver methamphetamine and other contraband into a federal prison",
-      "url": "https://www.justice.gov/usao-ndtx/pr/three-men-indicted-drone-smuggling-scheme-deliver-methamphetamine-and-other-contraband",
-      "date": "2026-12-16",
+      "title": "Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions",
+      "url": "https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
+      "date": "2026-12-14",
       "matched_keywords": [
-        "smuggl",
-        "indict"
-      ]
-    },
-    {
-      "agency": "DOJ",
-      "title": "Postal Employee Indicted for Delay and Destruction of U.S. Mail",
-      "url": "https://www.justice.gov/usao-edla/pr/postal-employee-indicted-delay-and-destruction-us-mail",
-      "date": "2026-12-16",
-      "matched_keywords": [
-        "indict"
-      ]
-    },
-    {
-      "agency": "DOJ",
-      "title": "Lacombe Woman Indicted for Theft of Mail",
-      "url": "https://www.justice.gov/usao-edla/pr/lacombe-woman-indicted-theft-mail",
-      "date": "2026-12-16",
-      "matched_keywords": [
-        "indict"
-      ]
-    },
-    {
-      "agency": "DOJ",
-      "title": "Homeland Security Task Force investigation leads to charges against Russian national in Canada who allegedly imported carfentanil into U.S. via Dark Web",
-      "url": "https://www.justice.gov/usao-sdoh/pr/homeland-security-task-force-investigation-leads-charges-against-russian-national",
-      "date": "2026-12-16",
-      "matched_keywords": [
+        "sanction",
+        "indict",
         "russia"
       ]
     },
