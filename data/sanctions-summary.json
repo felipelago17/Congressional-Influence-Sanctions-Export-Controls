@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:19:45+00:00",
+  "generated_at": "2026-12-17T14:35:10+00:00",
   "new_days": 7,
   "datasets": [
     {
@@ -7,7 +7,7 @@
       "entity_count": 73262,
       "target_count": 20599,
       "last_change": "2026-12-16T14:18:56",
-      "last_export": "2026-12-16T16:10:04",
+      "last_export": "2026-12-17T14:11:25",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [
         {
@@ -281,217 +281,9 @@
           "first_seen": "2026-12-10",
           "programs": "SDGT - Executive Order 13224 (Terrorism) - 2026-12-10",
           "id": "Q5984787"
-        },
-        {
-          "name": "Virginio CONEJO CHAVEZ",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59205"
-        },
-        {
-          "name": "VACACIONES VG, S.A. DE C.V.",
-          "schema": "Organization",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59003"
-        },
-        {
-          "name": "Susana GUTIERREZ AGUIRRE",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-58877"
-        },
-        {
-          "name": "Salvador Ulises PARRA MARMOLEJO",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59209"
-        },
-        {
-          "name": "SIDERCO S.A. DE C.V.",
-          "schema": "Organization",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59193"
-        },
-        {
-          "name": "SERVICIOS DLMAR, S.A. DE C.V.",
-          "schema": "Organization",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59002"
-        },
-        {
-          "name": "Roberto MEDRANO PALOMERA",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59190"
-        },
-        {
-          "name": "Raul MORIN FLORES",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59196"
-        },
-        {
-          "name": "Ranferi Eduardo MURILLO PINEDA",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59202"
-        },
-        {
-          "name": "RANCHO ELIZABETH",
-          "schema": "Organization",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-58878"
-        },
-        {
-          "name": "Nicolas RIVERA NAVARRO",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59213"
-        },
-        {
-          "name": "Martin LARIOS GARCIA",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59211"
-        },
-        {
-          "name": "Maclovio DOMINGUEZ AGRAZ",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59207"
-        },
-        {
-          "name": "MARANATHA RANCHO LOS CUEVA S. DE P.R. DE R.L.",
-          "schema": "Organization",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59195"
-        },
-        {
-          "name": "KVY LA CRUZ, S.A. DE C.V.",
-          "schema": "Organization",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59001"
-        },
-        {
-          "name": "Jose Ranferi MURILLO PINEDA",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59200"
-        },
-        {
-          "name": "Jose Manuel ROJAS GARCIA",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59199"
-        },
-        {
-          "name": "Jose Antonio MACHUCA BAILON",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59197"
-        },
-        {
-          "name": "Jorge Luis ISIORDIA MARQUEZ",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59210"
-        },
-        {
-          "name": "Hector Ivan MACHAIN CHAVARIN",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59204"
-        },
-        {
-          "name": "HOSPEDAJE MXMAR, S.A. DE C.V.",
-          "schema": "Organization",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59000"
-        },
-        {
-          "name": "Gabriel CUEVA COVARRUBIAS",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59191"
-        },
-        {
-          "name": "GRUPO EMPRESARIAL GORILLA CROWN S.A. DE C.V.",
-          "schema": "Organization",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59194"
-        },
-        {
-          "name": "Fernando Antonio OLAZABA RAZO",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59198"
-        },
-        {
-          "name": "Eduardo ARELLANO SANCHEZ",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-59201"
-        },
-        {
-          "name": "Edgar Ruben Berrellez Pelayo",
-          "schema": "Person",
-          "countries": "mx",
-          "first_seen": "2026-12-09",
-          "programs": "ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09",
-          "id": "ofac-58994"
         }
       ],
-      "new_target_count": 67,
+      "new_target_count": 34,
       "label": "OFAC Specially Designated Nationals (SDN)"
     },
     {
@@ -499,7 +291,7 @@
       "entity_count": 2064,
       "target_count": 716,
       "last_change": "2026-12-15T08:06:02",
-      "last_export": "2026-12-16T16:35:05",
+      "last_export": "2026-12-17T12:35:04",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -510,7 +302,7 @@
       "entity_count": 865,
       "target_count": 368,
       "last_change": "2026-12-15T08:05:50",
-      "last_export": "2026-12-16T16:57:05",
+      "last_export": "2026-12-17T08:57:04",
       "publisher_url": "https://www.bis.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -521,7 +313,7 @@
       "entity_count": 30717,
       "target_count": 24448,
       "last_change": "2026-12-16T15:53:04",
-      "last_export": "2026-12-16T15:53:04",
+      "last_export": "2026-12-17T12:53:05",
       "publisher_url": "https://www.trade.gov/",
       "new_targets": [
         {
@@ -875,137 +667,9 @@
           "first_seen": "2026-12-10",
           "programs": "",
           "id": "NK-6TtNqpeFotuUV3oXd37kwB"
-        },
-        {
-          "name": "VACACIONES VG, S.A. DE C.V.",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59003"
-        },
-        {
-          "name": "SIDERCO S.A. DE C.V.",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59193"
-        },
-        {
-          "name": "SERVICIOS DLMAR, S.A. DE C.V.",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59002"
-        },
-        {
-          "name": "ROJAS GARCIA, Jose Manuel",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59199"
-        },
-        {
-          "name": "RIVERA NAVARRO, Nicolas",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59213"
-        },
-        {
-          "name": "RANCHO ELIZABETH",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-58878"
-        },
-        {
-          "name": "PARRA MARMOLEJO, Salvador Ulises",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59209"
-        },
-        {
-          "name": "OLAZABA RAZO, Fernando Antonio",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59198"
-        },
-        {
-          "name": "MURILLO PINEDA, Ranferi Eduardo",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59202"
-        },
-        {
-          "name": "MURILLO PINEDA, Jose Ranferi",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59200"
-        },
-        {
-          "name": "MORIN FLORES, Raul",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59196"
-        },
-        {
-          "name": "MEZA ESPINOSA, Carlos Vidal",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59208"
-        },
-        {
-          "name": "MEDRANO PALOMERA, Roberto",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59190"
-        },
-        {
-          "name": "MARMOLEJO CARMONA, Edgar Eduardo",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59212"
-        },
-        {
-          "name": "MARANATHA RANCHO LOS CUEVA S. DE P.R. DE R.L.",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59195"
-        },
-        {
-          "name": "MACHUCA BAILON, Jose Antonio",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-09",
-          "programs": "",
-          "id": "ofac-59197"
         }
       ],
-      "new_target_count": 77,
+      "new_target_count": 44,
       "label": "Consolidated Screening List (Commerce/State/Treasury)"
     }
   ]

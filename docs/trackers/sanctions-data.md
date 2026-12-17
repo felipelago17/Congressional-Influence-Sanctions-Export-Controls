@@ -1,15 +1,15 @@
 # Sanctions and export-control lists (OpenSanctions)
 
-*Auto-generated 2026-12-16 18:19 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
+*Auto-generated 2026-12-17 14:35 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
 
 ## List statistics
 
 | List | Entities | Last change | New in last 7 days |
 |---|---|---|---|
-| [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73262 | 2026-12-16 | 67 |
+| [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73262 | 2026-12-16 | 34 |
 | [OFAC Consolidated (non-SDN) List](https://www.opensanctions.org/datasets/us_ofac_cons/) | 2064 | 2026-12-15 | 0 |
 | [BIS Denied Persons List](https://www.opensanctions.org/datasets/us_bis_denied/) | 865 | 2026-12-15 | 0 |
-| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30717 | 2026-12-16 | 77 |
+| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30717 | 2026-12-16 | 44 |
 
 ## New in OFAC Specially Designated Nationals (SDN) (last 7 days)
 
@@ -49,34 +49,6 @@
 | 2026-12-15 | [BEST CAMBODIA SECURITY SERVICE CO., LTD.](https://www.opensanctions.org/entities/ofac-59336/) | Organization | kh | CYBER4 - Executive Order 14144 (Cyber) - 2026-12-15 |
 | 2026-12-10 | [Sa'ad bin Atef al-Awlaki](https://www.opensanctions.org/entities/NK-6TtNqpeFotuUV3oXd37kwB/) | Person | ye | SDGT - Executive Order 13224 (Terrorism) - 2026-12-10 |
 | 2026-12-10 | [Ibrahim Ahmed Mahmoud al-Qosi](https://www.opensanctions.org/entities/Q5984787/) | Person | sd;ye | SDGT - Executive Order 13224 (Terrorism) - 2026-12-10 |
-| 2026-12-09 | [Virginio CONEJO CHAVEZ](https://www.opensanctions.org/entities/ofac-59205/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [VACACIONES VG, S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59003/) | Organization | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Susana GUTIERREZ AGUIRRE](https://www.opensanctions.org/entities/ofac-58877/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Salvador Ulises PARRA MARMOLEJO](https://www.opensanctions.org/entities/ofac-59209/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [SIDERCO S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59193/) | Organization | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [SERVICIOS DLMAR, S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59002/) | Organization | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Roberto MEDRANO PALOMERA](https://www.opensanctions.org/entities/ofac-59190/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Raul MORIN FLORES](https://www.opensanctions.org/entities/ofac-59196/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Ranferi Eduardo MURILLO PINEDA](https://www.opensanctions.org/entities/ofac-59202/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [RANCHO ELIZABETH](https://www.opensanctions.org/entities/ofac-58878/) | Organization | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Nicolas RIVERA NAVARRO](https://www.opensanctions.org/entities/ofac-59213/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Martin LARIOS GARCIA](https://www.opensanctions.org/entities/ofac-59211/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Maclovio DOMINGUEZ AGRAZ](https://www.opensanctions.org/entities/ofac-59207/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [MARANATHA RANCHO LOS CUEVA S. DE P.R. DE R.L.](https://www.opensanctions.org/entities/ofac-59195/) | Organization | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [KVY LA CRUZ, S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59001/) | Organization | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Jose Ranferi MURILLO PINEDA](https://www.opensanctions.org/entities/ofac-59200/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Jose Manuel ROJAS GARCIA](https://www.opensanctions.org/entities/ofac-59199/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Jose Antonio MACHUCA BAILON](https://www.opensanctions.org/entities/ofac-59197/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Jorge Luis ISIORDIA MARQUEZ](https://www.opensanctions.org/entities/ofac-59210/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Hector Ivan MACHAIN CHAVARIN](https://www.opensanctions.org/entities/ofac-59204/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [HOSPEDAJE MXMAR, S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59000/) | Organization | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Gabriel CUEVA COVARRUBIAS](https://www.opensanctions.org/entities/ofac-59191/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [GRUPO EMPRESARIAL GORILLA CROWN S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59194/) | Organization | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Fernando Antonio OLAZABA RAZO](https://www.opensanctions.org/entities/ofac-59198/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Eduardo ARELLANO SANCHEZ](https://www.opensanctions.org/entities/ofac-59201/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-| 2026-12-09 | [Edgar Ruben Berrellez Pelayo](https://www.opensanctions.org/entities/ofac-58994/) | Person | mx | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - Executive Order 13224 (Terrorism) - 2026-12-09 |
-
-_Showing 60 of 67._
 
 ## New in Consolidated Screening List (Commerce/State/Treasury) (last 7 days)
 
@@ -126,24 +98,6 @@ _Showing 60 of 67._
 | 2026-12-14 | [54th Research Institute of China](https://www.opensanctions.org/entities/NK-UfyP2f3P7pHCTL6R6ZD9Wo/) | LegalEntity | cn | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR - 2001-05-14 |
 | 2026-12-10 | [AL-QOSI, Ibrahim Ahmed Mahmoud](https://www.opensanctions.org/entities/Q5984787/) | Person |  |  |
 | 2026-12-10 | [AL-AWLAKI, Sa'ad bin Atef](https://www.opensanctions.org/entities/NK-6TtNqpeFotuUV3oXd37kwB/) | Person |  |  |
-| 2026-12-09 | [VACACIONES VG, S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59003/) | Organization |  |  |
-| 2026-12-09 | [SIDERCO S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59193/) | Organization |  |  |
-| 2026-12-09 | [SERVICIOS DLMAR, S.A. DE C.V.](https://www.opensanctions.org/entities/ofac-59002/) | Organization |  |  |
-| 2026-12-09 | [ROJAS GARCIA, Jose Manuel](https://www.opensanctions.org/entities/ofac-59199/) | Person |  |  |
-| 2026-12-09 | [RIVERA NAVARRO, Nicolas](https://www.opensanctions.org/entities/ofac-59213/) | Person |  |  |
-| 2026-12-09 | [RANCHO ELIZABETH](https://www.opensanctions.org/entities/ofac-58878/) | Organization |  |  |
-| 2026-12-09 | [PARRA MARMOLEJO, Salvador Ulises](https://www.opensanctions.org/entities/ofac-59209/) | Person |  |  |
-| 2026-12-09 | [OLAZABA RAZO, Fernando Antonio](https://www.opensanctions.org/entities/ofac-59198/) | Person |  |  |
-| 2026-12-09 | [MURILLO PINEDA, Ranferi Eduardo](https://www.opensanctions.org/entities/ofac-59202/) | Person |  |  |
-| 2026-12-09 | [MURILLO PINEDA, Jose Ranferi](https://www.opensanctions.org/entities/ofac-59200/) | Person |  |  |
-| 2026-12-09 | [MORIN FLORES, Raul](https://www.opensanctions.org/entities/ofac-59196/) | Person |  |  |
-| 2026-12-09 | [MEZA ESPINOSA, Carlos Vidal](https://www.opensanctions.org/entities/ofac-59208/) | Person |  |  |
-| 2026-12-09 | [MEDRANO PALOMERA, Roberto](https://www.opensanctions.org/entities/ofac-59190/) | Person |  |  |
-| 2026-12-09 | [MARMOLEJO CARMONA, Edgar Eduardo](https://www.opensanctions.org/entities/ofac-59212/) | Person |  |  |
-| 2026-12-09 | [MARANATHA RANCHO LOS CUEVA S. DE P.R. DE R.L.](https://www.opensanctions.org/entities/ofac-59195/) | Organization |  |  |
-| 2026-12-09 | [MACHUCA BAILON, Jose Antonio](https://www.opensanctions.org/entities/ofac-59197/) | Person |  |  |
-
-_Showing 60 of 77._
 
 ---
 Designation volume is an **action** metric. It is never read as evidence of congressional influence unless a [graded linkage](../methodology/linkage-grades.md) is documented.
