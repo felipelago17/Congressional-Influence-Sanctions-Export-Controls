@@ -1,15 +1,15 @@
 # Sanctions and export-control lists (OpenSanctions)
 
-*Auto-generated 2026-12-17 14:35 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
+*Auto-generated 2026-12-18 14:20 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
 
 ## List statistics
 
 | List | Entities | Last change | New in last 7 days |
 |---|---|---|---|
-| [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73262 | 2026-12-16 | 34 |
+| [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73261 | 2026-12-16 | 32 |
 | [OFAC Consolidated (non-SDN) List](https://www.opensanctions.org/datasets/us_ofac_cons/) | 2064 | 2026-12-15 | 0 |
 | [BIS Denied Persons List](https://www.opensanctions.org/datasets/us_bis_denied/) | 865 | 2026-12-15 | 0 |
-| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30717 | 2026-12-16 | 44 |
+| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30722 | 2026-12-16 | 42 |
 
 ## New in OFAC Specially Designated Nationals (SDN) (last 7 days)
 
@@ -47,8 +47,6 @@
 | 2026-12-15 | [DARA SECURITY SERVICE CO., LTD.](https://www.opensanctions.org/entities/ofac-59363/) | Organization | kh | CYBER4 - Executive Order 14144 (Cyber) - 2026-12-15 |
 | 2026-12-15 | [Ban Sophat](https://www.opensanctions.org/entities/ofac-59323/) | Person | kh | CYBER4 - Executive Order 14144 (Cyber) - 2026-12-15 |
 | 2026-12-15 | [BEST CAMBODIA SECURITY SERVICE CO., LTD.](https://www.opensanctions.org/entities/ofac-59336/) | Organization | kh | CYBER4 - Executive Order 14144 (Cyber) - 2026-12-15 |
-| 2026-12-10 | [Sa'ad bin Atef al-Awlaki](https://www.opensanctions.org/entities/NK-6TtNqpeFotuUV3oXd37kwB/) | Person | ye | SDGT - Executive Order 13224 (Terrorism) - 2026-12-10 |
-| 2026-12-10 | [Ibrahim Ahmed Mahmoud al-Qosi](https://www.opensanctions.org/entities/Q5984787/) | Person | sd;ye | SDGT - Executive Order 13224 (Terrorism) - 2026-12-10 |
 
 ## New in Consolidated Screening List (Commerce/State/Treasury) (last 7 days)
 
@@ -96,8 +94,6 @@
 | 2026-12-14 | [MSFusion Sdn. Bhd.](https://www.opensanctions.org/entities/trade-csl-0405dc367348a004f096601be1d77c4725419d228e7fd98cd82169f7/) | LegalEntity | my | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR) - 2026-11 |
 | 2026-12-14 | [Apex Enterprise Solutions (Singapore) Private Limited](https://www.opensanctions.org/entities/trade-csl-eff6d01e172a6a85ab98bad4280a0720d55300ed5823c7fd38c7010c/) | LegalEntity | sg | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR) - 2026-11 |
 | 2026-12-14 | [54th Research Institute of China](https://www.opensanctions.org/entities/NK-UfyP2f3P7pHCTL6R6ZD9Wo/) | LegalEntity | cn | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR - 2001-05-14 |
-| 2026-12-10 | [AL-QOSI, Ibrahim Ahmed Mahmoud](https://www.opensanctions.org/entities/Q5984787/) | Person |  |  |
-| 2026-12-10 | [AL-AWLAKI, Sa'ad bin Atef](https://www.opensanctions.org/entities/NK-6TtNqpeFotuUV3oXd37kwB/) | Person |  |  |
 
 ---
 Designation volume is an **action** metric. It is never read as evidence of congressional influence unless a [graded linkage](../methodology/linkage-grades.md) is documented.

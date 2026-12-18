@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T14:35:10+00:00",
+  "generated_at": "2026-12-18T14:20:23+00:00",
   "new_days": 7,
   "datasets": [
     {
       "slug": "us_ofac_sdn",
-      "entity_count": 73262,
-      "target_count": 20599,
+      "entity_count": 73261,
+      "target_count": 20600,
       "last_change": "2026-12-16T14:18:56",
-      "last_export": "2026-12-17T14:11:25",
+      "last_export": "2026-12-18T12:33:04",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [
         {
@@ -265,25 +265,9 @@
           "first_seen": "2026-12-15",
           "programs": "CYBER4 - Executive Order 14144 (Cyber) - 2026-12-15",
           "id": "ofac-59336"
-        },
-        {
-          "name": "Sa'ad bin Atef al-Awlaki",
-          "schema": "Person",
-          "countries": "ye",
-          "first_seen": "2026-12-10",
-          "programs": "SDGT - Executive Order 13224 (Terrorism) - 2026-12-10",
-          "id": "NK-6TtNqpeFotuUV3oXd37kwB"
-        },
-        {
-          "name": "Ibrahim Ahmed Mahmoud al-Qosi",
-          "schema": "Person",
-          "countries": "sd;ye",
-          "first_seen": "2026-12-10",
-          "programs": "SDGT - Executive Order 13224 (Terrorism) - 2026-12-10",
-          "id": "Q5984787"
         }
       ],
-      "new_target_count": 34,
+      "new_target_count": 32,
       "label": "OFAC Specially Designated Nationals (SDN)"
     },
     {
@@ -291,7 +275,7 @@
       "entity_count": 2064,
       "target_count": 716,
       "last_change": "2026-12-15T08:06:02",
-      "last_export": "2026-12-17T12:35:04",
+      "last_export": "2026-12-18T12:38:51",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -302,7 +286,7 @@
       "entity_count": 865,
       "target_count": 368,
       "last_change": "2026-12-15T08:05:50",
-      "last_export": "2026-12-17T08:57:04",
+      "last_export": "2026-12-18T08:57:05",
       "publisher_url": "https://www.bis.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -310,10 +294,10 @@
     },
     {
       "slug": "us_trade_csl",
-      "entity_count": 30717,
-      "target_count": 24448,
+      "entity_count": 30722,
+      "target_count": 24453,
       "last_change": "2026-12-16T15:53:04",
-      "last_export": "2026-12-17T12:53:05",
+      "last_export": "2026-12-18T12:53:05",
       "publisher_url": "https://www.trade.gov/",
       "new_targets": [
         {
@@ -651,25 +635,9 @@
           "first_seen": "2026-12-14",
           "programs": "Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR - 2001-05-14",
           "id": "NK-UfyP2f3P7pHCTL6R6ZD9Wo"
-        },
-        {
-          "name": "AL-QOSI, Ibrahim Ahmed Mahmoud",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-10",
-          "programs": "",
-          "id": "Q5984787"
-        },
-        {
-          "name": "AL-AWLAKI, Sa'ad bin Atef",
-          "schema": "Person",
-          "countries": "",
-          "first_seen": "2026-12-10",
-          "programs": "",
-          "id": "NK-6TtNqpeFotuUV3oXd37kwB"
         }
       ],
-      "new_target_count": 44,
+      "new_target_count": 42,
       "label": "Consolidated Screening List (Commerce/State/Treasury)"
     }
   ]
