@@ -1,6 +1,6 @@
 # Agency enforcement releases (DOJ · BIS · OFAC)
 
-*Auto-generated 2026-12-17 14:39 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered. Public-domain content. Not legal advice.*
+*Auto-generated 2026-12-18 14:26 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered. Public-domain content. Not legal advice.*
 
 Sources reachable this run: DOJ RSS (25), BIS (52), OFAC (64)
 
@@ -26,17 +26,17 @@ Keywords: `sanction`, `export control`, `export administration`, `entity list`, 
 
 | Date | Agency | Title | Matched |
 |---|---|---|---|
-| 2026-12-16 | DOJ | [Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy](https://www.justice.gov/opa/pr/cuban-national-sentenced-international-alien-smuggling-and-money-laundering-conspiracy) | smuggl |
-| 2026-12-16 | DOJ | [Indian National Charged with Smuggling 5 Aliens Across Northern Border into United States](https://www.justice.gov/opa/pr/indian-national-charged-smuggling-5-aliens-across-northern-border-united-states) | smuggl |
+| 2026-12-18 | DOJ | [Manchester Man Indicted for Attempted Coercion & Enticement of a Minor](https://www.justice.gov/usao-nh/pr/manchester-man-indicted-attempted-coercion-enticement-minor) | indict |
+| 2026-12-17 | DOJ | [Seven People Charged in Conspiracy to Smuggle Banned Refrigerants into the U.S.](https://www.justice.gov/usao-sdca/pr/seven-people-charged-conspiracy-smuggle-banned-refrigerants-us) | smuggl |
+| 2026-12-17 | DOJ | [South L.A. Man Arrested on Federal Indictment Charging Assault on ICE Officer and Theft of Government Property](https://www.justice.gov/usao-cdca/pr/south-la-man-arrested-federal-indictment-charging-assault-ice-officer-and-theft) | indict |
+| 2026-12-17 | DOJ | [Longtime Tacoma gang member indicted for drug and gun crimes](https://www.justice.gov/usao-wdwa/pr/longtime-tacoma-gang-member-indicted-drug-and-gun-crimes) | indict |
+| 2026-12-17 | DOJ | [Oahu Teacher Indicted Following Child Enticement Sting](https://www.justice.gov/usao-hi/pr/oahu-teacher-indicted-following-child-enticement-sting) | indict |
 | 2026-12-16 | OFAC | [Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals](https://ofac.treasury.gov/recent-actions/20261216) | north korea |
-| 2026-12-14 | DOJ | [5 Cochran Crips Gang Members Indicted for Racketeering Conspiracy and 7 Murders](https://www.justice.gov/opa/pr/5-cochran-crips-gang-members-indicted-racketeering-conspiracy-and-7-murders) | indict |
-| 2026-12-14 | DOJ | [Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions](https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions) | sanction, indict, russia |
 | 2026-12-14 | OFAC | [Issuance of Amended Russia-related General Licenses and Frequently Asked Questions; Publication of OFAC/OFSI Joint Blog Post](https://ofac.treasury.gov/recent-actions/20261214) | ofac, russia, general license |
 | 2026-12-10 | OFAC | [Counter Terrorism Designations and Designation Update; Issuance of Amended Venezuela-related General License and Frequently Asked Question](https://ofac.treasury.gov/recent-actions/20261210) | general license |
 | 2026-12-08 | OFAC | [Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals](https://ofac.treasury.gov/recent-actions/20261208) | russia, iran |
 | 2026-12-02 | OFAC | [Iran-related Designation](https://ofac.treasury.gov/recent-actions/20261202) | iran |
 | 2026-11-23 | OFAC | [Iran-related Designations](https://ofac.treasury.gov/recent-actions/20261123) | iran |
-| 2026-11-20 | OFAC | [Iran Designations; Issuance of Cuba Frequently Asked Questions](https://ofac.treasury.gov/recent-actions/20261120) | iran |
 | 2026-10-02 | BIS | [BIS Reaches Administrative Enforcement Settlement with Lambda Research Corporation](https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-lambda-research-corporation) | settlement |
 | 2026-10-02 | BIS | [BIS Reaches Administrative Enforcement Settlement with Lambda Research Corporation](https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-lambda-research-corporation) | settlement |
 | 2026-10-02 | BIS | [BIS Reaches Administrative Enforcement Settlement with Container Manufacturing Ltd.](https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-container-manufacturing-ltd.) | settlement |

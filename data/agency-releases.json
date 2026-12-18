@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:39:19+00:00",
+  "generated_at": "2026-12-18T14:26:33+00:00",
   "sources_ok": [
     "DOJ RSS (25)",
     "BIS (52)",
@@ -155,40 +155,47 @@
   "scan": [
     {
       "agency": "DOJ",
-      "title": "Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy",
-      "url": "https://www.justice.gov/opa/pr/cuban-national-sentenced-international-alien-smuggling-and-money-laundering-conspiracy",
-      "date": "2026-12-16",
-      "matched_keywords": [
-        "smuggl"
-      ]
-    },
-    {
-      "agency": "DOJ",
-      "title": "Indian National Charged with Smuggling 5 Aliens Across Northern Border into United States",
-      "url": "https://www.justice.gov/opa/pr/indian-national-charged-smuggling-5-aliens-across-northern-border-united-states",
-      "date": "2026-12-16",
-      "matched_keywords": [
-        "smuggl"
-      ]
-    },
-    {
-      "agency": "DOJ",
-      "title": "5 Cochran Crips Gang Members Indicted for Racketeering Conspiracy and 7 Murders",
-      "url": "https://www.justice.gov/opa/pr/5-cochran-crips-gang-members-indicted-racketeering-conspiracy-and-7-murders",
-      "date": "2026-12-14",
+      "title": "Manchester Man Indicted for Attempted Coercion & Enticement of a Minor",
+      "url": "https://www.justice.gov/usao-nh/pr/manchester-man-indicted-attempted-coercion-enticement-minor",
+      "date": "2026-12-18",
       "matched_keywords": [
         "indict"
       ]
     },
     {
       "agency": "DOJ",
-      "title": "Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions",
-      "url": "https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
-      "date": "2026-12-14",
+      "title": "Seven People Charged in Conspiracy to Smuggle Banned Refrigerants into the U.S.",
+      "url": "https://www.justice.gov/usao-sdca/pr/seven-people-charged-conspiracy-smuggle-banned-refrigerants-us",
+      "date": "2026-12-17",
       "matched_keywords": [
-        "sanction",
-        "indict",
-        "russia"
+        "smuggl"
+      ]
+    },
+    {
+      "agency": "DOJ",
+      "title": "South L.A. Man Arrested on Federal Indictment Charging Assault on ICE Officer and Theft of Government Property",
+      "url": "https://www.justice.gov/usao-cdca/pr/south-la-man-arrested-federal-indictment-charging-assault-ice-officer-and-theft",
+      "date": "2026-12-17",
+      "matched_keywords": [
+        "indict"
+      ]
+    },
+    {
+      "agency": "DOJ",
+      "title": "Longtime Tacoma gang member indicted for drug and gun crimes",
+      "url": "https://www.justice.gov/usao-wdwa/pr/longtime-tacoma-gang-member-indicted-drug-and-gun-crimes",
+      "date": "2026-12-17",
+      "matched_keywords": [
+        "indict"
+      ]
+    },
+    {
+      "agency": "DOJ",
+      "title": "Oahu Teacher Indicted Following Child Enticement Sting",
+      "url": "https://www.justice.gov/usao-hi/pr/oahu-teacher-indicted-following-child-enticement-sting",
+      "date": "2026-12-17",
+      "matched_keywords": [
+        "indict"
       ]
     },
     {
@@ -521,15 +528,6 @@
       "title": "Iran-related Designations",
       "url": "https://ofac.treasury.gov/recent-actions/20261123",
       "date": "2026-11-23",
-      "matched_keywords": [
-        "iran"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "Iran Designations; Issuance of Cuba Frequently Asked Questions",
-      "url": "https://ofac.treasury.gov/recent-actions/20261120",
-      "date": "2026-11-20",
       "matched_keywords": [
         "iran"
       ]
