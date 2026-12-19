@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T14:26:33+00:00",
+  "generated_at": "2026-12-19T13:37:19+00:00",
   "sources_ok": [
     "DOJ RSS (25)",
     "BIS (52)",
-    "OFAC (64)"
+    "OFAC (0)"
   ],
   "sources_failed": [],
   "keywords": [
@@ -155,8 +155,8 @@
   "scan": [
     {
       "agency": "DOJ",
-      "title": "Manchester Man Indicted for Attempted Coercion & Enticement of a Minor",
-      "url": "https://www.justice.gov/usao-nh/pr/manchester-man-indicted-attempted-coercion-enticement-minor",
+      "title": "Passenger indicted for interfering with flight crew after Delta flight diverted to DFW",
+      "url": "https://www.justice.gov/usao-ndtx/pr/passenger-indicted-interfering-flight-crew-after-delta-flight-diverted-dfw",
       "date": "2026-12-18",
       "matched_keywords": [
         "indict"
@@ -164,36 +164,9 @@
     },
     {
       "agency": "DOJ",
-      "title": "Seven People Charged in Conspiracy to Smuggle Banned Refrigerants into the U.S.",
-      "url": "https://www.justice.gov/usao-sdca/pr/seven-people-charged-conspiracy-smuggle-banned-refrigerants-us",
-      "date": "2026-12-17",
-      "matched_keywords": [
-        "smuggl"
-      ]
-    },
-    {
-      "agency": "DOJ",
-      "title": "South L.A. Man Arrested on Federal Indictment Charging Assault on ICE Officer and Theft of Government Property",
-      "url": "https://www.justice.gov/usao-cdca/pr/south-la-man-arrested-federal-indictment-charging-assault-ice-officer-and-theft",
-      "date": "2026-12-17",
-      "matched_keywords": [
-        "indict"
-      ]
-    },
-    {
-      "agency": "DOJ",
-      "title": "Longtime Tacoma gang member indicted for drug and gun crimes",
-      "url": "https://www.justice.gov/usao-wdwa/pr/longtime-tacoma-gang-member-indicted-drug-and-gun-crimes",
-      "date": "2026-12-17",
-      "matched_keywords": [
-        "indict"
-      ]
-    },
-    {
-      "agency": "DOJ",
-      "title": "Oahu Teacher Indicted Following Child Enticement Sting",
-      "url": "https://www.justice.gov/usao-hi/pr/oahu-teacher-indicted-following-child-enticement-sting",
-      "date": "2026-12-17",
+      "title": "Seven Indicted in Public Corruption and Multimillion-Dollar Fraud Scheme",
+      "url": "https://www.justice.gov/usao-wdmo/pr/seven-indicted-public-corruption-and-multimillion-dollar-fraud-scheme",
+      "date": "2026-12-18",
       "matched_keywords": [
         "indict"
       ]
@@ -473,173 +446,6 @@
       "date": "2026-06-17",
       "matched_keywords": [
         "settlement"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals",
-      "url": "https://ofac.treasury.gov/recent-actions/20261216",
-      "date": "2026-12-16",
-      "matched_keywords": [
-        "north korea"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "Issuance of Amended Russia-related General Licenses and Frequently Asked Questions; Publication of OFAC/OFSI Joint Blog Post",
-      "url": "https://ofac.treasury.gov/recent-actions/20261214",
-      "date": "2026-12-14",
-      "matched_keywords": [
-        "ofac",
-        "russia",
-        "general license"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "Counter Terrorism Designations and Designation Update; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
-      "url": "https://ofac.treasury.gov/recent-actions/20261210",
-      "date": "2026-12-10",
-      "matched_keywords": [
-        "general license"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
-      "url": "https://ofac.treasury.gov/recent-actions/20261208",
-      "date": "2026-12-08",
-      "matched_keywords": [
-        "russia",
-        "iran"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "Iran-related Designation",
-      "url": "https://ofac.treasury.gov/recent-actions/20261202",
-      "date": "2026-12-02",
-      "matched_keywords": [
-        "iran"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "Iran-related Designations",
-      "url": "https://ofac.treasury.gov/recent-actions/20261123",
-      "date": "2026-11-23",
-      "matched_keywords": [
-        "iran"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "OFAC Enforcement Guidelines",
-      "url": "https://ofac.treasury.gov/media/7566/download?inline",
-      "date": "",
-      "matched_keywords": [
-        "ofac"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "A Framework for OFAC Compliance Commitments",
-      "url": "https://ofac.treasury.gov/media/16331/download?inline",
-      "date": "",
-      "matched_keywords": [
-        "ofac"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "Guidance on Extension of Statute of Limitations for Violations of Certain Sanctions Administered by the Office of Foreign Assets Control",
-      "url": "https://ofac.treasury.gov/media/933056/download?inline",
-      "date": "",
-      "matched_keywords": [
-        "sanction"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "OFAC Guidance: Production Submission Standards (responding to administrative subpoenas and request for information)",
-      "url": "https://ofac.treasury.gov/media/932996/download?inline",
-      "date": "",
-      "matched_keywords": [
-        "ofac"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "Sanctions Compliance Guidance for the Virtual Currency Industry",
-      "url": "https://ofac.treasury.gov/media/913571/download?inline",
-      "date": "",
-      "matched_keywords": [
-        "sanction"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "Sanctions Compliance Guidance for Instant Payment Systems",
-      "url": "https://ofac.treasury.gov/media/928316/download?inline",
-      "date": "",
-      "matched_keywords": [
-        "sanction"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "Memorandum of Understanding Between OFAC and the State of Delaware Department of Justice",
-      "url": "https://ofac.treasury.gov/media/47791/download?inline",
-      "date": "",
-      "matched_keywords": [
-        "ofac"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "Memorandum of Understanding Between OFAC and the United Kingdom's Office of Financial Sanctions Implementation (OFSI)",
-      "url": "https://ofac.treasury.gov/media/933926/download?inline",
-      "date": "",
-      "matched_keywords": [
-        "sanction",
-        "ofac"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "Memorandum of Understanding Between OFAC and the Swiss State Secretariat for Economic Affairs (SECO)",
-      "url": "https://ofac.treasury.gov/media/934286/download?inline",
-      "date": "",
-      "matched_keywords": [
-        "ofac"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "Sanctions Advisory: Guidance on Sham Transactions and Sanctions Evasion",
-      "url": "https://ofac.treasury.gov/media/935441/download?inline",
-      "date": "",
-      "matched_keywords": [
-        "sanction"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "Advisory and Guidance on Potential Sanctions Risks Arising from Dealings in High-Value Artwork",
-      "url": "https://ofac.treasury.gov/media/49091/download?inline",
-      "date": "",
-      "matched_keywords": [
-        "sanction"
-      ]
-    },
-    {
-      "agency": "OFAC",
-      "title": "Tri-Seal Compliance Note: Obligations of foreign-based persons to comply with U.S. sanctions and export control laws",
-      "url": "https://ofac.treasury.gov/media/932746/download?inline",
-      "date": "",
-      "matched_keywords": [
-        "sanction",
-        "export control"
       ]
     }
   ]

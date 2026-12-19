@@ -1,8 +1,8 @@
 # Agency enforcement releases (DOJ · BIS · OFAC)
 
-*Auto-generated 2026-12-18 14:26 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered. Public-domain content. Not legal advice.*
+*Auto-generated 2026-12-19 13:37 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered. Public-domain content. Not legal advice.*
 
-Sources reachable this run: DOJ RSS (25), BIS (52), OFAC (64)
+Sources reachable this run: DOJ RSS (25), BIS (52), OFAC (0)
 
 ## Resolved targets
 
@@ -26,17 +26,8 @@ Keywords: `sanction`, `export control`, `export administration`, `entity list`, 
 
 | Date | Agency | Title | Matched |
 |---|---|---|---|
-| 2026-12-18 | DOJ | [Manchester Man Indicted for Attempted Coercion & Enticement of a Minor](https://www.justice.gov/usao-nh/pr/manchester-man-indicted-attempted-coercion-enticement-minor) | indict |
-| 2026-12-17 | DOJ | [Seven People Charged in Conspiracy to Smuggle Banned Refrigerants into the U.S.](https://www.justice.gov/usao-sdca/pr/seven-people-charged-conspiracy-smuggle-banned-refrigerants-us) | smuggl |
-| 2026-12-17 | DOJ | [South L.A. Man Arrested on Federal Indictment Charging Assault on ICE Officer and Theft of Government Property](https://www.justice.gov/usao-cdca/pr/south-la-man-arrested-federal-indictment-charging-assault-ice-officer-and-theft) | indict |
-| 2026-12-17 | DOJ | [Longtime Tacoma gang member indicted for drug and gun crimes](https://www.justice.gov/usao-wdwa/pr/longtime-tacoma-gang-member-indicted-drug-and-gun-crimes) | indict |
-| 2026-12-17 | DOJ | [Oahu Teacher Indicted Following Child Enticement Sting](https://www.justice.gov/usao-hi/pr/oahu-teacher-indicted-following-child-enticement-sting) | indict |
-| 2026-12-16 | OFAC | [Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals](https://ofac.treasury.gov/recent-actions/20261216) | north korea |
-| 2026-12-14 | OFAC | [Issuance of Amended Russia-related General Licenses and Frequently Asked Questions; Publication of OFAC/OFSI Joint Blog Post](https://ofac.treasury.gov/recent-actions/20261214) | ofac, russia, general license |
-| 2026-12-10 | OFAC | [Counter Terrorism Designations and Designation Update; Issuance of Amended Venezuela-related General License and Frequently Asked Question](https://ofac.treasury.gov/recent-actions/20261210) | general license |
-| 2026-12-08 | OFAC | [Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals](https://ofac.treasury.gov/recent-actions/20261208) | russia, iran |
-| 2026-12-02 | OFAC | [Iran-related Designation](https://ofac.treasury.gov/recent-actions/20261202) | iran |
-| 2026-11-23 | OFAC | [Iran-related Designations](https://ofac.treasury.gov/recent-actions/20261123) | iran |
+| 2026-12-18 | DOJ | [Passenger indicted for interfering with flight crew after Delta flight diverted to DFW](https://www.justice.gov/usao-ndtx/pr/passenger-indicted-interfering-flight-crew-after-delta-flight-diverted-dfw) | indict |
+| 2026-12-18 | DOJ | [Seven Indicted in Public Corruption and Multimillion-Dollar Fraud Scheme](https://www.justice.gov/usao-wdmo/pr/seven-indicted-public-corruption-and-multimillion-dollar-fraud-scheme) | indict |
 | 2026-10-02 | BIS | [BIS Reaches Administrative Enforcement Settlement with Lambda Research Corporation](https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-lambda-research-corporation) | settlement |
 | 2026-10-02 | BIS | [BIS Reaches Administrative Enforcement Settlement with Lambda Research Corporation](https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-lambda-research-corporation) | settlement |
 | 2026-10-02 | BIS | [BIS Reaches Administrative Enforcement Settlement with Container Manufacturing Ltd.](https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-container-manufacturing-ltd.) | settlement |
@@ -67,18 +58,6 @@ Keywords: `sanction`, `export control`, `export administration`, `entity list`, 
 | 2025-06-23 | BIS | [BIS Reaches Administrative Enforcement Settlement with Unicat Catalyst Technologies, LLC ORDER](https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-unicat-catalyst-technologies-llc-order) | settlement |
 | 2025-05-13 | BIS | [Department of Commerce Announces Rescission of Biden-Era Artificial Intelligence Diffusion Rule, Strengthens Chip-Related Export Controls](https://www.bis.gov/press-release/department-commerce-announces-rescission-biden-era-artificial-intelligence-diffusion-rule-strengthens) | export control |
 | 2025-03-25 | BIS | [Commerce Further Restricts China’s Super Intelligence and Advanced Computing Capabilities](https://www.bis.gov/press-release/commerce-further-restricts-chinas-super-intelligence-advanced-computing-capabilities) | china |
-|  | OFAC | [OFAC Enforcement Guidelines](https://ofac.treasury.gov/media/7566/download?inline) | ofac |
-|  | OFAC | [A Framework for OFAC Compliance Commitments](https://ofac.treasury.gov/media/16331/download?inline) | ofac |
-|  | OFAC | [Guidance on Extension of Statute of Limitations for Violations of Certain Sanctions Administered by the Office of Foreign Assets Control](https://ofac.treasury.gov/media/933056/download?inline) | sanction |
-|  | OFAC | [OFAC Guidance: Production Submission Standards (responding to administrative subpoenas and request for information)](https://ofac.treasury.gov/media/932996/download?inline) | ofac |
-|  | OFAC | [Sanctions Compliance Guidance for the Virtual Currency Industry](https://ofac.treasury.gov/media/913571/download?inline) | sanction |
-|  | OFAC | [Sanctions Compliance Guidance for Instant Payment Systems](https://ofac.treasury.gov/media/928316/download?inline) | sanction |
-|  | OFAC | [Memorandum of Understanding Between OFAC and the State of Delaware Department of Justice](https://ofac.treasury.gov/media/47791/download?inline) | ofac |
-|  | OFAC | [Memorandum of Understanding Between OFAC and the United Kingdom's Office of Financial Sanctions Implementation (OFSI)](https://ofac.treasury.gov/media/933926/download?inline) | sanction, ofac |
-|  | OFAC | [Memorandum of Understanding Between OFAC and the Swiss State Secretariat for Economic Affairs (SECO)](https://ofac.treasury.gov/media/934286/download?inline) | ofac |
-|  | OFAC | [Sanctions Advisory: Guidance on Sham Transactions and Sanctions Evasion](https://ofac.treasury.gov/media/935441/download?inline) | sanction |
-|  | OFAC | [Advisory and Guidance on Potential Sanctions Risks Arising from Dealings in High-Value Artwork](https://ofac.treasury.gov/media/49091/download?inline) | sanction |
-|  | OFAC | [Tri-Seal Compliance Note: Obligations of foreign-based persons to comply with U.S. sanctions and export control laws](https://ofac.treasury.gov/media/932746/download?inline) | sanction, export control |
 
 ---
 Releases are administration actions. Curated entries with amounts, conduct and sources live in [Enforcement Actions](enforcement-actions.md); congressional connections only in `trackers/linkages.yaml`.
