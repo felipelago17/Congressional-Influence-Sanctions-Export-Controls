@@ -20,7 +20,7 @@ Aggregation by committee and party only; no per-member positions are recorded he
 
 1. **No documented request or statutory mandate** is established by the essay. It is commentary; it cites no letter, bill or report that asks an agency to act on market-access or disclosure harmonisation.
 2. **`proximity-only`** applies to any link between the essay's recommendations and later congressional or agency action; **no inference of causation is drawn**.
-3. The forecast about a change of House control in January 2027 is unverified here; treat it as the authors' expectation. See [`election-cycles.md`](election-cycles.md) if present for the repository's own tracking.
+3. The forecast about a change of House control in January 2027 is unverified here; treat it as the authors' expectation. See [Election Cycles](../influence/election-cycles.md) for the repository's own tracking.
 
 ## What would change the assessment
 
