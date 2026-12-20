@@ -1,6 +1,6 @@
 # Congressional signals (Congress.gov API)
 
-*Auto-generated 2026-12-19 13:23 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
+*Auto-generated 2026-12-20 13:33 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
 
 ## Chamber composition (currently seated members)
 
@@ -42,7 +42,6 @@ Keywords: `sanction`, `export control`, `export administration`, `entity list`, 
 | [HR.9197](https://www.congress.gov/bill/118th-congress/house-bill/9197) | Small Business Artificial Intelligence Advancement Act | 2024-09-11 — Ordered to be Reported (Amended) by Voice Vote. | artificial intelligence |
 | [S.6066](https://www.congress.gov/bill/119th-congress/senate-bill/6066) | A bill to require interagency assessments of the Rassvet satellite communications network of, and to impose sanctions and other measures with respect to, the Russian Federation, and for other purposes. | 2026-12-18 — Read twice and referred to the Committee on Foreign Relations. | sanction |
 | [HR.8881](https://www.congress.gov/bill/119th-congress/house-bill/8881) | SBA Artificial Intelligence Utilization Act of 2026 | 2026-06-24 — Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship. | artificial intelligence |
-| [S.2904](https://www.congress.gov/bill/119th-congress/senate-bill/2904) | SHADOW Fleet Sanctions Act of 2026 | 2026-02-10 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 326. | sanction |
 
 ---
 Signals are facts about congressional activity. Any connection to an administration action is recorded separately in `trackers/linkages.yaml` with a [linkage grade](../methodology/linkage-grades.md).

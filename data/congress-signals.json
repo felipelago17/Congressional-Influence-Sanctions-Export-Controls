@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:23:52+00:00",
+  "generated_at": "2026-12-20T13:33:50+00:00",
   "source": "https://api.congress.gov/v3",
   "chamber_composition": {
     "House": {
@@ -199,17 +199,6 @@
         "artificial intelligence"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/8881"
-    },
-    {
-      "congress": 119,
-      "number": "S.2904",
-      "title": "SHADOW Fleet Sanctions Act of 2026",
-      "latest_action_date": "2026-02-10",
-      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 326.",
-      "matched_keywords": [
-        "sanction"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2904"
     }
   ]
 }
