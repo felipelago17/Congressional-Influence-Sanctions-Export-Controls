@@ -1,6 +1,6 @@
 # Sanctions and export-control lists (OpenSanctions)
 
-*Auto-generated 2026-12-19 13:31 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
+*Auto-generated 2026-12-20 13:43 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
 
 ## List statistics
 
@@ -16,7 +16,7 @@
 | First seen | Name | Type | Countries | Programs |
 |---|---|---|---|---|
 | 2026-12-18 | [Yuri Corona Chavez](https://www.opensanctions.org/entities/ofac-59365/) | Person | cu;gb | CUBA-EO14404 - Executive Order 14404 (Cuba) - 2026-12-18 |
-| 2026-12-18 | [U M KHONA AND CO](https://www.opensanctions.org/entities/ofac-59403/) | Organization | in | IRAN-EO13846 - Executive Order 13846 (Iran) - 2026-12-18 |
+| 2026-12-18 | [U M KHONA AND CO](https://www.opensanctions.org/entities/NK-HoyXqwPtBvm7mSGtgzEgC4/) | Organization | in | IRAN-EO13846 - Executive Order 13846 (Iran) - 2026-12-18 |
 | 2026-12-18 | [Sumai SA](https://www.opensanctions.org/entities/ofac-59377/) | Organization | cu | CUBA-EO14404 - Executive Order 14404 (Cuba) - 2026-12-18 |
 | 2026-12-18 | [Sociedad De Responsabilidad Limitada Multiserf](https://www.opensanctions.org/entities/ofac-59368/) | Organization | cu | CUBA-EO14404 - Executive Order 14404 (Cuba) - 2026-12-18 |
 | 2026-12-18 | [Shanghai Breeze Shipping Co Ltd](https://www.opensanctions.org/entities/ofac-59390/) | Organization | cn | IRAN-EO13846 - Executive Order 13846 (Iran) - 2026-12-18 |
@@ -27,7 +27,7 @@
 | 2026-12-18 | [Roy Luis Recio Carbajal](https://www.opensanctions.org/entities/ofac-59366/) | Person | cu;gb | CUBA-EO14404 - Executive Order 14404 (Cuba) - 2026-12-18 |
 | 2026-12-18 | [QAA ALBAHAR MARINE SERVICES](https://www.opensanctions.org/entities/ofac-59422/) | Organization | ae | IRAN-EO13846 - Executive Order 13846 (Iran) - 2026-12-18 |
 | 2026-12-18 | [Multiserf Trade SA](https://www.opensanctions.org/entities/ofac-59369/) | Organization | pa | CUBA-EO14404 - Executive Order 14404 (Cuba) - 2026-12-18 |
-| 2026-12-18 | [Maniac Murder Cult](https://www.opensanctions.org/entities/ofac-59397/) | Organization | ru;ua | FTO - INA - Executive Order 13224 (Terrorism) - 2026-12-18 |
+| 2026-12-18 | [Maniac Murder Cult](https://www.opensanctions.org/entities/NK-nUS47iu2dfv8q9j2mbec4B/) | Organization | ru;ua | FTO - INA - Executive Order 13224 (Terrorism) - 2026-12-18 |
 | 2026-12-18 | [Leonor de los Dolores Estrada Jimenez](https://www.opensanctions.org/entities/ofac-59370/) | Person | cu | CUBA-EO14404 - Executive Order 14404 (Cuba) - 2026-12-18 |
 | 2026-12-18 | [Kadir Fikret GULYUVA](https://www.opensanctions.org/entities/ofac-59411/) | Person | tr | IRAN-EO13846 - Executive Order 13846 (Iran) - 2026-12-18 |
 | 2026-12-18 | [Jayant Laxmichand Lapsia](https://www.opensanctions.org/entities/ofac-59405/) | Person | in | IRAN-EO13846 - Executive Order 13846 (Iran) - 2026-12-18 |
@@ -89,7 +89,7 @@ _Showing 60 of 65._
 | 2026-12-18 | [Visual Technology Inc.](https://www.opensanctions.org/entities/trade-csl-5d84ab190c04efb286d1ccbf1c200255d1d76863a68d9c45522d0f13/) | LegalEntity | jp | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See § 744.11 of the EAR) - 2026- |
 | 2026-12-18 | [Ubitus Taiwan Limited](https://www.opensanctions.org/entities/trade-csl-17ea95eada5f1dede6bd1d00613576e14c51562c32e6bbd1f3d31175/) | LegalEntity | tw | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See § 744.11 of the EAR) - 2026- |
 | 2026-12-18 | [Ubitus KK](https://www.opensanctions.org/entities/trade-csl-402b65dc4abf38b568d68647336203ff6d9cc5ec7771875bacee90d9/) | LegalEntity | jp | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See § 744.11 of the EAR) - 2026- |
-| 2026-12-18 | [U M KHONA AND CO](https://www.opensanctions.org/entities/ofac-59403/) | Organization |  |  |
+| 2026-12-18 | [U M KHONA AND CO](https://www.opensanctions.org/entities/NK-HoyXqwPtBvm7mSGtgzEgC4/) | Organization |  |  |
 | 2026-12-18 | [Titan AI Tech Pte Ltd.](https://www.opensanctions.org/entities/trade-csl-6f75f8c876dd8efe60698747616c5d50a27c8fc152cb94843f1bd4c2/) | LegalEntity | my;sg | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See §§ 734.9(e)(2) and 744.11 of |
 | 2026-12-18 | [Super Pendl Technology Co. Ltd.](https://www.opensanctions.org/entities/trade-csl-4001e42fc46a2cd43482011e6a973ab6bc24891baa50c2dacbe7265e/) | LegalEntity | tw | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See § 744.11 of the EAR) - 2026- |
 | 2026-12-18 | [Skardin Industrial Corporation](https://www.opensanctions.org/entities/trade-csl-9e524613438d96443e1953120be3cf8d0a6b6872000c34c6b5ca6db1/) | LegalEntity | tw | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See § 744.11 of the EAR) - 2026- |
@@ -121,7 +121,7 @@ _Showing 60 of 65._
 | 2026-12-18 | [Metacarbon Pte. Ltd.](https://www.opensanctions.org/entities/trade-csl-ebe395093d3390b8248c9bda01a872af8482cd559ccae5f6e10fe99f/) | LegalEntity | sg | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See §§ 734.9(e)(2) and 744.11 of |
 | 2026-12-18 | [Megaspeed International Sdn. Bhd.](https://www.opensanctions.org/entities/trade-csl-40f5a6d2da2ad13d77623a8411528eff946e020956f8c35e23cf8e48/) | LegalEntity | my | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR (See §744.11 of the EAR) - 2026-11 |
 | 2026-12-18 | [MULTISERF TRADE SA](https://www.opensanctions.org/entities/ofac-59369/) | Organization |  |  |
-| 2026-12-18 | [MANIAC MURDER CULT](https://www.opensanctions.org/entities/ofac-59397/) | Organization |  |  |
+| 2026-12-18 | [MANIAC MURDER CULT](https://www.opensanctions.org/entities/NK-nUS47iu2dfv8q9j2mbec4B/) | Organization |  |  |
 | 2026-12-18 | [Long Wins Ltd.](https://www.opensanctions.org/entities/trade-csl-15b22a2415c9ef8a942d38b34e4d02ed2f540114e67975c17e3965ad/) | LegalEntity | tw | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See § 744.11 of the EAR) - 2026- |
 | 2026-12-18 | [LAPSIA, Jayant Laxmichand](https://www.opensanctions.org/entities/ofac-59405/) | Person |  |  |
 | 2026-12-18 | [LAPSIA, Harsh Jayant](https://www.opensanctions.org/entities/ofac-59404/) | Person |  |  |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:31:59+00:00",
+  "generated_at": "2026-12-20T13:43:50+00:00",
   "new_days": 7,
   "datasets": [
     {
@@ -7,7 +7,7 @@
       "entity_count": 73327,
       "target_count": 20618,
       "last_change": "2026-12-18T18:10:10",
-      "last_export": "2026-12-19T12:11:48",
+      "last_export": "2026-12-20T12:13:18",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [
         {
@@ -24,7 +24,7 @@
           "countries": "in",
           "first_seen": "2026-12-18",
           "programs": "IRAN-EO13846 - Executive Order 13846 (Iran) - 2026-12-18",
-          "id": "ofac-59403"
+          "id": "NK-HoyXqwPtBvm7mSGtgzEgC4"
         },
         {
           "name": "Sumai SA",
@@ -112,7 +112,7 @@
           "countries": "ru;ua",
           "first_seen": "2026-12-18",
           "programs": "FTO - INA - Executive Order 13224 (Terrorism) - 2026-12-18",
-          "id": "ofac-59397"
+          "id": "NK-nUS47iu2dfv8q9j2mbec4B"
         },
         {
           "name": "Leonor de los Dolores Estrada Jimenez",
@@ -499,7 +499,7 @@
       "entity_count": 2064,
       "target_count": 716,
       "last_change": "2026-12-15T08:06:02",
-      "last_export": "2026-12-19T12:35:04",
+      "last_export": "2026-12-20T12:35:06",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -510,7 +510,7 @@
       "entity_count": 865,
       "target_count": 368,
       "last_change": "2026-12-15T08:05:50",
-      "last_export": "2026-12-19T08:57:05",
+      "last_export": "2026-12-20T08:57:04",
       "publisher_url": "https://www.bis.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -521,7 +521,7 @@
       "entity_count": 30834,
       "target_count": 24518,
       "last_change": "2026-12-18T21:53:05",
-      "last_export": "2026-12-19T12:53:05",
+      "last_export": "2026-12-20T12:53:05",
       "publisher_url": "https://www.trade.gov/",
       "new_targets": [
         {
@@ -586,7 +586,7 @@
           "countries": "",
           "first_seen": "2026-12-18",
           "programs": "",
-          "id": "ofac-59403"
+          "id": "NK-HoyXqwPtBvm7mSGtgzEgC4"
         },
         {
           "name": "Titan AI Tech Pte Ltd.",
@@ -842,7 +842,7 @@
           "countries": "",
           "first_seen": "2026-12-18",
           "programs": "",
-          "id": "ofac-59397"
+          "id": "NK-nUS47iu2dfv8q9j2mbec4B"
         },
         {
           "name": "Long Wins Ltd.",
