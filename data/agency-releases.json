@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:37:19+00:00",
+  "generated_at": "2026-12-20T13:49:18+00:00",
   "sources_ok": [
     "DOJ RSS (25)",
     "BIS (52)",
@@ -157,15 +157,6 @@
       "agency": "DOJ",
       "title": "Passenger indicted for interfering with flight crew after Delta flight diverted to DFW",
       "url": "https://www.justice.gov/usao-ndtx/pr/passenger-indicted-interfering-flight-crew-after-delta-flight-diverted-dfw",
-      "date": "2026-12-18",
-      "matched_keywords": [
-        "indict"
-      ]
-    },
-    {
-      "agency": "DOJ",
-      "title": "Seven Indicted in Public Corruption and Multimillion-Dollar Fraud Scheme",
-      "url": "https://www.justice.gov/usao-wdmo/pr/seven-indicted-public-corruption-and-multimillion-dollar-fraud-scheme",
       "date": "2026-12-18",
       "matched_keywords": [
         "indict"
