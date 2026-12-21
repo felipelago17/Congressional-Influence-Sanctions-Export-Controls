@@ -44,6 +44,12 @@ CBO describes current law as the greater of about USD 374,000 or twice the trans
 2. **`proximity-only`** applies between the 17 and 18 December hearing and Entity List action (see the [hearing note](senate-banking-lutnick-entity-list-no-sell-list.md)) and passage on 20 December. **No inference of causation is drawn.**
 3. Aggregation by committee and party only: reports describe bipartisan support and a Democratic-led push for unanimous consent, recorded without per-member scorecards. Passage by unanimous consent means no recorded vote.
 
+## Update, 21 Dec 2026: weekend brief
+
+A user-supplied weekend brief (unsourced beyond an outlet list; cited articles not retrieved, so attributions are secondhand) reports: sponsor Cotton with bipartisan cosponsors (Schumer, Banks, Ricketts, McCormick, Kennedy named); component leads AI OVERWATCH (Banks, Warren), Chip Security (Cotton), MATCH (Ricketts, Kim); House Foreign Affairs Chair Mast expecting swift Monday passage under suspension; outlets differing on whether BLADE and remote access are in the package (one outlet reportedly lists BLADE and higher penalties; Bloomberg names three bills). **BLADE and remote access stay unconfirmed.** Reported European lobbying against MATCH and a Lenovo-requested OVERWATCH tweak are unverified. Sponsors and cosponsors are recorded as reported, not as vote positions; no per-member assessment is made.
+
+Linkage grade unchanged: the brief ties passage to the 17 Dec hearing and the Nvidia diversion reports, which is `proximity-only` for this repository's purposes; no causation is inferred. The hearing was also the subject of a satirical sketch on 19 Dec, which adds no facts and is not relied on.
+
 ## What would change the assessment
 
 | Development | Where to look | Effect |
