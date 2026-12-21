@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T13:43:50+00:00",
+  "generated_at": "2026-12-21T17:09:54+00:00",
   "new_days": 7,
   "datasets": [
     {
       "slug": "us_ofac_sdn",
       "entity_count": 73327,
       "target_count": 20618,
-      "last_change": "2026-12-18T18:10:10",
-      "last_export": "2026-12-20T12:13:18",
+      "last_change": "2026-12-21T09:42:14",
+      "last_export": "2026-12-21T16:10:05",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [
         {
@@ -111,7 +111,7 @@
           "schema": "Organization",
           "countries": "ru;ua",
           "first_seen": "2026-12-18",
-          "programs": "FTO - INA - Executive Order 13224 (Terrorism) - 2026-12-18",
+          "programs": "FTO - Executive Order 13224 (Terrorism) - INA - 2026-12-18",
           "id": "NK-nUS47iu2dfv8q9j2mbec4B"
         },
         {
@@ -256,7 +256,7 @@
           "countries": "in",
           "first_seen": "2026-12-18",
           "programs": "IRAN-EO13846 - Executive Order 13846 (Iran) - 2026-12-18",
-          "id": "ofac-59391"
+          "id": "NK-URhsooM83iv64F7APQWq5o"
         },
         {
           "name": "ARYA POLIMER NIKAN MEHR CO",
@@ -499,7 +499,7 @@
       "entity_count": 2064,
       "target_count": 716,
       "last_change": "2026-12-15T08:06:02",
-      "last_export": "2026-12-20T12:35:06",
+      "last_export": "2026-12-21T16:35:04",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -509,21 +509,518 @@
       "slug": "us_bis_denied",
       "entity_count": 865,
       "target_count": 368,
-      "last_change": "2026-12-15T08:05:50",
-      "last_export": "2026-12-20T08:57:04",
+      "last_change": "2026-12-21T14:04:28",
+      "last_export": "2026-12-21T16:57:48",
       "publisher_url": "https://www.bis.gov/",
-      "new_targets": [],
-      "new_target_count": 0,
+      "new_targets": [
+        {
+          "name": "ZIMO SHENG",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "85 F.R. 16054 3/20/2020 - active - 2020-03-16 - 2028-12-13",
+          "id": "NK-AcoFJ4PqZqZBCGxz8LDaBE"
+        },
+        {
+          "name": "ZHENYU WANG",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "89 F.R. 79521 9/30/2024 - active - 2024-09-24 - 2034-06-11",
+          "id": "NK-ewQM9h2dku5YpCLRgmw9fP"
+        },
+        {
+          "name": "YURI I. MONTGOMERY",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "75 F.R. 82464 12/30/10 - active - 2010-12-21 - 2040-12-21",
+          "id": "NK-N6DMP4ZfRfjD5zFLAZfBfK"
+        },
+        {
+          "name": "YI-CHI SHIH",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "89 F.R. 66676 8/16/2024 - active - 2024-08-13 - 2033-11-17",
+          "id": "NK-V8pkdL3Uz8KhQzigh2KBkG"
+        },
+        {
+          "name": "YE SANG \"IVY\" WANG",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "88 F.R. 19058 3/30/2023 - active - 2023-03-27 - 2031-12-21",
+          "id": "NK-XRibcULTTVcqurb34vLyTz"
+        },
+        {
+          "name": "YAVUZ CIZMECI",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "80 F.R. 18194 4/3/2015 - active - 2015-03-23 - 2034-03-23",
+          "id": "NK-QBfV7TxkYnGzBzDyWV22ie"
+        },
+        {
+          "name": "YARRA ANSTALT A.G.",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "50 F.R. 29244 7/18/85 - 1985-07-11",
+          "id": "NK-U8HSj6YYxfCr5hGKyWCs8D"
+        },
+        {
+          "name": "YAMING NINA QI HANSON",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "78 F.R. 43857 7/22/13 - active - 2013-07-16 - 2028-07-16",
+          "id": "NK-PYCGhWjqyUyKKHqC2gCmL2"
+        },
+        {
+          "name": "YA WHEN CHEN",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "88 F.R. 88572 12/22/2023 - active - 2023-12-19 - 2033-02-23",
+          "id": "NK-5ZvQzVSzsMPLpLV6PMfgQm"
+        },
+        {
+          "name": "WYSH DATA SYSTEMS, LTD.",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "49 F.R. 48591 12/13/84 - 1984-12-06",
+          "id": "NK-UBWnxCPrciDJ2SgJ9m9dpg"
+        },
+        {
+          "name": "WILLIAM MICHAEL JOHNSON",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "83 F.R. 9259 3/5/2018 - active - 2018-02-26 - 2028-02-24",
+          "id": "NK-UZfF3LH2ZwLryq2GPTKyUd"
+        },
+        {
+          "name": "WERNER J. BRUCHHAUSEN",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "46 F.R. 19290 3/30/81 - 1981-03-24",
+          "id": "NK-E8s5yK4Msbocc6gVXduicH"
+        },
+        {
+          "name": "WELL BEING ENTERPRISE CO., LTD.",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "74 F.R. 5815 2/2/09 - active - 2009-01-26 - 2029-01-26",
+          "id": "NK-cYG8mpWDNxfoLgtmiLpwpz"
+        },
+        {
+          "name": "WEI SUN",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "87 F.R. 54956 9/8/2022 - active - 2022-09-02 - 2030-11-17",
+          "id": "NK-Dvaf8zjWJ9hVaatYgSnmEB"
+        },
+        {
+          "name": "VOLODYMYR NEDOVIZ",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "83 F.R. 12563 3/22/2018 - active - 2018-03-16 - 2028-01-11",
+          "id": "NK-m4hqCWoeMkT5vJX9ZmG8Nq"
+        },
+        {
+          "name": "VLADIMIR VOLGAEV",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "88 F.R. 55664 8/16/2023 - active - 2023-08-10 - 2030-08-04",
+          "id": "NK-aXYrwvmTKSZ8VBrzHkgQoQ"
+        },
+        {
+          "name": "VLADIMIR KUZNETSOV",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "90 F.R. 41971 8/28/2025 - active - 2025-08-26 - 2034-04-30",
+          "id": "NK-XHunoysrqyXRfFz6deQzUW"
+        },
+        {
+          "name": "VIRGIL GRIFFITH",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "88 F.R. 30718 5/12/2023 - active - 2023-05-08 - 2032-04-12",
+          "id": "Q1354837"
+        },
+        {
+          "name": "VICTOR THOMAS DIAZ, III",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "88 F.R. 46141 7/19/2023 - active - 2023-07-14 - 2032-04-18",
+          "id": "NK-R95MrApeBtoCyvAbqfUw4N"
+        },
+        {
+          "name": "VICTOR AVALOS-TAVERA",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "89 F.R. 19802 3/20/2024 - active - 2024-03-14 - 2031-06-21",
+          "id": "NK-VoJXQKyqxkqdYNbXFpihE9"
+        },
+        {
+          "name": "VICTOR ANTHONY BOCANEGRA",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "88 F.R. 7398 2/3/2023 - active - 2023-01-31 - 2030-03-03",
+          "id": "NK-AWP9WbnYAtrvKWR9rQYzSB"
+        },
+        {
+          "name": "VARUN MAHARAJH",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "90 F.R. 54298 11/26/2025 - active - 2025-11-21 - 2034-09-04",
+          "id": "NK-Lxta8rPNCDgz8GkTLZJkv4"
+        },
+        {
+          "name": "UTAIR AVIATION JSC",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "87 F.R. 21616 4/12/2022, 87 F.R. 60987 10/7/2022, 88 F.R. 19911 4/4/2023, 88 F.R. 66802 9/28/2023, 89 F.R. 78846 9/26/20",
+          "id": "NK-d75jvZ3gYr7z5WgfL5vK92"
+        },
+        {
+          "name": "USGOBUY, LLC",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "89 F.R. 52022, 6/21/2024 - active - 2024-06-14 - 2027-06-14",
+          "id": "NK-SmVEmj6E8SwSaNoHgogqPN"
+        },
+        {
+          "name": "USAMA DARWICH HAMADE",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "87 F.R. 41658 7/13/2022 - active - 2022-07-08 - 2030-07-20",
+          "id": "NK-HjJNUw64Qa3Bo8xSUfbMGj"
+        },
+        {
+          "name": "URAL AIRLINES JSC",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "87 F.R. 63477 10/19/2022, 87 F.R. 22406 4/13/2023, 88 F.R. 70925 10/13/2023, 89 F.R. 81881 10/9/2024, 90 48022 10/3/2025",
+          "id": "NK-mDbquYrFvHaU72k3n5WwqH"
+        },
+        {
+          "name": "UNITED AFRICAN AIRLINES",
+          "schema": "LegalEntity",
+          "countries": "lu",
+          "first_seen": "2026-12-21",
+          "programs": "46 F.R. 44803 9/8/81 - 1981-09-01",
+          "id": "NK-MQoPYoJ7mAT8zHvKgZ8jG7"
+        },
+        {
+          "name": "TUQIANG XIE",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "88 F.R. 58545 8/28/2023 - active - 2023-08-22 - 2032-03-30",
+          "id": "NK-oMExHi3V5pvXuLKnHD8W4c"
+        },
+        {
+          "name": "TRILOGY INTERNATIONAL ASSOCIATES, INC.",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "83 F.R. 9259 3/5/2018 - active - 2018-02-26 - 2028-02-24",
+          "id": "NK-4Ur8FoJY7yFNHdR4nXx99S"
+        },
+        {
+          "name": "TINA DUBNER",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "88 F.R. 88572 12/22/2023 - active - 2023-12-19 - 2033-02-23",
+          "id": "NK-GxXYqcnTtLrz4cetkwJize"
+        },
+        {
+          "name": "TINA CHEN",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "88 F.R. 88572 12/22/2023 - active - 2023-12-19 - 2033-02-23",
+          "id": "NK-3yMVdo5quPnWrVusoahdJT"
+        },
+        {
+          "name": "TIAN MIN WU",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "87 F.R. 75028 12/7/2022 - active - 2022-12-01 - 2031-06-09",
+          "id": "NK-CfGQrcbsncfuNUN9AcZ4u3"
+        },
+        {
+          "name": "THOMAS HARRIS, JR.",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "88 F.R. 38812 6/14/2023 - active - 2023-06-09 - 2032-03-01",
+          "id": "NK-65VWRXZt5ZtsYndUwtHngF"
+        },
+        {
+          "name": "THOMAS ALLEN GLOMSKI",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "89 F.R. 19799 3/20/2024 - active - 2024-03-14 - 2029-05-12",
+          "id": "NK-k9qBpcg8XmzNRNjNpeH2AU"
+        },
+        {
+          "name": "THANE-COAT, INC",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "67 F.R. 7351 2/19/02 66 F.R. 48998 9/25/01 62 F.R. 26471 5/14/97 62 F.R. 34688 6/27/97 62 F.R. 60063 11/6/97 63 F.R. 258",
+          "id": "NK-F728qxBEqY4SrJqCzFqePD"
+        },
+        {
+          "name": "TETRABAL CORPORATION, INC",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "67 F.R. 56530 9/4/02 67 F.R. 10890 3/11/02 66 F.R. 47630 9/13/01 68 F.R. 38290 6/27/03 72 F.R. 4236 1/30/07 - active - 2",
+          "id": "NK-AWWsLvfzn4ep2oXCDoYnnv"
+        },
+        {
+          "name": "TENGIZ SYDYKOV",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "86 F.R. 51113 9/14/2021 - active - 2021-09-08 - 2029-01-11",
+          "id": "NK-copK9bpMvrXgTEahNVsLji"
+        },
+        {
+          "name": "TECHMA GMBH",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "46 F.R. 19290 3/30/81 - 1981-03-24",
+          "id": "NK-eBRRMkHANeXbom8hnU6FXh"
+        },
+        {
+          "name": "SYNAPTIX.NET",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "72 F.R. 4236 1/30/07 - active - 2001-09-06 - 2056-06-29",
+          "id": "NK-DgNzaAZvFg7DA4hdP5EsA8"
+        },
+        {
+          "name": "STEVE TREVINO",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "90 F.R. 21890 5/22/2025 - active - 2025-05-16 - 2033-12-19",
+          "id": "NK-o67mDE2dBu5JB7dRJa5SkY"
+        },
+        {
+          "name": "STEPHEN EDWARD SMITH",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "83 F.R. 16286 4/16/2018 - active - 2018-04-06 - 2027-04-13",
+          "id": "NK-Uvv2zxPS6NHWvoyBQihmFp"
+        },
+        {
+          "name": "STEPHANIE JOAHNA GLORIA",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "88 F.R. 88567 12/22/2023 - active - 2023-12-19 - 2029-05-23",
+          "id": "NK-DLhnAhNnZ26DzMzDNzWvht"
+        },
+        {
+          "name": "SPECTOR INTERNATIONAL, INC",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "72 F.R. 49699 8/29/07 - active - 2007-08-21 - 2032-08-21",
+          "id": "NK-R5bUwaS3Zt5vXhLAtJKuMG"
+        },
+        {
+          "name": "SKY BLUE BIRD LTD",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "80 F.R. 44930 7/28/15, 81 F.R. 45277 7/13/2016, 82 F.R. 2312 1/9/2017, 82 F.R. 30823 7/3/2017, 82 F.R. 61745 12/29/2017,",
+          "id": "NK-kJndbkm3ah8rfdP5CG9KLp"
+        },
+        {
+          "name": "SIRJANCO TRADING LLC",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "76 F.R. 54198 8/31/11, 77 F.R. 10719 2/23/12, 77 F.R. 48960 8/15/12, 78 F.R. 9359 2/8/13, 78 F.R. 48138 8/7/13, 79 F.R. ",
+          "id": "NK-o6tCbiSE4Z9yijVZp2HM2n"
+        },
+        {
+          "name": "SIDDHARTH BHATT",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "86 F.R. 11224 2/24/2021 - active - 2021-02-19 - 2030-09-16",
+          "id": "NK-mtMNrQShnJDTzHZ9QXh8w4"
+        },
+        {
+          "name": "SIBERIAN AIRLINES D/B/A S7 AIRLINES",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "\"87 F.R. 38709 6/29/2022; 87 F.R. 78921 12/27/2022, 88 F.R. 40205 6/21/2023, 88 F.R. 86626 12/14/2023, 89 F.R. 100952 12",
+          "id": "NK-fnGQah9pjBHquAk27QhdUj"
+        },
+        {
+          "name": "SI MONG PARK",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "86 F.R. 62989 11/15/2021 - active - 2021-11-08 - 2027-09-14",
+          "id": "NK-766q2kPCLbubE5LJC64JEb"
+        },
+        {
+          "name": "SI CHEN",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "84 F.R. 40025 8/13/2019 - active - 2019-08-05 - 2028-10-10",
+          "id": "NK-krbsUGMk4FXyyGm48G2vTE"
+        },
+        {
+          "name": "SHUTTLE LONG CO, LTD.",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "49 F.R. 48591 12/13/84 - 1984-12-06",
+          "id": "NK-Yos8rbUqgjHzXkgK5Vt36F"
+        },
+        {
+          "name": "SHUREN QIN",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "88 F.R. 10286 2/17/2023 - active - 2023-02-14 - 2031-09-08",
+          "id": "NK-NkF8mSSP9UWSMePK4aWx9L"
+        },
+        {
+          "name": "SHAOHUA \"ERIC\" WANG",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "88 F.R. 39404 6/16/2023 - active - 2023-06-10 - 2030-02-03",
+          "id": "NK-NRHHHSyTS8DfG9Vfs3dfcv"
+        },
+        {
+          "name": "SERGIO DANIEL SERRANO-LOPEZ",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "86 F.R. 23921 5/5/2021 - active - 2021-04-30 - 2029-08-30",
+          "id": "NK-QNCFVGwfqHqrm9WygreZWL"
+        },
+        {
+          "name": "SERGEY KARPUSHKIN",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "90 F.R. 21886 5/22/2025 - active - 2025-05-16 - 2034-05-17",
+          "id": "NK-8ELYYHNJ4kaf65JpVxxS8h"
+        },
+        {
+          "name": "SCOTT COMMUNICATIONS, INC.",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "88 F.R. 19913 4/3/2023 - active - 2023-03-29 - 2043-03-24",
+          "id": "NK-6eijjjnuD97uXurYVyEyhE"
+        },
+        {
+          "name": "SAPHARA LYNN ANDERSON",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "88 F.R. 68566 10/4/2023 - active - 2023-09-28 - 2028-10-21",
+          "id": "NK-CMcjYoRDk9EDyMjDaRBHMZ"
+        },
+        {
+          "name": "SAMMY ELASHYI",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "68 F.R. 38290 6/27/03 71 F.R. 38843 7/10/06 72 F.R. 4236 1/30/07 - active - 2003-06-19 - 2056-06-29",
+          "id": "NK-FE2ZQfejuFVo5HzpmMkxSA"
+        },
+        {
+          "name": "SAMET DOYDUK",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "88 F.R. 39401 6/16/2023 - active - 2023-06-10 - 2029-07-12",
+          "id": "NK-Cyk3t9DJuHESBqPaNqm3S4"
+        },
+        {
+          "name": "SAMER SUWWAN",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "71 F.R. 38843 7/10/06 72 F.R. 4236 1/30/07 - active - 2006-06-29 - 2056-06-29",
+          "id": "NK-jWJK73VVDywFvoKQadtKsJ"
+        },
+        {
+          "name": "SAMANTHA CORONADO",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "88 F.R. 81364 11/22/2023 - active - 2023-11-16 - 2029-06-23",
+          "id": "NK-YQfq6AkYJgjxxmFLV3sWbc"
+        }
+      ],
+      "new_target_count": 368,
       "label": "BIS Denied Persons List"
     },
     {
       "slug": "us_trade_csl",
-      "entity_count": 30834,
-      "target_count": 24518,
-      "last_change": "2026-12-18T21:53:05",
-      "last_export": "2026-12-20T12:53:05",
+      "entity_count": 30836,
+      "target_count": 24519,
+      "last_change": "2026-12-21T15:53:04",
+      "last_export": "2026-12-21T15:55:11",
       "publisher_url": "https://www.trade.gov/",
       "new_targets": [
+        {
+          "name": "Government of Sudan",
+          "schema": "LegalEntity",
+          "countries": "sd",
+          "first_seen": "2026-12-21",
+          "programs": "Nonproliferation Sanctions (ACN) - State Department - Chemical and Biological Weapons Control and Warfare Elimination Ac",
+          "id": "trade-csl-995d3541637bed31f5e451033317912d4f8770daad0ac96a61220604"
+        },
+        {
+          "name": "Andrei Vladimirovich Gusev; DOB: January 08, 1980 (Russian national)",
+          "schema": "LegalEntity",
+          "countries": "ru",
+          "first_seen": "2026-12-21",
+          "programs": "Nonproliferation Sanctions (ACN) - State Department - INKSNA - 2026-07-24",
+          "id": "trade-csl-108504e08b3368db6ef702380503dd938246a40b6c7b8fafb2aca94e"
+        },
         {
           "name": "ZData Computility",
           "schema": "LegalEntity",
@@ -987,25 +1484,9 @@
           "first_seen": "2026-12-18",
           "programs": "",
           "id": "ofac-59370"
-        },
-        {
-          "name": "EMPRESA MECANICA DE TRANSFORMADO DEL ACERO",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-12-18",
-          "programs": "",
-          "id": "ofac-59374"
-        },
-        {
-          "name": "EMPRESA DE PRODUCCIONES MECANICAS FABRIC AGUILAR NORIEGA",
-          "schema": "Organization",
-          "countries": "",
-          "first_seen": "2026-12-18",
-          "programs": "",
-          "id": "ofac-59375"
         }
       ],
-      "new_target_count": 122,
+      "new_target_count": 124,
       "label": "Consolidated Screening List (Commerce/State/Treasury)"
     }
   ]
