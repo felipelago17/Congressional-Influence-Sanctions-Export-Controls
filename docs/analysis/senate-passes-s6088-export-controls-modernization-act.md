@@ -50,6 +50,10 @@ A user-supplied weekend brief (unsourced beyond an outlet list; cited articles n
 
 Linkage grade unchanged: the brief ties passage to the 17 Dec hearing and the Nvidia diversion reports, which is `proximity-only` for this repository's purposes; no causation is inferred. The hearing was also the subject of a satirical sketch on 19 Dec, which adds no facts and is not relied on.
 
+## Update, 22 Dec 2026
+
+Borderlex reports the House passed the package 331 to 0 on 21 Dec (single source; see the [allied reaction note](allied-reaction-match-act-passage.md)). Newsweek (citing congressional records) says S. 6088 includes the AI Overwatch, Chip Security, MATCH, BLADE and ECRA Penalty Increase Acts, and The Next Web reports a senator saying it includes the Remote Access Security Act. This moves BLADE, penalties and remote access from unconfirmed to **reported by press**; the text is still unseen. Presidential action and the enrolled text are open.
+
 ## What would change the assessment
 
 | Development | Where to look | Effect |
