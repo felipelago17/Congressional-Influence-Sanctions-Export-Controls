@@ -1,6 +1,6 @@
 # Sanctions and export-control lists (OpenSanctions)
 
-*Auto-generated 2026-12-21 17:09 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
+*Auto-generated 2026-12-22 15:16 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
 
 ## List statistics
 
@@ -8,8 +8,8 @@
 |---|---|---|---|
 | [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73327 | 2026-12-21 | 65 |
 | [OFAC Consolidated (non-SDN) List](https://www.opensanctions.org/datasets/us_ofac_cons/) | 2064 | 2026-12-15 | 0 |
-| [BIS Denied Persons List](https://www.opensanctions.org/datasets/us_bis_denied/) | 865 | 2026-12-21 | 368 |
-| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30836 | 2026-12-21 | 124 |
+| [BIS Denied Persons List](https://www.opensanctions.org/datasets/us_bis_denied/) | 864 | 2026-12-21 | 367 |
+| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30836 | 2026-12-21 | 117 |
 
 ## New in OFAC Specially Designated Nationals (SDN) (last 7 days)
 
@@ -138,19 +138,19 @@ _Showing 60 of 65._
 | 2026-12-21 | [SERGEY KARPUSHKIN](https://www.opensanctions.org/entities/NK-8ELYYHNJ4kaf65JpVxxS8h/) | LegalEntity |  | 90 F.R. 21886 5/22/2025 - active - 2025-05-16 - 2034-05-17 |
 | 2026-12-21 | [SCOTT COMMUNICATIONS, INC.](https://www.opensanctions.org/entities/NK-6eijjjnuD97uXurYVyEyhE/) | LegalEntity |  | 88 F.R. 19913 4/3/2023 - active - 2023-03-29 - 2043-03-24 |
 | 2026-12-21 | [SAPHARA LYNN ANDERSON](https://www.opensanctions.org/entities/NK-CMcjYoRDk9EDyMjDaRBHMZ/) | LegalEntity |  | 88 F.R. 68566 10/4/2023 - active - 2023-09-28 - 2028-10-21 |
-| 2026-12-21 | [SAMMY ELASHYI](https://www.opensanctions.org/entities/NK-FE2ZQfejuFVo5HzpmMkxSA/) | LegalEntity |  | 68 F.R. 38290 6/27/03 71 F.R. 38843 7/10/06 72 F.R. 4236 1/30/07 - active - 2003-06-19 - 2056-06-29 |
 | 2026-12-21 | [SAMET DOYDUK](https://www.opensanctions.org/entities/NK-Cyk3t9DJuHESBqPaNqm3S4/) | LegalEntity |  | 88 F.R. 39401 6/16/2023 - active - 2023-06-10 - 2029-07-12 |
 | 2026-12-21 | [SAMER SUWWAN](https://www.opensanctions.org/entities/NK-jWJK73VVDywFvoKQadtKsJ/) | LegalEntity |  | 71 F.R. 38843 7/10/06 72 F.R. 4236 1/30/07 - active - 2006-06-29 - 2056-06-29 |
 | 2026-12-21 | [SAMANTHA CORONADO](https://www.opensanctions.org/entities/NK-YQfq6AkYJgjxxmFLV3sWbc/) | LegalEntity |  | 88 F.R. 81364 11/22/2023 - active - 2023-11-16 - 2029-06-23 |
+| 2026-12-21 | [SAEID YAHYA CHARKHIAN](https://www.opensanctions.org/entities/NK-2HZh2ruqvDvsjgiWxNUPGJ/) | LegalEntity |  | 82 F.R. 61540 12/28/2017 - active - 2017-12-21 - 2029-12-19 |
 
-_Showing 60 of 368._
+_Showing 60 of 367._
 
 ## New in Consolidated Screening List (Commerce/State/Treasury) (last 7 days)
 
 | First seen | Name | Type | Countries | Programs |
 |---|---|---|---|---|
 | 2026-12-21 | [Government of Sudan](https://www.opensanctions.org/entities/trade-csl-995d3541637bed31f5e451033317912d4f8770daad0ac96a61220604/) | LegalEntity | sd | Nonproliferation Sanctions (ACN) - State Department - Chemical and Biological Weapons Control and Warfare Elimination Ac |
-| 2026-12-21 | [Andrei Vladimirovich Gusev; DOB: January 08, 1980 (Russian national)](https://www.opensanctions.org/entities/trade-csl-108504e08b3368db6ef702380503dd938246a40b6c7b8fafb2aca94e/) | LegalEntity | ru | Nonproliferation Sanctions (ACN) - State Department - INKSNA - 2026-07-24 |
+| 2026-12-21 | [Andrei Vladimirovich Gusev; DOB: January 08, 1980 (Russian national)](https://www.opensanctions.org/entities/NK-gxbRWcLJLneAGvunXtpomN/) | LegalEntity | ru | Nonproliferation Sanctions (ACN) - State Department - INKSNA - 2026-07-24 |
 | 2026-12-18 | [ZData Computility](https://www.opensanctions.org/entities/trade-csl-1e4ad50d9fbe5cd4e50f0876eb9aa86a96adf2c1e8263f6b92c44bd3/) | LegalEntity | my | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See § 744.11 of the EAR) - 2026- |
 | 2026-12-18 | [ZData Cloud Technology Pte. Ltd.](https://www.opensanctions.org/entities/trade-csl-4190c3375a6a8ba887cd805a70fecd6bec09dab793cfcbafd6aecf52/) | LegalEntity | sg | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See § 744.11 of the EAR) - 2026- |
 | 2026-12-18 | [Wild Bidder Limited](https://www.opensanctions.org/entities/trade-csl-827d42df8af2376101325e6c0e1a9edfa4ba58ad83ee17824a7f612f/) | LegalEntity | cn;hk | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See §§ 734.9(e)(2) and 744.11 of |
@@ -210,7 +210,7 @@ _Showing 60 of 368._
 | 2026-12-18 | [Flying Tiger Technology Co. Ltd.](https://www.opensanctions.org/entities/trade-csl-fda5eb32b932e964af1b1551cf79ae2c6736778b176430c482d03b82/) | LegalEntity | tw | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See § 744.11 of the EAR) - 2026- |
 | 2026-12-18 | [ESTRADA JIMENEZ, Leonor de los Dolores](https://www.opensanctions.org/entities/ofac-59370/) | Person |  |  |
 
-_Showing 60 of 124._
+_Showing 60 of 117._
 
 ---
 Designation volume is an **action** metric. It is never read as evidence of congressional influence unless a [graded linkage](../methodology/linkage-grades.md) is documented.

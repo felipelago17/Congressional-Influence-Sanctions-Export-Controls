@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:09:54+00:00",
+  "generated_at": "2026-12-22T15:16:06+00:00",
   "new_days": 7,
   "datasets": [
     {
@@ -7,7 +7,7 @@
       "entity_count": 73327,
       "target_count": 20618,
       "last_change": "2026-12-21T09:42:14",
-      "last_export": "2026-12-21T16:10:05",
+      "last_export": "2026-12-22T14:10:04",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [
         {
@@ -499,7 +499,7 @@
       "entity_count": 2064,
       "target_count": 716,
       "last_change": "2026-12-15T08:06:02",
-      "last_export": "2026-12-21T16:35:04",
+      "last_export": "2026-12-22T14:35:05",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -507,10 +507,10 @@
     },
     {
       "slug": "us_bis_denied",
-      "entity_count": 865,
-      "target_count": 368,
+      "entity_count": 864,
+      "target_count": 367,
       "last_change": "2026-12-21T14:04:28",
-      "last_export": "2026-12-21T16:57:48",
+      "last_export": "2026-12-22T08:57:05",
       "publisher_url": "https://www.bis.gov/",
       "new_targets": [
         {
@@ -962,14 +962,6 @@
           "id": "NK-CMcjYoRDk9EDyMjDaRBHMZ"
         },
         {
-          "name": "SAMMY ELASHYI",
-          "schema": "LegalEntity",
-          "countries": "",
-          "first_seen": "2026-12-21",
-          "programs": "68 F.R. 38290 6/27/03 71 F.R. 38843 7/10/06 72 F.R. 4236 1/30/07 - active - 2003-06-19 - 2056-06-29",
-          "id": "NK-FE2ZQfejuFVo5HzpmMkxSA"
-        },
-        {
           "name": "SAMET DOYDUK",
           "schema": "LegalEntity",
           "countries": "",
@@ -992,9 +984,17 @@
           "first_seen": "2026-12-21",
           "programs": "88 F.R. 81364 11/22/2023 - active - 2023-11-16 - 2029-06-23",
           "id": "NK-YQfq6AkYJgjxxmFLV3sWbc"
+        },
+        {
+          "name": "SAEID YAHYA CHARKHIAN",
+          "schema": "LegalEntity",
+          "countries": "",
+          "first_seen": "2026-12-21",
+          "programs": "82 F.R. 61540 12/28/2017 - active - 2017-12-21 - 2029-12-19",
+          "id": "NK-2HZh2ruqvDvsjgiWxNUPGJ"
         }
       ],
-      "new_target_count": 368,
+      "new_target_count": 367,
       "label": "BIS Denied Persons List"
     },
     {
@@ -1002,7 +1002,7 @@
       "entity_count": 30836,
       "target_count": 24519,
       "last_change": "2026-12-21T15:53:04",
-      "last_export": "2026-12-21T15:55:11",
+      "last_export": "2026-12-22T12:53:05",
       "publisher_url": "https://www.trade.gov/",
       "new_targets": [
         {
@@ -1019,7 +1019,7 @@
           "countries": "ru",
           "first_seen": "2026-12-21",
           "programs": "Nonproliferation Sanctions (ACN) - State Department - INKSNA - 2026-07-24",
-          "id": "trade-csl-108504e08b3368db6ef702380503dd938246a40b6c7b8fafb2aca94e"
+          "id": "NK-gxbRWcLJLneAGvunXtpomN"
         },
         {
           "name": "ZData Computility",
@@ -1486,7 +1486,7 @@
           "id": "ofac-59370"
         }
       ],
-      "new_target_count": 124,
+      "new_target_count": 117,
       "label": "Consolidated Screening List (Commerce/State/Treasury)"
     }
   ]
