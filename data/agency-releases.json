@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:19:34+00:00",
+  "generated_at": "2026-12-23T15:14:32+00:00",
   "sources_ok": [
     "DOJ RSS (25)",
     "BIS (52)",
@@ -155,45 +155,36 @@
   "scan": [
     {
       "agency": "DOJ",
-      "title": "Former South Naknek Tribal Administrator Indicted for Theft,  Fraud, Money Laundering, Unauthorized Computer Access  and Mailing a Threatening Communication",
-      "url": "https://www.justice.gov/usao-ak/pr/former-south-naknek-tribal-administrator-indicted-theft-fraud-money-laundering",
-      "date": "2026-12-21",
-      "matched_keywords": [
-        "indict"
-      ]
-    },
-    {
-      "agency": "DOJ",
-      "title": "Global Wound Care medical group enters $525 million settlement to resolve False Claims Act allegations",
-      "url": "https://www.justice.gov/usao-edca/pr/global-wound-care-medical-group-enters-525-million-settlement-resolve-false-claims-act",
-      "date": "2026-12-21",
+      "title": "Justice Department Secures $1.2 Million Settlement in Sexual Harassment Lawsuit Against Illinois Landlord",
+      "url": "https://www.justice.gov/usao-cdil/pr/justice-department-secures-12-million-settlement-sexual-harassment-lawsuit-against",
+      "date": "2026-12-22",
       "matched_keywords": [
         "settlement"
       ]
     },
     {
       "agency": "DOJ",
-      "title": "7 Defendants Charged in Human Smuggling Scheme to Transport Illegal Aliens, Including Children, in Vehicles and Trailers",
-      "url": "https://www.justice.gov/opa/pr/7-defendants-charged-human-smuggling-scheme-transport-illegal-aliens-including-children",
-      "date": "2026-12-21",
+      "title": "Gresham Man Sentenced to Federal Prison for Smuggling Drugs, Alcohol, and Other Contraband into Federal Prison",
+      "url": "https://www.justice.gov/usao-or/pr/gresham-man-sentenced-federal-prison-smuggling-drugs-alcohol-and-other-contraband",
+      "date": "2026-12-22",
       "matched_keywords": [
         "smuggl"
       ]
     },
     {
       "agency": "DOJ",
-      "title": "Fifteen Defendants Indicted For Cargo Theft Conspiracies Targeting High-Value Electronics Involving More Than $13 Million In Losses",
-      "url": "https://www.justice.gov/usao-ndca/pr/fifteen-defendants-indicted-cargo-theft-conspiracies-targeting-high-value-electronics",
-      "date": "2026-12-21",
+      "title": "Six Defendants Sentenced to Combined 153 Years in Federal Prison for Violent Alien Smuggling and Kidnapping Scheme",
+      "url": "https://www.justice.gov/usao-sdfl/pr/six-defendants-sentenced-combined-153-years-federal-prison-violent-alien-smuggling-and",
+      "date": "2026-12-22",
       "matched_keywords": [
-        "indict"
+        "smuggl"
       ]
     },
     {
       "agency": "DOJ",
-      "title": "Minnesota man indicted for making violent threats",
-      "url": "https://www.justice.gov/usao-ks/pr/minnesota-man-indicted-making-violent-threats",
-      "date": "2026-12-21",
+      "title": "27 Members of a Dauphin County Drug Trafficking Conspiracy Indicted in Homeland Security Task Force Case",
+      "url": "https://www.justice.gov/usao-mdpa/pr/27-members-dauphin-county-drug-trafficking-conspiracy-indicted-homeland-security-task",
+      "date": "2026-12-22",
       "matched_keywords": [
         "indict"
       ]
