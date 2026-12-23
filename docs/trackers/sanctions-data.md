@@ -1,15 +1,15 @@
 # Sanctions and export-control lists (OpenSanctions)
 
-*Auto-generated 2026-12-22 15:16 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
+*Auto-generated 2026-12-23 15:08 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
 
 ## List statistics
 
 | List | Entities | Last change | New in last 7 days |
 |---|---|---|---|
-| [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73327 | 2026-12-21 | 65 |
+| [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73327 | 2026-12-21 | 57 |
 | [OFAC Consolidated (non-SDN) List](https://www.opensanctions.org/datasets/us_ofac_cons/) | 2064 | 2026-12-15 | 0 |
 | [BIS Denied Persons List](https://www.opensanctions.org/datasets/us_bis_denied/) | 864 | 2026-12-21 | 367 |
-| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30836 | 2026-12-21 | 117 |
+| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30836 | 2026-12-21 | 109 |
 
 ## New in OFAC Specially Designated Nationals (SDN) (last 7 days)
 
@@ -72,11 +72,6 @@
 | 2026-12-16 | [BOWEPARTNERS AND ASSOCIATES MANAGEMENT COMPANY LIMITED COUNSEL AND ATTORNEYS-AT-LAW](https://www.opensanctions.org/entities/ofac-56532/) | Organization | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
 | 2026-12-16 | [BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED](https://www.opensanctions.org/entities/ofac-56533/) | Organization | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
 | 2026-12-16 | [Alecia Shawjuan Bowe](https://www.opensanctions.org/entities/ofac-56531/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-15 | [ZD SECURITY CO., LTD.](https://www.opensanctions.org/entities/ofac-59362/) | Organization | kh | CYBER4 - Executive Order 14144 (Cyber) - 2026-12-15 |
-| 2026-12-15 | [SECURITY RESPONSE CAMBODIA CO., LTD.](https://www.opensanctions.org/entities/ofac-59331/) | Organization | kh | CYBER4 - Executive Order 14144 (Cyber) - 2026-12-15 |
-| 2026-12-15 | [Phat Kimleap](https://www.opensanctions.org/entities/ofac-59327/) | Person | kh | CYBER4 - Executive Order 14144 (Cyber) - 2026-12-15 |
-
-_Showing 60 of 65._
 
 ## New in BIS Denied Persons List (last 7 days)
 
@@ -149,7 +144,7 @@ _Showing 60 of 367._
 
 | First seen | Name | Type | Countries | Programs |
 |---|---|---|---|---|
-| 2026-12-21 | [Government of Sudan](https://www.opensanctions.org/entities/trade-csl-995d3541637bed31f5e451033317912d4f8770daad0ac96a61220604/) | LegalEntity | sd | Nonproliferation Sanctions (ACN) - State Department - Chemical and Biological Weapons Control and Warfare Elimination Ac |
+| 2026-12-21 | [Government of Sudan](https://www.opensanctions.org/entities/trade-csl-995d3541637bed31f5e451033317912d4f8770daad0ac96a61220604/) | LegalEntity | sd | Chemical and Biological Weapons Control and Warfare Elimination Act (CBW Act) - Nonproliferation Sanctions (ACN) - State |
 | 2026-12-21 | [Andrei Vladimirovich Gusev; DOB: January 08, 1980 (Russian national)](https://www.opensanctions.org/entities/NK-gxbRWcLJLneAGvunXtpomN/) | LegalEntity | ru | Nonproliferation Sanctions (ACN) - State Department - INKSNA - 2026-07-24 |
 | 2026-12-18 | [ZData Computility](https://www.opensanctions.org/entities/trade-csl-1e4ad50d9fbe5cd4e50f0876eb9aa86a96adf2c1e8263f6b92c44bd3/) | LegalEntity | my | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See § 744.11 of the EAR) - 2026- |
 | 2026-12-18 | [ZData Cloud Technology Pte. Ltd.](https://www.opensanctions.org/entities/trade-csl-4190c3375a6a8ba887cd805a70fecd6bec09dab793cfcbafd6aecf52/) | LegalEntity | sg | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See § 744.11 of the EAR) - 2026- |
@@ -210,7 +205,7 @@ _Showing 60 of 367._
 | 2026-12-18 | [Flying Tiger Technology Co. Ltd.](https://www.opensanctions.org/entities/trade-csl-fda5eb32b932e964af1b1551cf79ae2c6736778b176430c482d03b82/) | LegalEntity | tw | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See § 744.11 of the EAR) - 2026- |
 | 2026-12-18 | [ESTRADA JIMENEZ, Leonor de los Dolores](https://www.opensanctions.org/entities/ofac-59370/) | Person |  |  |
 
-_Showing 60 of 117._
+_Showing 60 of 109._
 
 ---
 Designation volume is an **action** metric. It is never read as evidence of congressional influence unless a [graded linkage](../methodology/linkage-grades.md) is documented.
