@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:59:46+00:00",
+  "generated_at": "2026-12-24T14:56:12+00:00",
   "source": "https://api.congress.gov/v3",
   "chamber_composition": {
     "House": {
@@ -213,14 +213,14 @@
     },
     {
       "congress": 119,
-      "number": "S.2904",
-      "title": "SHADOW Fleet Sanctions Act of 2026",
-      "latest_action_date": "2026-02-10",
-      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 326.",
+      "number": "HR.11607",
+      "title": "To require agencies to disclose to grant applicants if the agency uses artificial intelligence, to provide a human review if requested, and for other purposes.",
+      "latest_action_date": "2026-12-21",
+      "latest_action": "Referred to the House Committee on Oversight and Government Reform.",
       "matched_keywords": [
-        "sanction"
+        "artificial intelligence"
       ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2904"
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11607"
     },
     {
       "congress": 119,
@@ -235,14 +235,14 @@
     },
     {
       "congress": 119,
-      "number": "S.6088",
-      "title": "Export Controls Modernization Act of 2026",
-      "latest_action_date": "2026-12-21",
-      "latest_action": "Presented to President.",
+      "number": "S.2904",
+      "title": "SHADOW Fleet Sanctions Act of 2026",
+      "latest_action_date": "2026-02-10",
+      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 326.",
       "matched_keywords": [
-        "export control"
+        "sanction"
       ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2904"
     },
     {
       "congress": 119,
@@ -254,6 +254,17 @@
         "sanction"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11477"
+    },
+    {
+      "congress": 119,
+      "number": "S.6088",
+      "title": "Export Controls Modernization Act of 2026",
+      "latest_action_date": "2026-12-21",
+      "latest_action": "Presented to President.",
+      "matched_keywords": [
+        "export control"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
     },
     {
       "congress": 119,
@@ -279,14 +290,25 @@
     },
     {
       "congress": 119,
-      "number": "S.5970",
-      "title": "Entity List Transparency Act of 2026",
-      "latest_action_date": "2026-12-15",
-      "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "number": "HR.11406",
+      "title": "International Artificial Intelligence Safety Act of 2026",
+      "latest_action_date": "2026-12-14",
+      "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "matched_keywords": [
-        "entity list"
+        "artificial intelligence"
       ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5970"
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11406"
+    },
+    {
+      "congress": 119,
+      "number": "HR.11474",
+      "title": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes.",
+      "latest_action_date": "2026-12-16",
+      "latest_action": "Referred to the House Committee on Energy and Commerce.",
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11474"
     },
     {
       "congress": 119,
@@ -334,6 +356,17 @@
     },
     {
       "congress": 119,
+      "number": "S.5970",
+      "title": "Entity List Transparency Act of 2026",
+      "latest_action_date": "2026-12-15",
+      "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "matched_keywords": [
+        "entity list"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5970"
+    },
+    {
+      "congress": 119,
       "number": "SRES.995",
       "title": "A resolution expressing the sense of the Senate that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk.",
       "latest_action_date": "2026-12-10",
@@ -342,17 +375,6 @@
         "artificial intelligence"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/995"
-    },
-    {
-      "congress": 119,
-      "number": "HR.11474",
-      "title": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes.",
-      "latest_action_date": "2026-12-16",
-      "latest_action": "Referred to the House Committee on Energy and Commerce.",
-      "matched_keywords": [
-        "artificial intelligence"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11474"
     },
     {
       "congress": 119,
@@ -375,6 +397,18 @@
         "artificial intelligence"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11476"
+    },
+    {
+      "congress": 119,
+      "number": "S.6061",
+      "title": "A bill to amend the Export Control Reform Act of 2018 to require that entities majority-owned by entities on the Entity List or the Military End-User List be subject to the same export restrictions, and for other purposes.",
+      "latest_action_date": "2026-12-17",
+      "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "matched_keywords": [
+        "export control",
+        "entity list"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6061"
     }
   ]
 }
