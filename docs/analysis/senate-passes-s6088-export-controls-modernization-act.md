@@ -54,6 +54,10 @@ Linkage grade unchanged: the brief ties passage to the 17 Dec hearing and the Nv
 
 Borderlex reports the House passed the package 331 to 0 on 21 Dec (single source; see the [allied reaction note](allied-reaction-match-act-passage.md)). Newsweek (citing congressional records) says S. 6088 includes the AI Overwatch, Chip Security, MATCH, BLADE and ECRA Penalty Increase Acts, and The Next Web reports a senator saying it includes the Remote Access Security Act. This moves BLADE, penalties and remote access from unconfirmed to **reported by press**; the text is still unseen. Presidential action and the enrolled text are open.
 
+## Update, 24 Dec 2026
+
+The House 331 to 0 vote on 21 Dec is corroborated by several outlets. Manufacturing Dive reports the bill combines the Overwatch, Remote Access Security, Chip Security, MATCH and BLADE Acts; ABC News describes restricted and covered chip tiers and 15 days' notice to Congress on covered-chip licences. Press-level; the enrolled text is unseen. Presidential action is pending; see the [China response note](china-response-s6088-passage.md).
+
 ## What would change the assessment
 
 | Development | Where to look | Effect |

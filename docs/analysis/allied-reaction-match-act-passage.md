@@ -6,7 +6,7 @@
 
 ## Record as reported
 
-- The House passed the package **331 to 0** on Monday 21 Dec under a fast-track procedure requiring two-thirds, after unanimous Senate passage on 20 Dec; it goes to the President, with a veto override judged achievable by the article. The vote count is single-sourced.
+- The House passed the package **331 to 0** on Monday 21 Dec under a fast-track procedure requiring two-thirds, after unanimous Senate passage on 20 Dec; it goes to the President, with a veto override judged achievable by the article. The vote count was single-sourced on 22 Dec and is now corroborated by other outlets.
 - Allied reaction: EU Council President Costa and Trade Commissioner Šefčovič expressed regret and objected to extraterritorial controls; Dutch ministers and ASML objected; the European Parliament trade chair urged preparing the Anti-Coercion Instrument and blocking statute; China's commerce ministry threatened countermeasures. See also the [Dutch response note](dutch-response-to-match-act.md) and the [S. 6088 note](senate-passes-s6088-export-controls-modernization-act.md).
 - The MATCH Act would give the US 150 days after taking effect to assess allied rules and extend controls where they fall short (article's account).
 
