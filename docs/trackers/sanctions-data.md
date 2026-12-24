@@ -1,15 +1,15 @@
 # Sanctions and export-control lists (OpenSanctions)
 
-*Auto-generated 2026-12-23 15:08 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
+*Auto-generated 2026-12-24 15:04 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
 
 ## List statistics
 
 | List | Entities | Last change | New in last 7 days |
 |---|---|---|---|
-| [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73327 | 2026-12-21 | 57 |
-| [OFAC Consolidated (non-SDN) List](https://www.opensanctions.org/datasets/us_ofac_cons/) | 2064 | 2026-12-15 | 0 |
+| [OFAC Specially Designated Nationals (SDN)](https://www.opensanctions.org/datasets/us_ofac_sdn/) | 73327 | 2026-12-23 | 33 |
+| [OFAC Consolidated (non-SDN) List](https://www.opensanctions.org/datasets/us_ofac_cons/) | 2064 | 2026-12-23 | 0 |
 | [BIS Denied Persons List](https://www.opensanctions.org/datasets/us_bis_denied/) | 864 | 2026-12-21 | 367 |
-| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30836 | 2026-12-21 | 109 |
+| [Consolidated Screening List (Commerce/State/Treasury)](https://www.opensanctions.org/datasets/us_trade_csl/) | 30836 | 2026-12-23 | 83 |
 
 ## New in OFAC Specially Designated Nationals (SDN) (last 7 days)
 
@@ -27,7 +27,7 @@
 | 2026-12-18 | [Roy Luis Recio Carbajal](https://www.opensanctions.org/entities/ofac-59366/) | Person | cu;gb | CUBA-EO14404 - Executive Order 14404 (Cuba) - 2026-12-18 |
 | 2026-12-18 | [QAA ALBAHAR MARINE SERVICES](https://www.opensanctions.org/entities/ofac-59422/) | Organization | ae | IRAN-EO13846 - Executive Order 13846 (Iran) - 2026-12-18 |
 | 2026-12-18 | [Multiserf Trade SA](https://www.opensanctions.org/entities/ofac-59369/) | Organization | pa | CUBA-EO14404 - Executive Order 14404 (Cuba) - 2026-12-18 |
-| 2026-12-18 | [Maniac Murder Cult](https://www.opensanctions.org/entities/NK-nUS47iu2dfv8q9j2mbec4B/) | Organization | ru;ua | FTO - Executive Order 13224 (Terrorism) - INA - 2026-12-18 |
+| 2026-12-18 | [Maniac Murder Cult](https://www.opensanctions.org/entities/NK-nUS47iu2dfv8q9j2mbec4B/) | Organization | ru;ua | FTO - INA - Executive Order 13224 (Terrorism) - 2026-12-18 |
 | 2026-12-18 | [Leonor de los Dolores Estrada Jimenez](https://www.opensanctions.org/entities/ofac-59370/) | Person | cu | CUBA-EO14404 - Executive Order 14404 (Cuba) - 2026-12-18 |
 | 2026-12-18 | [Kadir Fikret GULYUVA](https://www.opensanctions.org/entities/ofac-59411/) | Person | tr | IRAN-EO13846 - Executive Order 13846 (Iran) - 2026-12-18 |
 | 2026-12-18 | [Jayant Laxmichand Lapsia](https://www.opensanctions.org/entities/ofac-59405/) | Person | in | IRAN-EO13846 - Executive Order 13846 (Iran) - 2026-12-18 |
@@ -48,30 +48,6 @@
 | 2026-12-18 | [Aacen Shipping Agencies Private Limited](https://www.opensanctions.org/entities/NK-URhsooM83iv64F7APQWq5o/) | Organization | in | IRAN-EO13846 - Executive Order 13846 (Iran) - 2026-12-18 |
 | 2026-12-18 | [ARYA POLIMER NIKAN MEHR CO](https://www.opensanctions.org/entities/ofac-59409/) | Organization | ir | IRAN-EO13846 - Executive Order 13846 (Iran) - 2026-12-18 |
 | 2026-12-18 | [AGS PARAFIN SANAYI VE TICARET ANONIM SIRKETI](https://www.opensanctions.org/entities/ofac-59425/) | Organization | tr | IRAN-EO13846 - Executive Order 13846 (Iran) - 2026-12-18 |
-| 2026-12-16 | [Vandyke Seymour](https://www.opensanctions.org/entities/ofac-56738/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [Top Notch Builders Limited](https://www.opensanctions.org/entities/ofac-56528/) | Organization | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [Sheikh Vashon Ellis](https://www.opensanctions.org/entities/ofac-56734/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [Samson Robert Hield](https://www.opensanctions.org/entities/ofac-56530/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [Riccardo Adolphus Davis](https://www.opensanctions.org/entities/ofac-56525/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [Ricardo Medina Marmolejo](https://www.opensanctions.org/entities/ofac-56653/) | Person | bs;co | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [Raleigh Seymour](https://www.opensanctions.org/entities/ofac-56739/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [Prince Albert Symonette](https://www.opensanctions.org/entities/ofac-56526/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [Pedro Vincent Smith](https://www.opensanctions.org/entities/ofac-56732/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [PPP INVESTMENTS AND CONSTRUCTION CO. LTD](https://www.opensanctions.org/entities/ofac-56529/) | Organization | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [Mario Alexander Bowe Jr.](https://www.opensanctions.org/entities/ofac-56652/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [Khadaff Travaldo Whyms](https://www.opensanctions.org/entities/ofac-56444/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [K.W. PAVING LTD.](https://www.opensanctions.org/entities/ofac-59353/) | Organization | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [Joshua McDonald Scavella](https://www.opensanctions.org/entities/ofac-56524/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [Elvis Elkana Oliver](https://www.opensanctions.org/entities/ofac-56654/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [Dwayne Andrew Bassett](https://www.opensanctions.org/entities/ofac-56741/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [Domonick Cordell Delancy](https://www.opensanctions.org/entities/ofac-56522/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [Darren Arthur Ferguson](https://www.opensanctions.org/entities/ofac-56523/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [Danny Davidson](https://www.opensanctions.org/entities/ofac-56736/) | Person | jm | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [COMPLETE CONSTRUCTION INVESTMENT AND DEVELOPMENT CO. LTD](https://www.opensanctions.org/entities/ofac-56534/) | Organization | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [C6-JET](https://www.opensanctions.org/entities/ofac-59352/) | Airplane |  | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [BOWEPARTNERS AND ASSOCIATES MANAGEMENT COMPANY LIMITED COUNSEL AND ATTORNEYS-AT-LAW](https://www.opensanctions.org/entities/ofac-56532/) | Organization | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED](https://www.opensanctions.org/entities/ofac-56533/) | Organization | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
-| 2026-12-16 | [Alecia Shawjuan Bowe](https://www.opensanctions.org/entities/ofac-56531/) | Person | bs | ILLICIT-DRUGS-EO14059 - Executive Order 14059 (Illicit Drugs) - 2026-12-16 |
 
 ## New in BIS Denied Persons List (last 7 days)
 
@@ -145,7 +121,7 @@ _Showing 60 of 367._
 | First seen | Name | Type | Countries | Programs |
 |---|---|---|---|---|
 | 2026-12-21 | [Government of Sudan](https://www.opensanctions.org/entities/trade-csl-995d3541637bed31f5e451033317912d4f8770daad0ac96a61220604/) | LegalEntity | sd | Chemical and Biological Weapons Control and Warfare Elimination Act (CBW Act) - Nonproliferation Sanctions (ACN) - State |
-| 2026-12-21 | [Andrei Vladimirovich Gusev; DOB: January 08, 1980 (Russian national)](https://www.opensanctions.org/entities/NK-gxbRWcLJLneAGvunXtpomN/) | LegalEntity | ru | Nonproliferation Sanctions (ACN) - State Department - INKSNA - 2026-07-24 |
+| 2026-12-21 | [Andrei Vladimirovich Gusev; DOB: January 08, 1980 (Russian national)](https://www.opensanctions.org/entities/NK-gxbRWcLJLneAGvunXtpomN/) | LegalEntity | ru | INKSNA - Nonproliferation Sanctions (ACN) - State Department - 2026-07-24 |
 | 2026-12-18 | [ZData Computility](https://www.opensanctions.org/entities/trade-csl-1e4ad50d9fbe5cd4e50f0876eb9aa86a96adf2c1e8263f6b92c44bd3/) | LegalEntity | my | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See § 744.11 of the EAR) - 2026- |
 | 2026-12-18 | [ZData Cloud Technology Pte. Ltd.](https://www.opensanctions.org/entities/trade-csl-4190c3375a6a8ba887cd805a70fecd6bec09dab793cfcbafd6aecf52/) | LegalEntity | sg | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See § 744.11 of the EAR) - 2026- |
 | 2026-12-18 | [Wild Bidder Limited](https://www.opensanctions.org/entities/trade-csl-827d42df8af2376101325e6c0e1a9edfa4ba58ad83ee17824a7f612f/) | LegalEntity | cn;hk | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See §§ 734.9(e)(2) and 744.11 of |
@@ -205,7 +181,7 @@ _Showing 60 of 367._
 | 2026-12-18 | [Flying Tiger Technology Co. Ltd.](https://www.opensanctions.org/entities/trade-csl-fda5eb32b932e964af1b1551cf79ae2c6736778b176430c482d03b82/) | LegalEntity | tw | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See § 744.11 of the EAR) - 2026- |
 | 2026-12-18 | [ESTRADA JIMENEZ, Leonor de los Dolores](https://www.opensanctions.org/entities/ofac-59370/) | Person |  |  |
 
-_Showing 60 of 109._
+_Showing 60 of 83._
 
 ---
 Designation volume is an **action** metric. It is never read as evidence of congressional influence unless a [graded linkage](../methodology/linkage-grades.md) is documented.
