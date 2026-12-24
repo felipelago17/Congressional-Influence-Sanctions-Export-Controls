@@ -1,6 +1,6 @@
 # Agency enforcement releases (DOJ · BIS · OFAC)
 
-*Auto-generated 2026-12-23 15:14 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered. Public-domain content. Not legal advice.*
+*Auto-generated 2026-12-24 15:08 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered. Public-domain content. Not legal advice.*
 
 Sources reachable this run: DOJ RSS (25), BIS (52), OFAC (0)
 
@@ -26,10 +26,11 @@ Keywords: `sanction`, `export control`, `export administration`, `entity list`, 
 
 | Date | Agency | Title | Matched |
 |---|---|---|---|
-| 2026-12-22 | DOJ | [Justice Department Secures $1.2 Million Settlement in Sexual Harassment Lawsuit Against Illinois Landlord](https://www.justice.gov/usao-cdil/pr/justice-department-secures-12-million-settlement-sexual-harassment-lawsuit-against) | settlement |
-| 2026-12-22 | DOJ | [Gresham Man Sentenced to Federal Prison for Smuggling Drugs, Alcohol, and Other Contraband into Federal Prison](https://www.justice.gov/usao-or/pr/gresham-man-sentenced-federal-prison-smuggling-drugs-alcohol-and-other-contraband) | smuggl |
-| 2026-12-22 | DOJ | [Six Defendants Sentenced to Combined 153 Years in Federal Prison for Violent Alien Smuggling and Kidnapping Scheme](https://www.justice.gov/usao-sdfl/pr/six-defendants-sentenced-combined-153-years-federal-prison-violent-alien-smuggling-and) | smuggl |
-| 2026-12-22 | DOJ | [27 Members of a Dauphin County Drug Trafficking Conspiracy Indicted in Homeland Security Task Force Case](https://www.justice.gov/usao-mdpa/pr/27-members-dauphin-county-drug-trafficking-conspiracy-indicted-homeland-security-task) | indict |
+| 2026-12-23 | DOJ | [Former O.C. Resident Deported from Japan and Arrested on 6-Count Indictment Charging Him with Child Sexual Exploitation Crimes](https://www.justice.gov/usao-cdca/pr/former-oc-resident-deported-japan-and-arrested-6-count-indictment-charging-him-child) | indict |
+| 2026-12-23 | DOJ | [Alleged alien smuggler indicted after 80-mph pursuit leaves passenger seriously injured](https://www.justice.gov/usao-sdtx/pr/alleged-alien-smuggler-indicted-after-80-mph-pursuit-leaves-passenger-seriously) | smuggl, indict |
+| 2026-12-23 | DOJ | [Federal grand jury indicts Attica man for producing child pornography](https://www.justice.gov/usao-ks/pr/federal-grand-jury-indicts-attica-man-producing-child-pornography) | indict |
+| 2026-12-23 | DOJ | [Previously convicted felon indicted for illegal firearm possession](https://www.justice.gov/usao-ndtx/pr/previously-convicted-felon-indicted-illegal-firearm-possession) | indict |
+| 2026-12-23 | DOJ | [Las Vegas Man Indicted for Sex Trafficking of a Wisconsin Minor](https://www.justice.gov/usao-edwi/pr/las-vegas-man-indicted-sex-trafficking-wisconsin-minor) | indict |
 | 2026-10-02 | BIS | [BIS Reaches Administrative Enforcement Settlement with Lambda Research Corporation](https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-lambda-research-corporation) | settlement |
 | 2026-10-02 | BIS | [BIS Reaches Administrative Enforcement Settlement with Lambda Research Corporation](https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-lambda-research-corporation) | settlement |
 | 2026-10-02 | BIS | [BIS Reaches Administrative Enforcement Settlement with Container Manufacturing Ltd.](https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-container-manufacturing-ltd.) | settlement |
