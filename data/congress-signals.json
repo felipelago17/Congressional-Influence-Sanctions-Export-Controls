@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:56:12+00:00",
+  "generated_at": "2026-12-25T14:54:35+00:00",
   "source": "https://api.congress.gov/v3",
   "chamber_composition": {
     "House": {
@@ -301,6 +301,17 @@
     },
     {
       "congress": 119,
+      "number": "S.5933",
+      "title": "Coordinating Responses for Overcoming Semiconductor Security Threats through Agreements, Liaison, and Knowledge-sharing (CROSSTALK) Act",
+      "latest_action_date": "2026-12-11",
+      "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
+      "matched_keywords": [
+        "semiconductor"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5933"
+    },
+    {
+      "congress": 119,
       "number": "HR.11474",
       "title": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes.",
       "latest_action_date": "2026-12-16",
@@ -309,61 +320,6 @@
         "artificial intelligence"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11474"
-    },
-    {
-      "congress": 119,
-      "number": "S.5995",
-      "title": "A bill to develop, validate, and maintain a Federal artificial intelligence risk assessment and safety framework for artificial intelligence applications across consequential domains.",
-      "latest_action_date": "2026-12-16",
-      "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-      "matched_keywords": [
-        "artificial intelligence"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5995"
-    },
-    {
-      "congress": 119,
-      "number": "S.6004",
-      "title": "A bill to establish a Federal examination program for certain developers of frontier artificial intelligence models to identify, assess, and monitor risks to the national security of the United States, and for other purposes.",
-      "latest_action_date": "2026-12-16",
-      "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-      "matched_keywords": [
-        "artificial intelligence"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6004"
-    },
-    {
-      "congress": 119,
-      "number": "S.5981",
-      "title": "A bill to require the Secretary of Homeland Security to partner with artificial intelligence cybersecurity defense providers, to reauthorize the State and Local Cybersecurity Grant Program, to establish a Federal cause of action and an affirmative defense regarding frontier artificial intelligence developers, to establish the Critical Infrastructure Cyber Recovery Fund, to authorize the National Laboratories to develop open-source artificial intelligence models, and for other purposes.",
-      "latest_action_date": "2026-12-16",
-      "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-      "matched_keywords": [
-        "artificial intelligence"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5981"
-    },
-    {
-      "congress": 119,
-      "number": "S.5996",
-      "title": "A bill to require evidence-based safety cases for artificial intelligence systems used in high-risk military missions, establish requirements for approval of specific operational uses, ensure disclosure of material hazards, and provide accountability for undisclosed risks, and for other purposes.",
-      "latest_action_date": "2026-12-16",
-      "latest_action": "Read twice and referred to the Committee on Armed Services.",
-      "matched_keywords": [
-        "artificial intelligence"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5996"
-    },
-    {
-      "congress": 119,
-      "number": "S.5970",
-      "title": "Entity List Transparency Act of 2026",
-      "latest_action_date": "2026-12-15",
-      "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "matched_keywords": [
-        "entity list"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5970"
     },
     {
       "congress": 119,
@@ -378,6 +334,17 @@
     },
     {
       "congress": 119,
+      "number": "S.5970",
+      "title": "Entity List Transparency Act of 2026",
+      "latest_action_date": "2026-12-15",
+      "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "matched_keywords": [
+        "entity list"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5970"
+    },
+    {
+      "congress": 119,
       "number": "HR.11487",
       "title": "To direct the Secretary of Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments.",
       "latest_action_date": "2026-12-16",
@@ -386,17 +353,6 @@
         "artificial intelligence"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11487"
-    },
-    {
-      "congress": 119,
-      "number": "HR.11476",
-      "title": "To amend the National Defense Authorization Act for Fiscal Year 2021 to reauthorize the Center for Artificial Intelligence of the National Oceanic and Atmospheric Administration, and for other purposes.",
-      "latest_action_date": "2026-12-16",
-      "latest_action": "Referred to the Committee on Natural Resources, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "matched_keywords": [
-        "artificial intelligence"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11476"
     },
     {
       "congress": 119,
@@ -409,6 +365,39 @@
         "entity list"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6061"
+    },
+    {
+      "congress": 119,
+      "number": "S.6062",
+      "title": "A bill to require private health insurance plans to ensure that licensed health care professionals make adverse benefit determinations using their independent clinical judgment and that such determinations are not issued by, or dictated or determined by the output of, an artificial intelligence system, and for other purposes.",
+      "latest_action_date": "2026-12-17",
+      "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6062"
+    },
+    {
+      "congress": 119,
+      "number": "S.6035",
+      "title": "A bill to amend the Worker Adjustment and Retraining Notification Act to support workers who are subject to an employment loss and increase visibility of the impact of artificial intelligence on employment, and for other purposes.",
+      "latest_action_date": "2026-12-17",
+      "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6035"
+    },
+    {
+      "congress": 119,
+      "number": "S.6032",
+      "title": "A bill to require reporting to the Energy Information Administration of energy and water consumption by artificial intelligence data centers, and for other purposes.",
+      "latest_action_date": "2026-12-17",
+      "latest_action": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6032"
     }
   ]
 }
