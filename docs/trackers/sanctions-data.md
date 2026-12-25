@@ -1,6 +1,6 @@
 # Sanctions and export-control lists (OpenSanctions)
 
-*Auto-generated 2026-12-24 15:04 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
+*Auto-generated 2026-12-25 15:07 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
 
 ## List statistics
 
@@ -36,7 +36,7 @@
 | 2026-12-18 | [Harsh Jayant Lapsia](https://www.opensanctions.org/entities/ofac-59404/) | Person | in | IRAN-EO13846 - Executive Order 13846 (Iran) - 2026-12-18 |
 | 2026-12-18 | [Gustavo Renan Roca Sanchez](https://www.opensanctions.org/entities/ofac-59364/) | Person | cu;gb | CUBA-EO14404 - Executive Order 14404 (Cuba) - 2026-12-18 |
 | 2026-12-18 | [Gangaikondan Ramasubramaniyan KRISHNAMURTHI](https://www.opensanctions.org/entities/ofac-59392/) | Person | in | IRAN-EO13846 - Executive Order 13846 (Iran) - 2026-12-18 |
-| 2026-12-18 | [GAS CONCEPT](https://www.opensanctions.org/entities/ofac-59423/) | Vessel | bb | IRAN-EO13846 - Executive Order 13846 (Iran) - 2026-12-18 |
+| 2026-12-18 | [GAS CONCEPT](https://www.opensanctions.org/entities/NK-EAACqaPM55JdS5bpk83euc/) | Vessel | bb | IRAN-EO13846 - Executive Order 13846 (Iran) - 2026-12-18 |
 | 2026-12-18 | [Empresa Mecanica De Transformado Del Acero](https://www.opensanctions.org/entities/ofac-59374/) | Organization | cu | CUBA-EO14404 - Executive Order 14404 (Cuba) - 2026-12-18 |
 | 2026-12-18 | [Empresa De Producciones Mecanicas Fabric Aguilar Noriega](https://www.opensanctions.org/entities/ofac-59375/) | Organization | cu | CUBA-EO14404 - Executive Order 14404 (Cuba) - 2026-12-18 |
 | 2026-12-18 | [EMPRESA DE PERFORACION Y EXTRACCION DE PETROLEO DE OCCIDENTE](https://www.opensanctions.org/entities/ofac-59430/) | Organization | cu | CUBA-EO14404 - Executive Order 14404 (Cuba) - 2026-12-18 |
@@ -121,7 +121,7 @@ _Showing 60 of 367._
 | First seen | Name | Type | Countries | Programs |
 |---|---|---|---|---|
 | 2026-12-21 | [Government of Sudan](https://www.opensanctions.org/entities/trade-csl-995d3541637bed31f5e451033317912d4f8770daad0ac96a61220604/) | LegalEntity | sd | Chemical and Biological Weapons Control and Warfare Elimination Act (CBW Act) - Nonproliferation Sanctions (ACN) - State |
-| 2026-12-21 | [Andrei Vladimirovich Gusev; DOB: January 08, 1980 (Russian national)](https://www.opensanctions.org/entities/NK-gxbRWcLJLneAGvunXtpomN/) | LegalEntity | ru | INKSNA - Nonproliferation Sanctions (ACN) - State Department - 2026-07-24 |
+| 2026-12-21 | [Andrei Vladimirovich Gusev; DOB: January 08, 1980 (Russian national)](https://www.opensanctions.org/entities/NK-gxbRWcLJLneAGvunXtpomN/) | LegalEntity | ru | Nonproliferation Sanctions (ACN) - State Department - INKSNA - 2026-07-24 |
 | 2026-12-18 | [ZData Computility](https://www.opensanctions.org/entities/trade-csl-1e4ad50d9fbe5cd4e50f0876eb9aa86a96adf2c1e8263f6b92c44bd3/) | LegalEntity | my | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See § 744.11 of the EAR) - 2026- |
 | 2026-12-18 | [ZData Cloud Technology Pte. Ltd.](https://www.opensanctions.org/entities/trade-csl-4190c3375a6a8ba887cd805a70fecd6bec09dab793cfcbafd6aecf52/) | LegalEntity | sg | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See § 744.11 of the EAR) - 2026- |
 | 2026-12-18 | [Wild Bidder Limited](https://www.opensanctions.org/entities/trade-csl-827d42df8af2376101325e6c0e1a9edfa4ba58ad83ee17824a7f612f/) | LegalEntity | cn;hk | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See §§ 734.9(e)(2) and 744.11 of |
@@ -175,7 +175,7 @@ _Showing 60 of 367._
 | 2026-12-18 | [Global Chip Limited](https://www.opensanctions.org/entities/trade-csl-7da797fc2d8cc75110d1c7706333789a986e81fa75bf3ce2a20a4ff0/) | LegalEntity | cn;hk | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See §§ 734.9(e)(2) and 744.11 of |
 | 2026-12-18 | [Gamma Ilham Sdn. Bhd.](https://www.opensanctions.org/entities/trade-csl-bd5eae75ef775198f7dd55f38414bb7b85c8bf4a5762a69924ba1b94/) | LegalEntity | my | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See §§ 734.9(e)(2) and 744.11 of |
 | 2026-12-18 | [GULYUVA, Kadir Fikret](https://www.opensanctions.org/entities/ofac-59411/) | Person |  |  |
-| 2026-12-18 | [GAS CONCEPT](https://www.opensanctions.org/entities/ofac-59423/) | Vessel |  |  |
+| 2026-12-18 | [GAS CONCEPT](https://www.opensanctions.org/entities/NK-EAACqaPM55JdS5bpk83euc/) | Vessel |  |  |
 | 2026-12-18 | [Fusion Digital Sdn. Bhd.](https://www.opensanctions.org/entities/trade-csl-f6a19467cbb70b96bc481551749e97336803f90b6064101550be3756/) | LegalEntity | my | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See §§ 734.9(e)(2) and 744.11 of |
 | 2026-12-18 | [Fortune Global Logistics Co.](https://www.opensanctions.org/entities/trade-csl-60010c4072ef76dc8b4e11295cdfb44b2630186785b158778b10bcb1/) | LegalEntity | tw | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See § 744.11 of the EAR) - 2026- |
 | 2026-12-18 | [Flying Tiger Technology Co. Ltd.](https://www.opensanctions.org/entities/trade-csl-fda5eb32b932e964af1b1551cf79ae2c6736778b176430c482d03b82/) | LegalEntity | tw | Entity List (EL) - Bureau of Industry and Security - For all items subject to the EAR. (See § 744.11 of the EAR) - 2026- |

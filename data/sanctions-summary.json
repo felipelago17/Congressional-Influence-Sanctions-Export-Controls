@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:04:28+00:00",
+  "generated_at": "2026-12-25T15:07:13+00:00",
   "new_days": 7,
   "datasets": [
     {
@@ -7,7 +7,7 @@
       "entity_count": 73327,
       "target_count": 20618,
       "last_change": "2026-12-23T15:17:31",
-      "last_export": "2026-12-24T14:27:40",
+      "last_export": "2026-12-25T14:10:05",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [
         {
@@ -184,7 +184,7 @@
           "countries": "bb",
           "first_seen": "2026-12-18",
           "programs": "IRAN-EO13846 - Executive Order 13846 (Iran) - 2026-12-18",
-          "id": "ofac-59423"
+          "id": "NK-EAACqaPM55JdS5bpk83euc"
         },
         {
           "name": "Empresa Mecanica De Transformado Del Acero",
@@ -283,7 +283,7 @@
       "entity_count": 2064,
       "target_count": 716,
       "last_change": "2026-12-23T15:17:32",
-      "last_export": "2026-12-24T14:35:07",
+      "last_export": "2026-12-25T14:35:05",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -294,7 +294,7 @@
       "entity_count": 864,
       "target_count": 367,
       "last_change": "2026-12-21T14:04:28",
-      "last_export": "2026-12-24T08:57:05",
+      "last_export": "2026-12-25T08:57:05",
       "publisher_url": "https://www.bis.gov/",
       "new_targets": [
         {
@@ -786,7 +786,7 @@
       "entity_count": 30836,
       "target_count": 24519,
       "last_change": "2026-12-23T16:18:20",
-      "last_export": "2026-12-24T13:41:08",
+      "last_export": "2026-12-25T12:53:04",
       "publisher_url": "https://www.trade.gov/",
       "new_targets": [
         {
@@ -802,7 +802,7 @@
           "schema": "LegalEntity",
           "countries": "ru",
           "first_seen": "2026-12-21",
-          "programs": "INKSNA - Nonproliferation Sanctions (ACN) - State Department - 2026-07-24",
+          "programs": "Nonproliferation Sanctions (ACN) - State Department - INKSNA - 2026-07-24",
           "id": "NK-gxbRWcLJLneAGvunXtpomN"
         },
         {
@@ -1235,7 +1235,7 @@
           "countries": "",
           "first_seen": "2026-12-18",
           "programs": "",
-          "id": "ofac-59423"
+          "id": "NK-EAACqaPM55JdS5bpk83euc"
         },
         {
           "name": "Fusion Digital Sdn. Bhd.",
