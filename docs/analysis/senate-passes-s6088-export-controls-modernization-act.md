@@ -58,6 +58,10 @@ Borderlex reports the House passed the package 331 to 0 on 21 Dec (single source
 
 The House 331 to 0 vote on 21 Dec is corroborated by several outlets. Manufacturing Dive reports the bill combines the Overwatch, Remote Access Security, Chip Security, MATCH and BLADE Acts; ABC News describes restricted and covered chip tiers and 15 days' notice to Congress on covered-chip licences. Press-level; the enrolled text is unseen. Presidential action is pending; see the [China response note](china-response-s6088-passage.md).
 
+## Update, 26 Dec 2026
+
+Reports of 24 Dec (NBC News, relayed by the Washington Times and others) say the President said he will sign, reversing the earlier "we'll see"; no signing or enactment date was found, so `statutory-mandate` is **not yet** applicable. A vendor blog (SecurePoint USA, 24 Dec; marketing source) describes the penalty increase (USD 374,474 to USD 1.2 million; twice to four times transaction value) and a 5 to 10 year limitations period, with higher penalties applying from signing forward and the reach to past violations unclear. Aggregation by chamber only; no per-member assessment.
+
 ## What would change the assessment
 
 | Development | Where to look | Effect |
