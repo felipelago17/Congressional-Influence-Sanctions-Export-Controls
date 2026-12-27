@@ -1,6 +1,6 @@
 # Sanctions and export-control lists (OpenSanctions)
 
-*Auto-generated 2026-12-26 14:25 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
+*Auto-generated 2026-12-27 14:45 UTC. Statistics and new listings from [OpenSanctions](https://www.opensanctions.org/) bulk data (CC BY-NC 4.0), which mirrors the official OFAC and BIS publications. Always verify against the issuing agency before acting. Not legal advice.*
 
 ## List statistics
 
@@ -82,7 +82,7 @@ _Showing 60 of 367._
 
 | First seen | Name | Type | Countries | Programs |
 |---|---|---|---|---|
-| 2026-12-21 | [Government of Sudan](https://www.opensanctions.org/entities/trade-csl-995d3541637bed31f5e451033317912d4f8770daad0ac96a61220604/) | LegalEntity | sd | Chemical and Biological Weapons Control and Warfare Elimination Act (CBW Act) - Nonproliferation Sanctions (ACN) - State |
+| 2026-12-21 | [Government of Sudan](https://www.opensanctions.org/entities/NK-czaRYcLWTEp7zee7jeGSnV/) | LegalEntity | sd | Chemical and Biological Weapons Control and Warfare Elimination Act (CBW Act) - Nonproliferation Sanctions (ACN) - State |
 | 2026-12-21 | [Andrei Vladimirovich Gusev; DOB: January 08, 1980 (Russian national)](https://www.opensanctions.org/entities/NK-gxbRWcLJLneAGvunXtpomN/) | LegalEntity | ru | INKSNA - Nonproliferation Sanctions (ACN) - State Department - 2026-07-24 |
 
 ---

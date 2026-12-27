@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:25:55+00:00",
+  "generated_at": "2026-12-27T14:45:42+00:00",
   "new_days": 7,
   "datasets": [
     {
@@ -7,7 +7,7 @@
       "entity_count": 73327,
       "target_count": 20618,
       "last_change": "2026-12-23T15:17:31",
-      "last_export": "2026-12-26T14:11:44",
+      "last_export": "2026-12-27T14:10:05",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -18,7 +18,7 @@
       "entity_count": 2064,
       "target_count": 716,
       "last_change": "2026-12-23T15:17:32",
-      "last_export": "2026-12-26T12:35:05",
+      "last_export": "2026-12-27T14:35:05",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -29,7 +29,7 @@
       "entity_count": 864,
       "target_count": 367,
       "last_change": "2026-12-21T14:04:28",
-      "last_export": "2026-12-26T08:57:06",
+      "last_export": "2026-12-27T08:57:05",
       "publisher_url": "https://www.bis.gov/",
       "new_targets": [
         {
@@ -521,7 +521,7 @@
       "entity_count": 30836,
       "target_count": 24519,
       "last_change": "2026-12-23T16:18:20",
-      "last_export": "2026-12-26T12:53:05",
+      "last_export": "2026-12-27T12:53:05",
       "publisher_url": "https://www.trade.gov/",
       "new_targets": [
         {
@@ -530,7 +530,7 @@
           "countries": "sd",
           "first_seen": "2026-12-21",
           "programs": "Chemical and Biological Weapons Control and Warfare Elimination Act (CBW Act) - Nonproliferation Sanctions (ACN) - State",
-          "id": "trade-csl-995d3541637bed31f5e451033317912d4f8770daad0ac96a61220604"
+          "id": "NK-czaRYcLWTEp7zee7jeGSnV"
         },
         {
           "name": "Andrei Vladimirovich Gusev; DOB: January 08, 1980 (Russian national)",
