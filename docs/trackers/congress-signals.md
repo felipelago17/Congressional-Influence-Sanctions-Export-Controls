@@ -1,6 +1,6 @@
 # Congressional signals (Congress.gov API)
 
-*Auto-generated 2026-12-27 14:41 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
+*Auto-generated 2026-12-28 17:57 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
 
 ## Chamber composition (currently seated members)
 
@@ -9,7 +9,7 @@ Party totals by chamber from the Congress.gov member endpoint. Vacancies are not
 | Chamber | D | I | R | Seated |
 |---|---|---|---|---|
 | House | 213 | 1 | 218 | 432 |
-| Senate | 46 | 2 | 52 | 100 |
+| Senate | 45 | 2 | 52 | 99 |
 
 ## Watchlist
 
@@ -44,16 +44,14 @@ Keywords: `sanction`, `export control`, `export administration`, `entity list`, 
 | [HR.11604](https://www.congress.gov/bill/119th-congress/house-bill/11604) | To provide for the retraining and support of workers displaced by automation technologies or artificial intelligence, to require Federal action during periods of elevated unemployment, and for other purposes. | 2026-12-21 — Referred to the Committee on Education and Workforce, and in addition to the Committees on Ways and Means, Energy and Commerce, Small Business, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | artificial intelligence |
 | [HR.11607](https://www.congress.gov/bill/119th-congress/house-bill/11607) | To require agencies to disclose to grant applicants if the agency uses artificial intelligence, to provide a human review if requested, and for other purposes. | 2026-12-21 — Referred to the House Committee on Oversight and Government Reform. | artificial intelligence |
 | [HR.11580](https://www.congress.gov/bill/119th-congress/house-bill/11580) | To prevent foreign adversaries from threatening the national security of the United States by extracting key technical features of closed-source, American-owned artificial intelligence models, and for other purposes. | 2026-12-21 — Referred to the House Committee on Foreign Affairs. | artificial intelligence |
-| [S.2904](https://www.congress.gov/bill/119th-congress/senate-bill/2904) | SHADOW Fleet Sanctions Act of 2026 | 2026-02-10 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 326. | sanction |
 | [HR.11477](https://www.congress.gov/bill/119th-congress/house-bill/11477) | Russian Satellite Threat Assessment and Sanctions Act of 2026 | 2026-12-16 — Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, and Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | sanction |
+| [HRES.1710](https://www.congress.gov/bill/119th-congress/house-resolution/1710) | Expressing the sense of the House of Representatives that artificial intelligence should be referred to as Synthetic Intelligence, should not be recognized as a legal person and should not hold rights or exercise governmental authority under the Constitution or laws of the United States. | 2026-12-21 — Referred to the House Committee on Science, Space, and Technology. | artificial intelligence |
+| [HR.11580](https://www.congress.gov/bill/119th-congress/house-bill/11580) | To prevent foreign adversaries from threatening the national security of the United States by extracting key technical features of closed-source, American-owned artificial intelligence models, and for other purposes. | 2026-12-21 — Referred to the House Committee on Foreign Affairs. | artificial intelligence |
 | [S.6088](https://www.congress.gov/bill/119th-congress/senate-bill/6088) | Export Controls Modernization Act of 2026 | 2026-12-21 — Presented to President. | export control |
 | [S.5824](https://www.congress.gov/bill/119th-congress/senate-bill/5824) | Defense Artificial Intelligence Oversight Act of 2026 | 2026-11-30 — Read twice and referred to the Committee on Armed Services. | artificial intelligence |
-| [HR.11406](https://www.congress.gov/bill/119th-congress/house-bill/11406) | International Artificial Intelligence Safety Act of 2026 | 2026-12-14 — Referred to the Committee on Foreign Affairs, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | artificial intelligence |
-| [HR.11406](https://www.congress.gov/bill/119th-congress/house-bill/11406) | International Artificial Intelligence Safety Act of 2026 | 2026-12-14 — Referred to the Committee on Foreign Affairs, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | artificial intelligence |
 | [S.5933](https://www.congress.gov/bill/119th-congress/senate-bill/5933) | Coordinating Responses for Overcoming Semiconductor Security Threats through Agreements, Liaison, and Knowledge-sharing (CROSSTALK) Act | 2026-12-11 — Read twice and referred to the Committee on Foreign Relations. | semiconductor |
 | [S.5970](https://www.congress.gov/bill/119th-congress/senate-bill/5970) | Entity List Transparency Act of 2026 | 2026-12-15 — Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. | entity list |
-| [S.6061](https://www.congress.gov/bill/119th-congress/senate-bill/6061) | A bill to amend the Export Control Reform Act of 2018 to require that entities majority-owned by entities on the Entity List or the Military End-User List be subject to the same export restrictions, and for other purposes. | 2026-12-17 — Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. | export control, entity list |
-| [SJRES.15](https://www.congress.gov/bill/119th-congress/senate-joint-resolution/15) | A joint resolution disapproving the rule submitted by the Financial Crimes Enforcement Network relating to "Anti-Money Laundering Regulations for Residential Real Estate Transfers". | 2025-02-05 — Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. | money laundering |
+| [HJRES.56](https://www.congress.gov/bill/119th-congress/house-joint-resolution/56) | Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Financial Crimes Enforcement Network relating to "Anti-Money Laundering/Countering the Financing of Terrorism Program and Suspicious Activity Report Filing Requirements for Registered Investment Advisers and Exempt Reporting Advisers". | 2025-02-12 — Referred to the House Committee on Financial Services. | money laundering |
 
 ---
 Signals are facts about congressional activity. Any connection to an administration action is recorded separately in `trackers/linkages.yaml` with a [linkage grade](../methodology/linkage-grades.md).
