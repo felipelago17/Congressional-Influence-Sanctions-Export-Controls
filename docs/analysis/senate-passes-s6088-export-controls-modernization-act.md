@@ -62,6 +62,10 @@ The House 331 to 0 vote on 21 Dec is corroborated by several outlets. Manufactur
 
 Reports of 24 Dec (NBC News, relayed by the Washington Times and others) say the President said he will sign, reversing the earlier "we'll see"; no signing or enactment date was found, so `statutory-mandate` is **not yet** applicable. A vendor blog (SecurePoint USA, 24 Dec; marketing source, read from the full text) describes the penalty increase (USD 374,474 to USD 1.2 million; twice to four times transaction value) and a 5 to 10 year limitations period, with higher penalties applying from signing forward; the blog says the bill is silent on whether the longer period reaches past violations and that EAR record retention stays at five years. Aggregation by chamber only; no per-member assessment.
 
+## Update, 30 Dec 2026
+
+The President said on 27 Dec he will not sign but announced no veto, reversing 24 Dec; the bill is reported to become law without signature around 1 January. See the [new note](white-house-message-republicans-export-controls-act.md). `statutory-mandate` not yet confirmed.
+
 ## What would change the assessment
 
 | Development | Where to look | Effect |
