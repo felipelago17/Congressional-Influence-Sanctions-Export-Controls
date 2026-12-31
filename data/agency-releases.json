@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T15:35:17+00:00",
+  "generated_at": "2026-12-31T15:46:33+00:00",
   "sources_ok": [
     "DOJ RSS (25)",
-    "BIS (52)",
+    "BIS (53)",
     "OFAC (0)"
   ],
   "sources_failed": [],
@@ -155,38 +155,29 @@
   "scan": [
     {
       "agency": "DOJ",
-      "title": "Farmington Man Indicted for Possession of Fentanyl with Intent to Distribute",
-      "url": "https://www.justice.gov/usao-nh/pr/farmington-man-indicted-possession-fentanyl-intent-distribute",
-      "date": "2026-12-29",
+      "title": "Fort Worth minor sex trafficking indictment expands with addition of twelfth defendant",
+      "url": "https://www.justice.gov/usao-ndtx/pr/fort-worth-minor-sex-trafficking-indictment-expands-addition-twelfth-defendant",
+      "date": "2026-12-30",
       "matched_keywords": [
         "indict"
       ]
     },
     {
       "agency": "DOJ",
-      "title": "West Virginia Man Indicted for Transporting of a Minor with Intent to Engage in Criminal Sexual Activity",
-      "url": "https://www.justice.gov/usao-nh/pr/west-virginia-man-indicted-transporting-minor-intent-engage-criminal-sexual-activity",
-      "date": "2026-12-29",
+      "title": "Alien Smuggler Responsible for Death of Pregnant Migrant Sentenced",
+      "url": "https://www.justice.gov/usao-ndny/pr/alien-smuggler-responsible-death-pregnant-migrant-sentenced",
+      "date": "2026-12-30",
       "matched_keywords": [
-        "indict"
+        "smuggl"
       ]
     },
     {
-      "agency": "DOJ",
-      "title": "U.S. Attorney's Office for the District of New Mexico Announces Intent to Seek Death Penalty Against Sheliky Sanchez",
-      "url": "https://www.justice.gov/usao-nm/pr/us-attorneys-office-district-new-mexico-announces-intent-seek-death-penalty-against-1",
-      "date": "2026-12-29",
+      "agency": "BIS",
+      "title": "Correction of December 22 Entity List rule",
+      "url": "https://www.bis.gov/press-release/correction-december-22-entity-list-rule",
+      "date": "2026-12-30",
       "matched_keywords": [
-        "penalty"
-      ]
-    },
-    {
-      "agency": "DOJ",
-      "title": "Wilmington Man Indicted for Illegally Possessing Two Firearms",
-      "url": "https://www.justice.gov/usao-de/pr/wilmington-man-indicted-illegally-possessing-two-firearms",
-      "date": "2026-12-28",
-      "matched_keywords": [
-        "indict"
+        "entity list"
       ]
     },
     {
