@@ -1,6 +1,6 @@
 # Congressional signals (Congress.gov API)
 
-*Auto-generated 2026-12-30 15:19 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
+*Auto-generated 2026-12-31 15:28 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
 
 ## Chamber composition (currently seated members)
 
@@ -37,18 +37,19 @@ Keywords: `sanction`, `export control`, `export administration`, `entity list`, 
 
 | Bill | Title | Latest action | Matched |
 |---|---|---|---|
+| [S.6066](https://www.congress.gov/bill/119th-congress/senate-bill/6066) | Russian Satellite Threat Assessment and Sanctions Act of 2026 | 2026-12-18 — Read twice and referred to the Committee on Foreign Relations. | sanction |
 | [HR.8881](https://www.congress.gov/bill/119th-congress/house-bill/8881) | SBA Artificial Intelligence Utilization Act of 2026 | 2026-06-24 — Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship. | artificial intelligence |
-| [HRES.1710](https://www.congress.gov/bill/119th-congress/house-resolution/1710) | Expressing the sense of the House of Representatives that artificial intelligence should be referred to as Synthetic Intelligence, should not be recognized as a legal person and should not hold rights or exercise governmental authority under the Constitution or laws of the United States. | 2026-12-21 — Referred to the House Committee on Science, Space, and Technology. | artificial intelligence |
 | [S.2904](https://www.congress.gov/bill/119th-congress/senate-bill/2904) | SHADOW Fleet Sanctions Act of 2026 | 2026-02-10 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 326. | sanction |
 | [S.6088](https://www.congress.gov/bill/119th-congress/senate-bill/6088) | Export Controls Modernization Act of 2026 | 2026-12-21 — Presented to President. | export control |
-| [HR.11406](https://www.congress.gov/bill/119th-congress/house-bill/11406) | International Artificial Intelligence Safety Act of 2026 | 2026-12-14 — Referred to the Committee on Foreign Affairs, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | artificial intelligence |
+| [S.5995](https://www.congress.gov/bill/119th-congress/senate-bill/5995) | Artificial Intelligence Risk Assessment and Safety Act | 2026-12-16 — Read twice and referred to the Committee on Commerce, Science, and Transportation. | artificial intelligence |
 | [S.6004](https://www.congress.gov/bill/119th-congress/senate-bill/6004) | Independent Artificial Intelligence Examiner Act | 2026-12-16 — Read twice and referred to the Committee on Commerce, Science, and Transportation. | artificial intelligence |
+| [S.5981](https://www.congress.gov/bill/119th-congress/senate-bill/5981) | Artificial Intelligence Cybersecurity Defense Act of 2026 | 2026-12-16 — Read twice and referred to the Committee on Homeland Security and Governmental Affairs. | artificial intelligence |
 | [HR.11573](https://www.congress.gov/bill/119th-congress/house-bill/11573) | PRC Military and Human Rights Capital Markets Sanctions Act of 2026 | 2026-12-17 — Referred to the House Committee on Financial Services. | sanction |
-| [HJRES.55](https://www.congress.gov/bill/119th-congress/house-joint-resolution/55) | Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Financial Crimes Enforcement Network relating to "Anti-Money Laundering Regulations for Residential Real Estate Transfers". | 2025-02-12 — Referred to the House Committee on Financial Services. | money laundering |
-| [SJRES.15](https://www.congress.gov/bill/119th-congress/senate-joint-resolution/15) | A joint resolution disapproving the rule submitted by the Financial Crimes Enforcement Network relating to "Anti-Money Laundering Regulations for Residential Real Estate Transfers". | 2025-02-05 — Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. | money laundering |
-| [HJRES.56](https://www.congress.gov/bill/119th-congress/house-joint-resolution/56) | Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Financial Crimes Enforcement Network relating to "Anti-Money Laundering/Countering the Financing of Terrorism Program and Suspicious Activity Report Filing Requirements for Registered Investment Advisers and Exempt Reporting Advisers". | 2025-02-12 — Referred to the House Committee on Financial Services. | money laundering |
-| [HR.5334](https://www.congress.gov/bill/119th-congress/house-bill/5334) | Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 | 2026-09-18 — Became Public Law No: 119-111. | sanction |
+| [HR.11406](https://www.congress.gov/bill/119th-congress/house-bill/11406) | International Artificial Intelligence Safety Act of 2026 | 2026-12-14 — Referred to the Committee on Foreign Affairs, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | artificial intelligence |
+| [S.6061](https://www.congress.gov/bill/119th-congress/senate-bill/6061) | A bill to amend the Export Control Reform Act of 2018 to require that entities majority-owned by entities on the Entity List or the Military End-User List be subject to the same export restrictions, and for other purposes. | 2026-12-17 — Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. | export control, entity list |
 | [HR.1577](https://www.congress.gov/bill/119th-congress/house-bill/1577) | Stop Fentanyl Money Laundering Act of 2025 | 2025-03-21 — Placed on the Union Calendar, Calendar No. 12. | money laundering |
+| [HR.5334](https://www.congress.gov/bill/119th-congress/house-bill/5334) | Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 | 2026-09-18 — Became Public Law No: 119-111. | sanction |
+| [HR.2480](https://www.congress.gov/bill/119th-congress/house-bill/2480) | Securing Semiconductor Supply Chains Act of 2025 | 2026-12-30 — Signed by President. | semiconductor |
 
 ---
 Signals are facts about congressional activity. Any connection to an administration action is recorded separately in `trackers/linkages.yaml` with a [linkage grade](../methodology/linkage-grades.md).
