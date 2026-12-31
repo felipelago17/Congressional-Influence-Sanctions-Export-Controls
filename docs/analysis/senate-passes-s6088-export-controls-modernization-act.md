@@ -78,3 +78,7 @@ The President said on 27 Dec he will not sign but announced no veto, reversing 2
 ## Tracker entry (candidate)
 
 - `s6088-export-controls-modernization-act`: passed Senate by UC 20 Dec 2026; text not public in sources read; components AI OVERWATCH, Chip Security, MATCH (BLADE and remote access unconfirmed); House five-bill suspension list for 21 Dec.
+
+## Update, 31 Dec: practitioner review
+
+A 30 Dec law-firm alert reads the combined bill's oversight mechanisms (18-month lock, 15-day licence pre-notification, committee reporting schedules). See [the reading note](practitioner-review-ecma-congressional-oversight-provisions.md). Enactment (1 or 2 Jan) remains unconfirmed here.
