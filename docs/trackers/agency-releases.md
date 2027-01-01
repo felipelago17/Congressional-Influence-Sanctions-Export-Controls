@@ -1,6 +1,6 @@
 # Agency enforcement releases (DOJ · BIS · OFAC)
 
-*Auto-generated 2026-12-31 15:46 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered. Public-domain content. Not legal advice.*
+*Auto-generated 2027-01-01 16:05 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered. Public-domain content. Not legal advice.*
 
 Sources reachable this run: DOJ RSS (25), BIS (53), OFAC (0)
 
@@ -26,8 +26,8 @@ Keywords: `sanction`, `export control`, `export administration`, `entity list`, 
 
 | Date | Agency | Title | Matched |
 |---|---|---|---|
-| 2026-12-30 | DOJ | [Fort Worth minor sex trafficking indictment expands with addition of twelfth defendant](https://www.justice.gov/usao-ndtx/pr/fort-worth-minor-sex-trafficking-indictment-expands-addition-twelfth-defendant) | indict |
-| 2026-12-30 | DOJ | [Alien Smuggler Responsible for Death of Pregnant Migrant Sentenced](https://www.justice.gov/usao-ndny/pr/alien-smuggler-responsible-death-pregnant-migrant-sentenced) | smuggl |
+| 2026-12-31 | DOJ | [Eagle Pass Alien Smugglers Sentenced to Federal Prison in Del Rio](https://www.justice.gov/usao-wdtx/pr/eagle-pass-alien-smugglers-sentenced-federal-prison-del-rio) | smuggl |
+| 2026-12-31 | DOJ | [Pensacola Mail Handler Indicted on Postal Crimes](https://www.justice.gov/usao-ndfl/pr/pensacola-mail-handler-indicted-postal-crimes) | indict |
 | 2026-12-30 | BIS | [Correction of December 22 Entity List rule](https://www.bis.gov/press-release/correction-december-22-entity-list-rule) | entity list |
 | 2026-10-02 | BIS | [BIS Reaches Administrative Enforcement Settlement with Lambda Research Corporation](https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-lambda-research-corporation) | settlement |
 | 2026-10-02 | BIS | [BIS Reaches Administrative Enforcement Settlement with Lambda Research Corporation](https://www.bis.gov/press-release/bis-reaches-administrative-enforcement-settlement-lambda-research-corporation) | settlement |

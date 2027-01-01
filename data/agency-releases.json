@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:46:33+00:00",
+  "generated_at": "2027-01-01T16:05:51+00:00",
   "sources_ok": [
     "DOJ RSS (25)",
     "BIS (53)",
@@ -155,20 +155,20 @@
   "scan": [
     {
       "agency": "DOJ",
-      "title": "Fort Worth minor sex trafficking indictment expands with addition of twelfth defendant",
-      "url": "https://www.justice.gov/usao-ndtx/pr/fort-worth-minor-sex-trafficking-indictment-expands-addition-twelfth-defendant",
-      "date": "2026-12-30",
+      "title": "Eagle Pass Alien Smugglers Sentenced to Federal Prison in Del Rio",
+      "url": "https://www.justice.gov/usao-wdtx/pr/eagle-pass-alien-smugglers-sentenced-federal-prison-del-rio",
+      "date": "2026-12-31",
       "matched_keywords": [
-        "indict"
+        "smuggl"
       ]
     },
     {
       "agency": "DOJ",
-      "title": "Alien Smuggler Responsible for Death of Pregnant Migrant Sentenced",
-      "url": "https://www.justice.gov/usao-ndny/pr/alien-smuggler-responsible-death-pregnant-migrant-sentenced",
-      "date": "2026-12-30",
+      "title": "Pensacola Mail Handler Indicted on Postal Crimes",
+      "url": "https://www.justice.gov/usao-ndfl/pr/pensacola-mail-handler-indicted-postal-crimes",
+      "date": "2026-12-31",
       "matched_keywords": [
-        "smuggl"
+        "indict"
       ]
     },
     {
