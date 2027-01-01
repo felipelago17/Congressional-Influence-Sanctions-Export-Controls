@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:28:51+00:00",
+  "generated_at": "2027-01-01T15:54:53+00:00",
   "source": "https://api.congress.gov/v3",
   "chamber_composition": {
     "House": {
@@ -169,6 +169,17 @@
     },
     {
       "congress": 119,
+      "number": "HR.11639",
+      "title": "To improve access to technology, artificial intelligence literacy, and workforce training for individuals affected by arrest, detention, or incarceration, ensure nondigital access to reentry assistance, and for other purposes.",
+      "latest_action_date": "2026-12-31",
+      "latest_action": "Referred to the Committee on Education and Workforce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11639"
+    },
+    {
+      "congress": 119,
       "number": "S.2904",
       "title": "SHADOW Fleet Sanctions Act of 2026",
       "latest_action_date": "2026-02-10",
@@ -177,6 +188,17 @@
         "sanction"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2904"
+    },
+    {
+      "congress": 119,
+      "number": "HR.11573",
+      "title": "PRC Military and Human Rights Capital Markets Sanctions Act of 2026",
+      "latest_action_date": "2026-12-17",
+      "latest_action": "Referred to the House Committee on Financial Services.",
+      "matched_keywords": [
+        "sanction"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11573"
     },
     {
       "congress": 119,
@@ -224,17 +246,6 @@
     },
     {
       "congress": 119,
-      "number": "HR.11573",
-      "title": "PRC Military and Human Rights Capital Markets Sanctions Act of 2026",
-      "latest_action_date": "2026-12-17",
-      "latest_action": "Referred to the House Committee on Financial Services.",
-      "matched_keywords": [
-        "sanction"
-      ],
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11573"
-    },
-    {
-      "congress": 119,
       "number": "HR.11406",
       "title": "International Artificial Intelligence Safety Act of 2026",
       "latest_action_date": "2026-12-14",
@@ -255,6 +266,28 @@
         "entity list"
       ],
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6061"
+    },
+    {
+      "congress": 119,
+      "number": "HR.11406",
+      "title": "International Artificial Intelligence Safety Act of 2026",
+      "latest_action_date": "2026-12-14",
+      "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "matched_keywords": [
+        "artificial intelligence"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11406"
+    },
+    {
+      "congress": 119,
+      "number": "HR.1577",
+      "title": "Stop Fentanyl Money Laundering Act of 2025",
+      "latest_action_date": "2025-03-21",
+      "latest_action": "Placed on the Union Calendar, Calendar No. 12.",
+      "matched_keywords": [
+        "money laundering"
+      ],
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1577"
     },
     {
       "congress": 119,
