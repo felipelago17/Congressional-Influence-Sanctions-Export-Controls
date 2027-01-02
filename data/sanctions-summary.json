@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:00:03+00:00",
+  "generated_at": "2027-01-02T14:46:26+00:00",
   "new_days": 7,
   "datasets": [
     {
@@ -7,7 +7,7 @@
       "entity_count": 73326,
       "target_count": 20617,
       "last_change": "2026-12-23T15:17:31",
-      "last_export": "2027-01-01T14:10:04",
+      "last_export": "2027-01-02T14:10:05",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -18,7 +18,7 @@
       "entity_count": 2064,
       "target_count": 716,
       "last_change": "2026-12-23T15:17:32",
-      "last_export": "2027-01-01T14:35:05",
+      "last_export": "2027-01-02T14:35:04",
       "publisher_url": "https://ofac.treasury.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -29,7 +29,7 @@
       "entity_count": 864,
       "target_count": 367,
       "last_change": "2026-12-21T14:04:28",
-      "last_export": "2027-01-01T08:57:04",
+      "last_export": "2027-01-02T08:57:05",
       "publisher_url": "https://www.bis.gov/",
       "new_targets": [],
       "new_target_count": 0,
@@ -40,7 +40,7 @@
       "entity_count": 30835,
       "target_count": 24518,
       "last_change": "2026-12-23T16:18:20",
-      "last_export": "2027-01-01T15:53:04",
+      "last_export": "2027-01-02T12:53:04",
       "publisher_url": "https://www.trade.gov/",
       "new_targets": [],
       "new_target_count": 0,
