@@ -1,6 +1,6 @@
 # Congressional signals (Congress.gov API)
 
-*Auto-generated 2027-01-01 15:54 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
+*Auto-generated 2027-01-02 14:40 UTC from the official [Congress.gov API](https://api.congress.gov/). Aggregate party counts only — no per-member scorecards. Not legal advice.*
 
 ## Chamber composition (currently seated members)
 
@@ -42,17 +42,15 @@ Keywords: `sanction`, `export control`, `export administration`, `entity list`, 
 | [HR.11639](https://www.congress.gov/bill/119th-congress/house-bill/11639) | To improve access to technology, artificial intelligence literacy, and workforce training for individuals affected by arrest, detention, or incarceration, ensure nondigital access to reentry assistance, and for other purposes. | 2026-12-31 — Referred to the Committee on Education and Workforce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | artificial intelligence |
 | [S.2904](https://www.congress.gov/bill/119th-congress/senate-bill/2904) | SHADOW Fleet Sanctions Act of 2026 | 2026-02-10 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 326. | sanction |
 | [HR.11573](https://www.congress.gov/bill/119th-congress/house-bill/11573) | PRC Military and Human Rights Capital Markets Sanctions Act of 2026 | 2026-12-17 — Referred to the House Committee on Financial Services. | sanction |
-| [S.6088](https://www.congress.gov/bill/119th-congress/senate-bill/6088) | Export Controls Modernization Act of 2026 | 2026-12-21 — Presented to President. | export control |
 | [S.5995](https://www.congress.gov/bill/119th-congress/senate-bill/5995) | Artificial Intelligence Risk Assessment and Safety Act | 2026-12-16 — Read twice and referred to the Committee on Commerce, Science, and Transportation. | artificial intelligence |
+| [S.6088](https://www.congress.gov/bill/119th-congress/senate-bill/6088) | Export Controls Modernization Act of 2026 | 2026-12-21 — Presented to President. | export control |
 | [S.6004](https://www.congress.gov/bill/119th-congress/senate-bill/6004) | Independent Artificial Intelligence Examiner Act | 2026-12-16 — Read twice and referred to the Committee on Commerce, Science, and Transportation. | artificial intelligence |
 | [S.5981](https://www.congress.gov/bill/119th-congress/senate-bill/5981) | Artificial Intelligence Cybersecurity Defense Act of 2026 | 2026-12-16 — Read twice and referred to the Committee on Homeland Security and Governmental Affairs. | artificial intelligence |
 | [HR.11406](https://www.congress.gov/bill/119th-congress/house-bill/11406) | International Artificial Intelligence Safety Act of 2026 | 2026-12-14 — Referred to the Committee on Foreign Affairs, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | artificial intelligence |
 | [S.6061](https://www.congress.gov/bill/119th-congress/senate-bill/6061) | A bill to amend the Export Control Reform Act of 2018 to require that entities majority-owned by entities on the Entity List or the Military End-User List be subject to the same export restrictions, and for other purposes. | 2026-12-17 — Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. | export control, entity list |
-| [HR.11406](https://www.congress.gov/bill/119th-congress/house-bill/11406) | International Artificial Intelligence Safety Act of 2026 | 2026-12-14 — Referred to the Committee on Foreign Affairs, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | artificial intelligence |
 | [HR.1577](https://www.congress.gov/bill/119th-congress/house-bill/1577) | Stop Fentanyl Money Laundering Act of 2025 | 2025-03-21 — Placed on the Union Calendar, Calendar No. 12. | money laundering |
-| [HR.1577](https://www.congress.gov/bill/119th-congress/house-bill/1577) | Stop Fentanyl Money Laundering Act of 2025 | 2025-03-21 — Placed on the Union Calendar, Calendar No. 12. | money laundering |
-| [HR.5334](https://www.congress.gov/bill/119th-congress/house-bill/5334) | Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 | 2026-09-18 — Became Public Law No: 119-111. | sanction |
 | [HR.2480](https://www.congress.gov/bill/119th-congress/house-bill/2480) | Securing Semiconductor Supply Chains Act of 2025 | 2026-12-30 — Signed by President. | semiconductor |
+| [HR.5334](https://www.congress.gov/bill/119th-congress/house-bill/5334) | Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 | 2026-09-18 — Became Public Law No: 119-111. | sanction |
 
 ---
 Signals are facts about congressional activity. Any connection to an administration action is recorded separately in `trackers/linkages.yaml` with a [linkage grade](../methodology/linkage-grades.md).
